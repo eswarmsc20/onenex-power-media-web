@@ -21,37 +21,56 @@ IST = timezone(timedelta(hours=5, minutes=30))
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_FILE = os.path.join(ROOT_DIR, "news-live.json")
 
+# 100% Royalty-Free Topic-Matched Editorial Photo Library (Unsplash Commercial-Safe License)
+TOPIC_PHOTOS = {
+    "court": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
+    "parliament": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+    "politics": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+    "finance": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+    "gold": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
+    "tech": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80",
+    "infrastructure": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
+    "police": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
+    "cricket": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+    "sports": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
+    "diplomacy": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+    "defense": "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1000&q=80",
+    "education": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80",
+    "health": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
+    "agriculture": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
+    "energy": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
+    "temple": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+    "cinema": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80",
+    "weather": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1000&q=80",
+    "city": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80"
+}
+
+TOPIC_KEYWORDS = [
+    ("court", ["court", "judge", "fir", "bail", "supreme", "high court", "legal", "కోర్టు", "న్యాయస్థానం", "బెయిల్", "कोर्ट", "जमानत", "अदालत"]),
+    ("gold", ["gold", "silver", "bullion", "బంగారం", "వెండి", "सोना", "चांदी"]),
+    ("finance", ["stock", "sensex", "nifty", "budget", "tax", "bank", "rbi", "rupee", "economy", "crore", "బడ్జెట్", "బ్యాంక్", "రూపాయి", "స్టాక్", "बजट", "बैंक", "शेयर", "रुपया"]),
+    ("cricket", ["cricket", "ipl", "bcci", "wicket", "odi", "t20", "test match", "క్రికెట్", "ఐపీఎల్", "మ్యాచ్", "क्रिकेट", "मैच", "विकेट"]),
+    ("police", ["police", "arrest", "scam", "fraud", "crime", "murder", "explosion", "raid", "అరెస్ట్", "పోలీస్", "దాడి", "నేరం", "पुलिस", "गिरफ्तार", "हमला", "धमाका"]),
+    ("tech", ["ai ", "tech", "data", "cyber", "semiconductor", "startup", "isro", "space", "digital", "ఏఐ", "టెక్", "డిజిటల్", "సైబర్", "एआई", "टेक", "डिजिटल", "इसरो"]),
+    ("infrastructure", ["highway", "metro", "rail", "train", "airport", "project", "bridge", "port", "రైలు", "మెట్రో", "హైవే", "ప్రాజెక్ట్", "రోడ్డు", "रेल", "मेट्रो", "हाईवे", "एयरपोर्ट"]),
+    ("education", ["exam", "school", "college", "student", "university", "ssc", "upsc", "విద్యార్థి", "పరీక్ష", "స్కూల్", "కాలేజీ", "छात्र", "परीक्षा", "स्कूल"]),
+    ("health", ["hospital", "doctor", "health", "vaccine", "medical", "ఆసుపత్రి", "వైద్య", "ఆరోగ్య", "అనారోగ్యం", "अस्पताल", "डॉक्टर", "स्वास्थ्य"]),
+    ("agriculture", ["farmer", "crop", "irrigation", "polavaram", "dam", "రైతు", "పంట", "పోలవరం", "ప్రాజెక్టు", "किसान", "फसल", "सिंचाई"]),
+    ("energy", ["solar", "power", "electricity", "oil", "petrol", "diesel", "విద్యుత్", "సోలార్", "పెట్రోల్", "बिजली", "सोलर", "पेट्रोल"]),
+    ("temple", ["temple", "tirumala", "tirupati", "ayodhya", "festival", "తిరుమల", "ఆలయం", "ఉత్సవం", "मंदिर", "अयोध्या", "तिरुपति"]),
+    ("defense", ["army", "navy", "air force", "border", "missile", "defense", "సైన్యం", "రక్షణ", "సరిహద్దు", "सेना", "रक्षा", "सीमा"]),
+    ("weather", ["rain", "cyclone", "flood", "cold", "weather", "వర్షం", "తుపాను", "చలి", "వాతావరణం", "बारिश", "मौसम", "तूफान"]),
+    ("cinema", ["film", "movie", "actor", "cinema", "box office", "సినిమా", "హీరో", "చిత్రం", "फिल्म", "सिनेमा", "बॉक्स ऑफिस"]),
+    ("diplomacy", ["summit", "treaty", "un ", "nato", "president", "foreign", "embassy", "సదస్సు", "అధ్యక్షుడు", "విదేశాంగ", "शिखर", "राष्ट्रपति", "विदेश"])
+]
+
 ROYALTY_FREE_PHOTOS = {
-    "politics": [
-        "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "andhra": [
-        "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "telangana": [
-        "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "world": [
-        "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "business": [
-        "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "sports": [
-        "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80"
-    ]
+    "politics": [TOPIC_PHOTOS["parliament"], TOPIC_PHOTOS["politics"]],
+    "andhra": [TOPIC_PHOTOS["city"], TOPIC_PHOTOS["infrastructure"]],
+    "telangana": [TOPIC_PHOTOS["city"], TOPIC_PHOTOS["tech"]],
+    "world": [TOPIC_PHOTOS["diplomacy"]],
+    "business": [TOPIC_PHOTOS["finance"]],
+    "sports": [TOPIC_PHOTOS["cricket"], TOPIC_PHOTOS["sports"]]
 }
 
 RSS_BY_LANG = {
@@ -128,7 +147,11 @@ def detect_country(text: str) -> str:
     return "usa"
 
 
-def pick_safe_photo(category: str, idx: int) -> str:
+def pick_safe_photo(category: str, idx: int, title: str = "") -> str:
+    low = " " + (title or "").lower() + " "
+    for topic, kws in TOPIC_KEYWORDS:
+        if any(k in low for k in kws):
+            return TOPIC_PHOTOS[topic]
     pool = ROYALTY_FREE_PHOTOS.get(category, ROYALTY_FREE_PHOTOS["politics"])
     return pool[idx % len(pool)]
 
@@ -155,22 +178,24 @@ def tune_lang_batch_with_gemini(lang: str, articles: list, api_key: str):
     if not api_key or not articles:
         return
 
-    fresh = [a for a in articles if not a.get("aiTuned")][:8]
+    fresh = [a for a in articles if not a.get("aiTuned")][:14]
     if not fresh:
         return
 
     lang_name = {"en": "English", "te": "natural newspaper Telugu (తెలుగు)", "hi": "natural newspaper Hindi (हिन्दी)"}[lang]
     batch = [{"id": a["id"], "headline": a["title"][lang], "source": a["source"]} for a in fresh]
+    allowed_topics = ", ".join(TOPIC_PHOTOS.keys())
 
     prompt = (
         f"You are the Senior News Editor at ONENEX POWER MEDIA WORKS (India). "
-        f"Rewrite each news headline below into 100% original, copyright-safe {lang_name} journalism. "
+        f"Rewrite each news headline below into 100% original, copyright-safe, detailed {lang_name} journalism. "
         f"For each item, produce:\n"
         f"- title: crisp, engaging original news headline in {lang_name}\n"
         f"- summary: 2-sentence sharp factual summary in {lang_name}\n"
-        f"- body: 3 well-structured paragraphs separated by \\n\\n in {lang_name} (factual, balanced, informative, no invented numbers or fake quotes)\n"
+        f"- body: 4 rich, well-structured paragraphs separated by \\n\\n in {lang_name} covering background, key context, impact on citizens/nation, and what to watch next (factual, no invented numbers or fake quotes)\n"
+        f"- topic: choose the SINGLE best matching photo topic strictly from [{allowed_topics}]\n"
         f"Return ONLY a valid JSON array: "
-        f'[{{"id":"...","title":"...","summary":"...","body":"..."}}].\n\n'
+        f'[{{"id":"...","title":"...","summary":"...","body":"...","topic":"..."}}].\n\n'
         f"INPUT:\n{json.dumps(batch, ensure_ascii=False)}"
     )
 
@@ -206,6 +231,9 @@ def tune_lang_batch_with_gemini(lang: str, articles: list, api_key: str):
                 a["title"][lang] = r.get("title", a["title"][lang])
                 a["summary"][lang] = r.get("summary", a["summary"][lang])
                 a["body"][lang] = r.get("body", a["body"][lang])
+                ai_topic = (r.get("topic") or "").strip().lower()
+                if ai_topic in TOPIC_PHOTOS:
+                    a["image"] = TOPIC_PHOTOS[ai_topic]
                 a["aiTuned"] = True
                 a["source"] = f"Onenex Power Media Desk (Input: {a['source']})"
                 a["sourceUrl"] = ""
@@ -247,7 +275,7 @@ def fetch_rss_for_lang(lang: str, cache: dict):
 
                 source_label = pub_source or src["name"]
                 link = (item.findtext("link") or "").strip()
-                img_url = pick_safe_photo(src["category"], len(results))
+                img_url = pick_safe_photo(src["category"], len(results), title)
 
                 if lang == "te":
                     summary = f"తాజా వార్తా సారాంశం • మూలం: {source_label}."
