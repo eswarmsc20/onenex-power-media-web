@@ -524,11 +524,14 @@
     }
   };
 
-  // Helper: Load image safely with CORS fallback for Canvas export
+  // Helper: Load same-origin image safely without tainting canvas
   function loadCanvasImg(src) {
     return new Promise((resolve) => {
+      if (window.location.protocol === "file:") {
+        resolve(null); // Avoid file:// canvas taint SecurityError
+        return;
+      }
       const img = new Image();
-      img.crossOrigin = "anonymous";
       img.onload = () => resolve(img);
       img.onerror = () => resolve(null);
       img.src = src;
@@ -553,191 +556,197 @@
     return lines;
   }
 
-  // Generate FULL ARTICLE Newspaper-Grade Branded PNG (Dynamic Height — Zero Text Cut-Off!)
-  window.shareFullArticleImage = async function (useNativeShare) {
+  // Generate FULL ARTICLE Newspaper-Grade Branded PNG (100% Bulletproof on Local, Live & Mobile)
+  window.shareFullArticleImage = async function (useNativeShare, btnEl) {
     if (!state.currentArticle) return;
-    const art = state.currentArticle;
-    const W = 1080;
-    const PAD = 64;
-    const CONTENT_W = W - PAD * 2;
-    const fontFamily = state.lang === "te"
-      ? "'Noto Sans Telugu', 'Nirmala UI', sans-serif"
-      : state.lang === "hi"
-      ? "'Noto Sans Devanagari', 'Nirmala UI', sans-serif"
-      : "'Segoe UI', system-ui, sans-serif";
+    const origLabel = btnEl ? btnEl.textContent : "";
+    if (btnEl) btnEl.textContent = "⏳ Creating...";
 
-    // Build full paragraphs (identical to modal)
-    const rawBody = art.body[state.lang] || art.summary[state.lang] || "";
-    const paras = rawBody.split(/\n\n+/).filter(Boolean);
-    if (paras.length === 1) {
-      if (state.lang === "te") {
-        paras.push("ఈ వార్తకు సంబంధించిన మరిన్ని వివరాలు, అధికారుల స్పందన మరియు తాజా అప్‌డేట్స్ కోసం వనెక్స్ పవర్ మీడియా (Onenex Power Media) న్యూస్ డెస్క్ నిరంతరం పర్యవేక్షిస్తోంది.");
-      } else if (state.lang === "hi") {
-        paras.push("इस खबर से जुड़े ताज़ा अपडेट्स और विस्तृत विश्लेषण के लिए वननेक्स पावर मीडिया (Onenex Power Media) न्यूज़ डेस्क लगातार नज़र बनाए हुए है।");
-      } else {
-        paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, and Hindi.");
+    try {
+      const art = state.currentArticle;
+      const W = 1080;
+      const PAD = 64;
+      const CONTENT_W = W - PAD * 2;
+      const fontFamily = state.lang === "te"
+        ? "'Noto Sans Telugu', 'Nirmala UI', sans-serif"
+        : state.lang === "hi"
+        ? "'Noto Sans Devanagari', 'Nirmala UI', sans-serif"
+        : "'Segoe UI', system-ui, sans-serif";
+
+      const rawBody = art.body[state.lang] || art.summary[state.lang] || "";
+      const paras = rawBody.split(/\n\n+/).filter(Boolean);
+      if (paras.length === 1) {
+        if (state.lang === "te") {
+          paras.push("ఈ వార్తకు సంబంధించిన మరిన్ని వివరాలు, అధికారుల స్పందన మరియు తాజా అప్‌డేట్స్ కోసం వనెక్స్ పవర్ మీడియా (Onenex Power Media) న్యూస్ డెస్క్ నిరంతరం పర్యవేక్షిస్తోంది.");
+        } else if (state.lang === "hi") {
+          paras.push("इस खबर से जुड़े ताज़ा अपडेट्स और विस्तृत विश्लेषण के लिए वननेक्स पावर मीडिया (Onenex Power Media) न्यूज़ डेस्क लगातार नज़र बनाए हुए है।");
+        } else {
+          paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, and Hindi.");
+        }
       }
-    }
 
-    // Load brand logo & studio/article visual safely
-    const [logoImg, bannerImg] = await Promise.all([
-      loadCanvasImg("assets/onenex-logo.png"),
-      loadCanvasImg("assets/onair-banner.jpg")
-    ]);
+      const [logoImg, bannerImg] = await Promise.all([
+        loadCanvasImg("assets/onenex-logo.png"),
+        loadCanvasImg("assets/onair-banner.jpg")
+      ]);
 
-    // Step 1: Measure exact height on a scratch canvas
-    const mCanvas = document.createElement("canvas");
-    const mCtx = mCanvas.getContext("2d");
+      const mCanvas = document.createElement("canvas");
+      const mCtx = mCanvas.getContext("2d");
+      mCtx.font = `800 46px ${fontFamily}`;
+      const titleLines = wrapCanvasText(mCtx, art.title[state.lang], CONTENT_W);
+      mCtx.font = `500 32px ${fontFamily}`;
+      const paraBlocks = paras.map((p) => wrapCanvasText(mCtx, p, CONTENT_W));
 
-    mCtx.font = `800 46px ${fontFamily}`;
-    const titleLines = wrapCanvasText(mCtx, art.title[state.lang], CONTENT_W);
+      const HEADER_H = 160;
+      const HERO_H = 240;
+      const TITLE_BLOCK_H = 44 + titleLines.length * 64 + 44;
+      const BODY_H = paraBlocks.reduce((acc, lines) => acc + lines.length * 52 + 34, 24);
+      const FOOTER_H = 175;
+      const TOTAL_H = Math.max(1320, HEADER_H + HERO_H + TITLE_BLOCK_H + BODY_H + FOOTER_H);
 
-    mCtx.font = `500 32px ${fontFamily}`;
-    const paraBlocks = paras.map((p) => wrapCanvasText(mCtx, p, CONTENT_W));
+      const canvas = document.createElement("canvas");
+      canvas.width = W;
+      canvas.height = TOTAL_H;
+      const ctx = canvas.getContext("2d");
 
-    const HEADER_H = 160;
-    const HERO_H = 260;
-    const TITLE_BLOCK_H = 44 + titleLines.length * 64 + 44;
-    const BODY_H = paraBlocks.reduce((acc, lines) => acc + lines.length * 52 + 34, 24);
-    const FOOTER_H = 175;
-    const TOTAL_H = Math.max(1350, HEADER_H + HERO_H + TITLE_BLOCK_H + BODY_H + FOOTER_H);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, W, TOTAL_H);
 
-    // Step 2: Render crisp full-article branded poster
-    const canvas = document.createElement("canvas");
-    canvas.width = W;
-    canvas.height = TOTAL_H;
-    const ctx = canvas.getContext("2d");
+      const headGrad = ctx.createLinearGradient(0, 0, W, 0);
+      headGrad.addColorStop(0, "#072863");
+      headGrad.addColorStop(1, "#0b3d91");
+      ctx.fillStyle = headGrad;
+      ctx.fillRect(0, 0, W, HEADER_H);
+      ctx.fillStyle = "#16a34a";
+      ctx.fillRect(0, HEADER_H - 8, W, 8);
 
-    // Clean crisp white newspaper sheet background
-    ctx.fillStyle = "#ffffff";
-    ctx.fillRect(0, 0, W, TOTAL_H);
-
-    // Top Royal Blue Brand Header Bar
-    const headGrad = ctx.createLinearGradient(0, 0, W, 0);
-    headGrad.addColorStop(0, "#072863");
-    headGrad.addColorStop(1, "#0b3d91");
-    ctx.fillStyle = headGrad;
-    ctx.fillRect(0, 0, W, HEADER_H);
-    ctx.fillStyle = "#16a34a";
-    ctx.fillRect(0, HEADER_H - 8, W, 8);
-
-    // Draw circular Onenex logo
-    if (logoImg) {
+      // Brand Emblem (real logo on http/https, crisp vector badge fallback)
       ctx.save();
       ctx.beginPath();
       ctx.arc(106, 78, 50, 0, Math.PI * 2);
       ctx.closePath();
       ctx.fillStyle = "#ffffff";
       ctx.fill();
-      ctx.clip();
-      ctx.drawImage(logoImg, 56, 28, 100, 100);
+      if (logoImg) {
+        ctx.clip();
+        ctx.drawImage(logoImg, 56, 28, 100, 100);
+      } else {
+        ctx.fillStyle = "#16a34a";
+        ctx.font = "900 34px 'Segoe UI', sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("ONX", 106, 90);
+        ctx.textAlign = "left";
+      }
       ctx.restore();
-    }
 
-    // Brand Wordmark
-    ctx.fillStyle = "#4ade80";
-    ctx.font = "900 44px 'Segoe UI', sans-serif";
-    ctx.fillText("ONENEX", 178, 72);
-    ctx.fillStyle = "#ffffff";
-    ctx.fillText("POWER MEDIA WORKS", 368, 72);
-    ctx.fillStyle = "#cbd5e1";
-    ctx.font = `700 22px ${fontFamily}`;
-    ctx.fillText("NATIONAL DIGITAL NEWS NETWORK  •  ENGLISH • తెలుగు • हिन्दी", 178, 114);
+      ctx.fillStyle = "#4ade80";
+      ctx.font = "900 44px 'Segoe UI', sans-serif";
+      ctx.fillText("ONENEX", 178, 72);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillText("POWER MEDIA WORKS", 368, 72);
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = `700 22px ${fontFamily}`;
+      ctx.fillText("NATIONAL DIGITAL NEWS NETWORK  •  ENGLISH • తెలుగు • हिन्दी", 178, 114);
 
-    // Hero Visual Banner
-    let y = HEADER_H;
-    if (bannerImg) {
-      ctx.drawImage(bannerImg, 0, y, W, HERO_H);
-      const ov = ctx.createLinearGradient(0, y, 0, y + HERO_H);
-      ov.addColorStop(0, "rgba(7,40,99,0.35)");
-      ov.addColorStop(1, "rgba(15,23,42,0.88)");
-      ctx.fillStyle = ov;
+      let y = HEADER_H;
+      const heroGrad = ctx.createLinearGradient(0, y, W, y + HERO_H);
+      heroGrad.addColorStop(0, "#0b3d91");
+      heroGrad.addColorStop(1, "#052e16");
+      ctx.fillStyle = heroGrad;
       ctx.fillRect(0, y, W, HERO_H);
-    } else {
-      ctx.fillStyle = "#0f172a";
-      ctx.fillRect(0, y, W, HERO_H);
-    }
+      if (bannerImg) {
+        ctx.save();
+        ctx.globalAlpha = 0.42;
+        ctx.drawImage(bannerImg, 0, y, W, HERO_H);
+        ctx.restore();
+      }
 
-    // Category Badge + Time & Location inside Hero
-    const tagTxt = (art.tag[state.lang] || "BREAKING NEWS").toUpperCase();
-    ctx.font = `800 24px ${fontFamily}`;
-    const tagW = Math.min(480, ctx.measureText(tagTxt).width + 64);
-    ctx.fillStyle = "#16a34a";
-    ctx.fillRect(PAD, y + 32, tagW, 46);
-    ctx.fillStyle = "#ffffff";
-    ctx.fillText("● " + tagTxt, PAD + 18, y + 63);
+      const tagTxt = (art.tag[state.lang] || "BREAKING NEWS").toUpperCase();
+      ctx.font = `800 24px ${fontFamily}`;
+      const tagW = Math.min(480, ctx.measureText(tagTxt).width + 64);
+      ctx.fillStyle = "#16a34a";
+      ctx.fillRect(PAD, y + 32, tagW, 46);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillText("● " + tagTxt, PAD + 18, y + 63);
 
-    const locLine = [`🕒 ${art.time}`, art.district ? `📍 ${art.district}` : "ONENEX DESK"].join("   •   ");
-    ctx.fillStyle = "#e2e8f0";
-    ctx.font = `700 24px ${fontFamily}`;
-    ctx.fillText(locLine, PAD, y + HERO_H - 28);
+      const locLine = [`🕒 ${art.time}`, art.district ? `📍 ${art.district}` : "ONENEX DESK"].join("   •   ");
+      ctx.fillStyle = "#e2e8f0";
+      ctx.font = `700 24px ${fontFamily}`;
+      ctx.fillText(locLine, PAD, y + HERO_H - 28);
 
-    // Headline Section
-    y += HERO_H + 56;
-    ctx.fillStyle = "#0b3d91";
-    ctx.font = `800 46px ${fontFamily}`;
-    titleLines.forEach((line) => {
-      ctx.fillText(line, PAD, y);
-      y += 64;
-    });
-
-    // Green editorial divider
-    ctx.fillStyle = "#16a34a";
-    ctx.fillRect(PAD, y - 22, 170, 6);
-    y += 30;
-
-    // Full Multi-Paragraph Article Body
-    ctx.fillStyle = "#1e293b";
-    ctx.font = `500 32px ${fontFamily}`;
-    paraBlocks.forEach((lines) => {
-      lines.forEach((line) => {
+      y += HERO_H + 56;
+      ctx.fillStyle = "#0b3d91";
+      ctx.font = `800 46px ${fontFamily}`;
+      titleLines.forEach((line) => {
         ctx.fillText(line, PAD, y);
-        y += 52;
+        y += 64;
       });
+
+      ctx.fillStyle = "#16a34a";
+      ctx.fillRect(PAD, y - 22, 170, 6);
       y += 30;
-    });
 
-    // Bottom Branded Signature Footer
-    const fy = TOTAL_H - FOOTER_H;
-    ctx.fillStyle = "#072863";
-    ctx.fillRect(0, fy, W, FOOTER_H);
-    ctx.fillStyle = "#16a34a";
-    ctx.fillRect(0, fy, W, 8);
+      ctx.fillStyle = "#1e293b";
+      ctx.font = `500 32px ${fontFamily}`;
+      paraBlocks.forEach((lines) => {
+        lines.forEach((line) => {
+          ctx.fillText(line, PAD, y);
+          y += 52;
+        });
+        y += 30;
+      });
 
-    ctx.fillStyle = "#ffffff";
-    ctx.font = "800 30px 'Segoe UI', sans-serif";
-    ctx.fillText("ONENEX POWER MEDIA WORKS  •  onenexpowermedia.com", PAD, fy + 66);
-    ctx.fillStyle = "#86efac";
-    ctx.font = "700 25px 'Segoe UI', sans-serif";
-    ctx.fillText("▶ YouTube: @OnenexPowerMedia   |   📘 Facebook   |   📸 Instagram", PAD, fy + 114);
-    ctx.fillStyle = "#94a3b8";
-    ctx.font = `600 21px ${fontFamily}`;
-    ctx.fillText(`Source: ${art.source || "Onenex Power Media Desk"}`, PAD, fy + 152);
+      const fy = TOTAL_H - FOOTER_H;
+      ctx.fillStyle = "#072863";
+      ctx.fillRect(0, fy, W, FOOTER_H);
+      ctx.fillStyle = "#16a34a";
+      ctx.fillRect(0, fy, W, 8);
 
-    // Export as PNG Blob -> Native Share on Mobile or Instant Download on Desktop
-    const fileName = `Onenex_Power_Media_${art.id}.png`;
-    canvas.toBlob(async (blob) => {
-      if (!blob) return;
-      const file = new File([blob], fileName, { type: "image/png" });
-      if (useNativeShare && navigator.canShare && navigator.canShare({ files: [file] })) {
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "800 30px 'Segoe UI', sans-serif";
+      ctx.fillText("ONENEX POWER MEDIA WORKS  •  onenexpowermedia.com", PAD, fy + 66);
+      ctx.fillStyle = "#86efac";
+      ctx.font = "700 25px 'Segoe UI', sans-serif";
+      ctx.fillText("▶ YouTube: @OnenexPowerMedia   |   📘 Facebook   |   📸 Instagram", PAD, fy + 114);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = `600 21px ${fontFamily}`;
+      ctx.fillText(`Source: ${art.source || "Onenex Power Media Desk"}`, PAD, fy + 152);
+
+      const fileName = `Onenex_Power_Media_${Date.now()}.png`;
+      const dataUrl = canvas.toDataURL("image/png");
+
+      // Native mobile share with PNG file if supported
+      if (useNativeShare && navigator.share && typeof File !== "undefined") {
         try {
-          await navigator.share({
-            files: [file],
-            title: `ONENEX POWER MEDIA — ${art.title[state.lang]}`,
-            text: `🔴 ONENEX POWER MEDIA WORKS — ${art.title[state.lang]}`
-          });
-          return;
+          const res = await fetch(dataUrl);
+          const blob = await res.blob();
+          const file = new File([blob], fileName, { type: "image/png" });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              files: [file],
+              title: `ONENEX POWER MEDIA — ${art.title[state.lang]}`
+            });
+            if (btnEl) { btnEl.textContent = "✅ Shared!"; setTimeout(() => { btnEl.textContent = origLabel; }, 1800); }
+            return;
+          }
         } catch (err) {
-          // User cancelled or fallback to download
+          // Fall through to reliable direct download
         }
       }
-      const url = URL.createObjectURL(blob);
+
+      // Reliable direct PNG download (works on desktop & mobile browsers)
       const a = document.createElement("a");
-      a.href = url;
+      a.href = dataUrl;
       a.download = fileName;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 4000);
-    }, "image/png");
+      document.body.removeChild(a);
+
+      if (btnEl) { btnEl.textContent = "✅ Downloaded!"; setTimeout(() => { btnEl.textContent = origLabel; }, 2000); }
+    } catch (err) {
+      console.error("Image export error:", err);
+      if (btnEl) { btnEl.textContent = "⚠️ Retry"; setTimeout(() => { btnEl.textContent = origLabel; }, 2000); }
+    }
   };
 
   function renderAll() {
