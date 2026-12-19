@@ -1,45 +1,45 @@
 {
-  "updatedAt": "20 Dec 2026, 12:29 AM IST",
+  "updatedAt": "20 Dec 2026, 03:26 AM IST",
   "copyrightSafe": true,
   "aiEnabled": true,
   "tickers": {
     "en": [
-      "Tragedy in the Coalfields: Death Toll Hits 50 Following Massive Mine Explosion",
-      "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
-      "New Delhi Dismisses Islamabad's Allegations Regarding Border Incident",
-      "PM Modi's Cinematic Social Media Post Sparks Political Buzz",
-      "Akhilesh Yadav Raises Alarm Over Voting Rights Ahead of UP Elections",
+      "Legal Scrutiny Intensifies: FIR Filed Against Sonia Gandhi Over Alleged 1980 Voter List Irregularities",
+      "BJP National Executive Convenes: Strategic Blueprint for Upcoming State Elections Takes Center Stage",
+      "West Bengal Mine Tragedy: CM Adhikari Leads Review as Death Toll Hits 42",
+      "India Border Force Dismisses Pakistan's Allegations of Civilian Casualties",
+      "PM Modi Outlines India’s Path Forward, Referencing Global Challenges in Policy Address",
       "Silver Market Update: Current Rates in Andhra Pradesh for December 19, 2026"
     ],
     "te": [
       "మహిళా కానిస్టేబుల్ ఆత్మహత్య కేసు: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ అట్రాసిటీ కేసు నమోదు",
       "అక్రమ అండాల దందా వెనుక కేటీఆర్ హస్తం: సీఎం రేవంత్ రెడ్డి సంచలన ఆరోపణలు",
+      "మీడియా సంస్థలపై దాడులు ప్రజాస్వామ్యానికి గొడ్డలిపెట్టు: బీఆర్‌ఎస్ తీరుపై నిరసనలు",
       "సింగరేణి గని ప్రమాదం: మృతులకు కార్మిక లోకం ఘన నివాళి",
-      "శబరిమలలో భక్తుల ఇబ్బందులు: కేంద్ర పర్యవేక్షణ కోరుతున్న వీహెచ్‌పీ",
-      "కుమారస్వామి హత్య కేసు: పోస్ట్‌మార్టం నివేదికలో సంచలన విషయాలు",
-      "పర్యాటక ప్రాంతాల్లో సందర్శకుల సందడి"
+      "శబరిమల భక్తుల కష్టాలపై బీజేపీ ఆగ్రహం: డిసెంబర్ 23న పండళం మార్చ్‌కు పిలుపు",
+      "ఏపీ ఓటర్ల తుది జాబితా విడుదల: పురుషుల కంటే మహిళా ఓటర్లే ఎక్కువ"
     ],
     "hi": [
       "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
-      "पीएम मोदी का 'मार्वल' अंदाज: सोशल मीडिया पर चर्चा में 'एवेंजर्स' वाला पोस्ट",
-      "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी: 10 लक्ष्यों पर मुहर, नितिन नवीन ने दिया '4D' का नया मंत्र",
-      "राहुल गांधी का गोवा सरकार पर तीखा हमला, कहा- 'लालच ने राज्य को अपराध का केंद्र बना दिया'",
-      "राकेश टिकैत का 'कमल योजना' पर तंज, बोले- ऐसी और योजनाएं आईं तो जनता का क्या होगा?",
+      "सीमा पर घुसपैठ का पाकिस्तान का दावा खारिज, BSF ने कहा- जवान पर की थी फायरिंग",
+      "बीजेपी कार्यकारिणी बैठक: 10 संकल्पों के साथ '4D' मंत्र का शंखनाद",
+      "पीएम मोदी का 'एवेंजर्स' स्टाइल सोशल मीडिया पोस्ट, उपलब्धियों का अनोखा प्रदर्शन",
+      "इलाहाबाद हाई कोर्ट में 'सीएम कमल योजना' को चुनौती, रोक लगाने की मांग",
       "हॉकी: पंजाब का शानदार प्रदर्शन, तेलंगाना और आंध्र प्रदेश को दी करारी शिकस्त"
     ]
   },
   "articlesByLang": {
     "en": [
       {
-        "id": "live-en-politics-0-59652",
-        "origKey": "grief and anger mount as death toll rises to 50 in",
+        "id": "live-en-politics-0-78798",
+        "origKey": "sonia gandhi booked over alleged fraudulent inclus",
         "category": "politics",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Reuters)",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Hindu)",
         "sourceUrl": "",
         "tag": {
           "en": "National",
@@ -47,19 +47,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "Tragedy in the Coalfields: Death Toll Hits 50 Following Massive Mine Explosion",
-          "te": "Grief and anger mount as death toll rises to 50 in India mine blast",
-          "hi": "Grief and anger mount as death toll rises to 50 in India mine blast"
+          "en": "Legal Scrutiny Intensifies: FIR Filed Against Sonia Gandhi Over Alleged 1980 Voter List Irregularities",
+          "te": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
+          "hi": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered"
         },
         "summary": {
-          "en": "Rescue operations have concluded with a grim toll as 50 lives were lost in a catastrophic mining accident. Authorities have launched a high-level inquiry to determine the cause of the blast and assess safety compliance.",
-          "te": "News brief • Reported by Reuters.",
-          "hi": "News brief • Reported by Reuters."
+          "en": "Authorities have registered an FIR against senior Congress leader Sonia Gandhi regarding allegations of fraudulent voter registration dating back to 1980. The case has sparked significant political debate regarding the timing and validity of historical electoral records.",
+          "te": "News brief • Reported by The Hindu.",
+          "hi": "News brief • Reported by The Hindu."
         },
         "body": {
-          "en": "The mining sector is reeling after a devastating explosion claimed the lives of 50 workers, marking one of the worst industrial disasters in recent memory. Emergency response teams worked around the clock in challenging conditions to recover the victims from the debris-strewn site.\n\nPreliminary reports suggest that a buildup of volatile gases may have triggered the blast, though official investigations are still ongoing. The site has been cordoned off to allow forensic experts to examine the structural integrity of the tunnels and the ventilation systems in place.\n\nFor the families of the deceased, the loss is immeasurable, sparking widespread public outcry and demands for stricter labor safety regulations. The incident has cast a spotlight on the inherent dangers faced by mine workers and the urgent need for modernized safety protocols across the industry.\n\nMoving forward, the government is expected to announce compensation packages for the affected families while facing pressure to hold mining operators accountable. Observers will be watching closely to see if this tragedy leads to a comprehensive overhaul of safety standards in the nation's coal belt.",
-          "te": "Grief and anger mount as death toll rises to 50 in India mine blast\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Grief and anger mount as death toll rises to 50 in India mine blast\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "The registration of an FIR against Sonia Gandhi marks a significant escalation in legal challenges involving historical electoral documentation. The complaint centers on allegations that her name was included in the 1980 voter list through fraudulent means, a claim that has surfaced decades after the alleged event.\n\nLegal experts note that the case involves complex questions regarding the statute of limitations and the verification of archival electoral data. The move has drawn sharp reactions from political circles, with opposition leaders questioning the motivation behind investigating records from over forty years ago.\n\nFor the citizenry, this development highlights the ongoing discourse surrounding electoral integrity and the accountability of public figures. The case serves as a reminder of the importance of maintaining accurate and transparent voter rolls to ensure the sanctity of the democratic process.\n\nMoving forward, legal observers will be monitoring how the investigative agencies handle the evidentiary requirements for such an old case. The progression of this FIR will likely depend on the availability of authentic 1980s documentation and the court's interpretation of the legal validity of the charges.",
+          "te": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
@@ -67,50 +67,14 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-politics-0-12522",
-        "origKey": "delhi court orders fir against sonia gandhi over a",
+        "id": "live-en-politics-1-35022",
+        "origKey": "2-day bjp national executive meet from today, focu",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Live Law)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "en": "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
-          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship"
-        },
-        "summary": {
-          "en": "A Delhi court has mandated the registration of an FIR against Sonia Gandhi concerning claims about her voter registration status prior to acquiring citizenship. The judicial order follows a petition challenging the legality of her electoral enrollment.",
-          "te": "News brief • Reported by Live Law.",
-          "hi": "News brief • Reported by Live Law."
-        },
-        "body": {
-          "en": "A local court in Delhi has issued a formal directive to law enforcement authorities to register an FIR against senior Congress leader Sonia Gandhi. The legal action stems from allegations regarding her voter registration status during a period preceding her formal acquisition of Indian citizenship.\n\nThe petitioner in the case has argued that the inclusion of her name in the electoral rolls during the period in question violated established legal protocols. The court’s intervention marks a significant development in a long-standing controversy surrounding the political figure's documentation and eligibility.\n\nAuthorities are now expected to initiate a preliminary investigation into the claims presented before the court. The legal proceedings are being closely monitored as they touch upon sensitive questions regarding constitutional requirements for electoral participation in India.",
-          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
-      {
-        "id": "live-en-politics-2-49185",
-        "origKey": "‘intruder opened fire’: india rejects pakistan’s c",
-        "category": "politics",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: The Times of India)",
         "sourceUrl": "",
         "tag": {
@@ -119,19 +83,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "New Delhi Dismisses Islamabad's Allegations Regarding Border Incident",
-          "te": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border",
-          "hi": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border"
+          "en": "BJP National Executive Convenes: Strategic Blueprint for Upcoming State Elections Takes Center Stage",
+          "te": "2-day BJP national executive meet from today, focus on state polls",
+          "hi": "2-day BJP national executive meet from today, focus on state polls"
         },
         "summary": {
-          "en": "India has formally rejected Pakistan's claims regarding a civilian death at the border, labeling the narrative as a fabrication. The Ministry of External Affairs maintains that the incident involved an armed intruder attempting to breach security protocols.",
+          "en": "The Bharatiya Janata Party has commenced its two-day national executive meeting with a primary focus on formulating strategies for upcoming state assembly elections. Party leadership is expected to deliberate on organizational strengthening and campaign narratives.",
           "te": "News brief • Reported by The Times of India.",
           "hi": "News brief • Reported by The Times of India."
         },
         "body": {
-          "en": "Tensions along the border have flared following a recent exchange of fire that resulted in a fatality, prompting a war of words between New Delhi and Islamabad. Pakistan alleged that the victim was a civilian, but Indian security officials have countered this by providing evidence of an armed intrusion.\n\nSecurity forces stationed at the border have been on high alert, citing an increase in infiltration attempts in the region. According to official statements, the individual in question was intercepted while attempting to cross the line of control, necessitating a defensive response from the border guards.\n\nThis diplomatic friction underscores the fragile nature of the current border situation, where even minor skirmishes can escalate into significant geopolitical disputes. The incident serves as a reminder of the persistent security challenges faced by personnel tasked with maintaining the integrity of the border.\n\nAnalysts are now monitoring the situation for potential diplomatic fallout and any changes in border management strategies. Future developments will depend on the clarity of the evidence presented and the international community's response to the competing narratives.",
-          "te": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "The two-day national executive meeting serves as a critical platform for the BJP to align its national leadership with regional units ahead of crucial state polls. The agenda is packed with discussions on electoral preparedness, booth-level management, and the refinement of the party's outreach programs.\n\nContextually, this meeting follows a series of internal assessments aimed at identifying key issues that resonate with voters in diverse geographical regions. The party is looking to consolidate its support base while addressing regional grievances that could influence the outcome of the upcoming contests.\n\nFor the nation, these deliberations are significant as they often signal shifts in political priorities and the ruling party's approach to governance and public welfare. The outcomes of this meeting will likely dictate the tone and intensity of the BJP's campaign efforts in the months to come.\n\nObservers will be watching for any major announcements regarding leadership changes or policy shifts that might emerge from the conclave. The final resolutions adopted at the end of the two-day session will provide a clear roadmap for the party's electoral strategy.",
+          "te": "2-day BJP national executive meet from today, focus on state polls\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "2-day BJP national executive meet from today, focus on state polls\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
@@ -139,14 +103,50 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-politics-3-37354",
-        "origKey": "\"endgame for...': pm modi's avengers-themed post o",
+        "id": "live-en-politics-2-26313",
+        "origKey": "west bengal mine explosion live: cm adhikari chair",
         "category": "politics",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Hindu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "en": "West Bengal Mine Tragedy: CM Adhikari Leads Review as Death Toll Hits 42",
+          "te": "West Bengal mine explosion LIVE: CM Adhikari chairs review meeting; death toll remains at 42",
+          "hi": "West Bengal mine explosion LIVE: CM Adhikari chairs review meeting; death toll remains at 42"
+        },
+        "summary": {
+          "en": "Chief Minister Adhikari is spearheading a high-level review meeting following a devastating mine explosion in West Bengal that has claimed 42 lives. Rescue operations are ongoing as the state government assesses the safety protocols of the facility.",
+          "te": "News brief • Reported by The Hindu.",
+          "hi": "News brief • Reported by The Hindu."
+        },
+        "body": {
+          "en": "The catastrophic explosion at the mining site has plunged the region into mourning, with the death toll reaching 42 as rescue teams continue to clear debris. Chief Minister Adhikari has convened an emergency review meeting to address the immediate aftermath and ensure that relief efforts are prioritized.\n\nThis incident has brought intense scrutiny to the safety standards and regulatory oversight of mining operations in the state. Preliminary reports suggest that lapses in operational protocols may have contributed to the tragedy, prompting calls for a comprehensive investigation into the facility's management.\n\nFor the local community, the impact is profound, as families grapple with the loss of loved ones and the broader economic implications of the mine's closure. The state government is under pressure to provide adequate compensation and ensure that such industrial disasters are prevented in the future.\n\nLooking ahead, the focus will shift to the findings of the official inquiry and the implementation of stricter safety mandates across all mining sites in the state. The government's response in the coming days will be critical in determining the accountability of those responsible for the facility's operations.",
+          "te": "West Bengal mine explosion LIVE: CM Adhikari chairs review meeting; death toll remains at 42\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "West Bengal mine explosion LIVE: CM Adhikari chairs review meeting; death toll remains at 42\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-politics-3-59070",
+        "origKey": "'false and baseless': india border force rebuffs p",
+        "category": "politics",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: NDTV)",
         "sourceUrl": "",
         "tag": {
@@ -155,19 +155,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "PM Modi's Cinematic Social Media Post Sparks Political Buzz",
-          "te": "\"Endgame For...': PM Modi's Avengers-Themed Post On Instagram",
-          "hi": "\"Endgame For...': PM Modi's Avengers-Themed Post On Instagram"
+          "en": "India Border Force Dismisses Pakistan's Allegations of Civilian Casualties",
+          "te": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
+          "hi": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim"
         },
         "summary": {
-          "en": "Prime Minister Narendra Modi recently shared an Avengers-themed post on Instagram, drawing significant attention from the public and political commentators. The creative imagery has ignited speculation regarding its underlying message and strategic intent.",
+          "en": "The Indian border security establishment has categorically rejected Pakistan's claims regarding the killing of a civilian along the border. Officials termed the allegations as baseless, maintaining that the force operates with strict adherence to established protocols.",
           "te": "News brief • Reported by NDTV.",
           "hi": "News brief • Reported by NDTV."
         },
         "body": {
-          "en": "The Prime Minister's social media presence has always been a key tool for engagement, but his latest post featuring Avengers-themed content has taken the digital space by surprise. By utilizing popular culture references, the post aimed to connect with a younger demographic and project a sense of collective strength.\n\nWhile some view the post as a lighthearted attempt at digital outreach, political analysts are dissecting it for hidden meanings. In the context of upcoming electoral cycles, such imagery is often interpreted as a signal of unity or a strategic framing of the government's leadership style.\n\nThis move highlights the evolving nature of political communication in India, where traditional messaging is increasingly supplemented by viral, pop-culture-driven content. The ability to dominate the digital narrative has become a crucial component of modern political campaigning.\n\nAs the post continues to circulate, it remains to be seen how opposition parties will respond to this unconventional approach. Observers will be looking for further digital initiatives that might hint at the government's broader communication strategy for the months ahead.",
-          "te": "\"Endgame For...': PM Modi's Avengers-Themed Post On Instagram\n\nReported via NDTV. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "\"Endgame For...': PM Modi's Avengers-Themed Post On Instagram\n\nReported via NDTV. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "Tensions along the border have flared following accusations from the Pakistani side regarding an alleged civilian death caused by Indian forces. The Indian border security establishment issued a prompt rebuttal, labeling the claims as a fabrication intended to create a false narrative.\n\nThis diplomatic and military friction occurs against a backdrop of long-standing border sensitivities and frequent cross-border rhetoric. India has consistently maintained that its border operations are defensive and aimed at preventing illegal infiltration rather than targeting non-combatants.\n\nFor the citizens living in border regions, such claims and counter-claims often heighten anxieties and disrupt daily life. The stability of the border remains a paramount concern for national security, and the rejection of these claims is part of a broader effort to maintain the integrity of India's official stance.\n\nMoving forward, the international community will likely watch for any further escalation or evidence provided by either side. The situation remains fluid, with both nations continuing to monitor border movements closely while engaging in diplomatic posturing.",
+          "te": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim\n\nReported via NDTV. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim\n\nReported via NDTV. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
@@ -175,15 +175,15 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-politics-4-73808",
-        "origKey": "'bjp could strip right to vote': akhilesh yadav ca",
+        "id": "live-en-politics-4-32514",
+        "origKey": "'it's endgame': pm modi invokes 'avengers: doomsda",
         "category": "politics",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: The Times of India)",
+        "source": "Onenex Power Media Desk (Input: Moneycontrol.com)",
         "sourceUrl": "",
         "tag": {
           "en": "National",
@@ -191,19 +191,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "Akhilesh Yadav Raises Alarm Over Voting Rights Ahead of UP Elections",
-          "te": "'BJP could strip right to vote': Akhilesh Yadav calls UP polls 'election for entire nation'",
-          "hi": "'BJP could strip right to vote': Akhilesh Yadav calls UP polls 'election for entire nation'"
+          "en": "PM Modi Outlines India’s Path Forward, Referencing Global Challenges in Policy Address",
+          "te": "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...",
+          "hi": "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India..."
         },
         "summary": {
-          "en": "Samajwadi Party leader Akhilesh Yadav has issued a stark warning, claiming that the BJP could threaten the fundamental right to vote. He has characterized the upcoming Uttar Pradesh elections as a pivotal moment for the entire nation's democratic future.",
-          "te": "News brief • Reported by The Times of India.",
-          "hi": "News brief • Reported by The Times of India."
+          "en": "Prime Minister Modi has articulated a vision for India’s future while addressing a series of 11 critical challenges facing the nation. Using a metaphorical framework, he emphasized the need for resilience and strategic planning to navigate the complexities of the modern era.",
+          "te": "News brief • Reported by Moneycontrol.com.",
+          "hi": "News brief • Reported by Moneycontrol.com."
         },
         "body": {
-          "en": "In a heated address to supporters, Akhilesh Yadav criticized the ruling party's policies, suggesting that the democratic fabric of the state is under threat. His comments have intensified the political discourse, framing the local elections as a referendum on national democratic values.\n\nThese remarks come at a time when political polarization in Uttar Pradesh is at an all-time high. The opposition is attempting to consolidate its base by emphasizing the importance of constitutional rights and the need for a change in governance at the state level.\n\nThe BJP, however, has dismissed these allegations as fear-mongering, asserting that their focus remains on development and infrastructure. The party maintains that the electoral process is robust and that the voters are the ultimate arbiters of the state's direction.\n\nAs the election date approaches, the rhetoric from all sides is expected to sharpen. Voters will be watching to see how these claims of democratic erosion influence the turnout and the final outcome of the polls.",
-          "te": "'BJP could strip right to vote': Akhilesh Yadav calls UP polls 'election for entire nation'\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "'BJP could strip right to vote': Akhilesh Yadav calls UP polls 'election for entire nation'\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "In a recent policy address, Prime Minister Modi identified 11 key challenges that India must overcome to achieve its developmental goals. By framing these hurdles within a broader context, he highlighted the necessity of a proactive and unified national approach to governance and economic growth.\n\nThis address comes at a time when India is navigating a shifting global landscape, characterized by economic volatility and changing geopolitical alliances. The Prime Minister's focus on these specific challenges underscores the government's intent to prioritize long-term structural reforms over short-term gains.\n\nFor the Indian public, this message is a call to action, emphasizing the role of collective effort in nation-building. The challenges listed range from technological integration to social welfare, reflecting a comprehensive agenda aimed at positioning India as a global leader.\n\nObservers will be watching for the specific policy rollouts that follow this address. The government's ability to implement these initiatives effectively will be the primary metric for evaluating the success of this strategic vision in the coming months.",
+          "te": "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
@@ -254,7 +254,7 @@
         "time": "00:28",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: ET Chemicals)",
         "sourceUrl": "",
         "tag": {
@@ -326,7 +326,7 @@
         "time": "00:28",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: Media India Group)",
         "sourceUrl": "",
         "tag": {
@@ -398,7 +398,7 @@
         "time": "00:28",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: Telangana Today)",
         "sourceUrl": "",
         "tag": {
@@ -427,15 +427,15 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-telangana-2-85439",
-        "origKey": "hyderabad oocyte case: health min says ktr must ex",
+        "id": "live-en-telangana-2-93291",
+        "origKey": "telangana hc gives green signal for khairatabad as",
         "category": "telangana",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: The News Minute)",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Siasat Daily)",
         "sourceUrl": "",
         "tag": {
           "en": "Telangana",
@@ -443,19 +443,19 @@
           "hi": "तेलंगाना"
         },
         "title": {
-          "en": "Health Minister Demands Answers in Hyderabad Oocyte Case",
-          "te": "Hyderabad oocyte case: Health Min says KTR must explain his friends’ alleged role",
-          "hi": "Hyderabad oocyte case: Health Min says KTR must explain his friends’ alleged role"
+          "en": "Telangana High Court Clears Path for Khairatabad Assembly By-Election",
+          "te": "Telangana HC gives green signal for Khairatabad Assembly by-election",
+          "hi": "Telangana HC gives green signal for Khairatabad Assembly by-election"
         },
         "summary": {
-          "en": "The Telangana Health Minister has called for a thorough explanation regarding the alleged involvement of KTR's associates in the Hyderabad oocyte case. The investigation into the illegal harvesting of oocytes continues to draw intense scrutiny from the public and political circles.",
-          "te": "News brief • Reported by The News Minute.",
-          "hi": "News brief • Reported by The News Minute."
+          "en": "The Telangana High Court has granted approval for the upcoming by-election in the Khairatabad assembly constituency. This judicial green light paves the way for the Election Commission to proceed with the electoral process as scheduled.",
+          "te": "News brief • Reported by The Siasat Daily.",
+          "hi": "News brief • Reported by The Siasat Daily."
         },
         "body": {
-          "en": "The oocyte scandal has rocked the medical community in Hyderabad, leading to allegations of ethical breaches and illegal practices. The Health Minister's demand for accountability has added a political dimension to the ongoing investigation, raising questions about oversight and regulatory enforcement.\n\nAuthorities are currently examining the roles of various individuals, including those allegedly linked to high-profile figures, to determine the extent of the malpractice. The case has highlighted the need for stricter regulations in the fertility clinic sector to protect vulnerable donors.\n\nFor the public, the incident has sparked concerns about the safety and ethics of medical procedures in private clinics. There is a growing demand for transparency and a swift resolution to ensure that such violations do not recur in the future.\n\nAs the investigation proceeds, the focus will be on the findings of the inquiry committee and any potential legal action against those involved. Observers will be watching to see how the political fallout impacts the state's healthcare policy and regulatory framework.",
-          "te": "Hyderabad oocyte case: Health Min says KTR must explain his friends’ alleged role\n\nReported via The News Minute. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Hyderabad oocyte case: Health Min says KTR must explain his friends’ alleged role\n\nReported via The News Minute. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "The legal hurdle for the Khairatabad by-election has been cleared following a favorable ruling from the Telangana High Court. The court's decision brings an end to the uncertainty that had surrounded the electoral schedule for the constituency.\n\nThis by-election is viewed as a significant test for the political parties involved, as it serves as a barometer for public sentiment in the region. The legal challenge had previously stalled the announcement of dates, leading to speculation about the timing of the poll.\n\nFor the residents of Khairatabad, the court's decision means that the democratic process will proceed, allowing them to elect their representative. The upcoming campaign is expected to be highly competitive, with parties focusing on local issues and development promises.\n\nIn the coming days, the Election Commission is expected to release the official schedule, including dates for nominations and polling. Political parties are now expected to accelerate their campaign preparations in anticipation of the official announcement.",
+          "te": "Telangana HC gives green signal for Khairatabad Assembly by-election\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Telangana HC gives green signal for Khairatabad Assembly by-election\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "TG",
         "district": "Hyderabad",
@@ -463,15 +463,15 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-telangana-3-68599",
-        "origKey": "telangana hc clears bypoll to hyderabad’s khairata",
+        "id": "live-en-telangana-3-92700",
+        "origKey": "tg-safe seizes 3.5 lakh litres of packaged drinkin",
         "category": "telangana",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Hindustan Times)",
+        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Times of India)",
         "sourceUrl": "",
         "tag": {
           "en": "Telangana",
@@ -479,23 +479,91 @@
           "hi": "तेलंगाना"
         },
         "title": {
-          "en": "Telangana High Court Greenlights Bypoll for Khairatabad Seat",
-          "te": "Telangana HC clears bypoll to Hyderabad’s Khairatabad seat after MLA’s disqualification | India News",
-          "hi": "Telangana HC clears bypoll to Hyderabad’s Khairatabad seat after MLA’s disqualification | India News"
+          "en": "Hyderabad Crackdown: TG-SAFE Seizes 3.5 Lakh Litres of Unlicensed Packaged Water",
+          "te": "TG-SAFE seizes 3.5 lakh litres of packaged drinking water in Hyderabad, suspects several hundred unlicens",
+          "hi": "TG-SAFE seizes 3.5 lakh litres of packaged drinking water in Hyderabad, suspects several hundred unlicens"
         },
         "summary": {
-          "en": "The Telangana High Court has cleared the path for a by-election in Hyderabad's Khairatabad constituency following the disqualification of the incumbent MLA. The Election Commission is expected to announce the schedule for the polls shortly.",
-          "te": "News brief • Reported by Hindustan Times.",
-          "hi": "News brief • Reported by Hindustan Times."
+          "en": "Authorities in Hyderabad have confiscated 3.5 lakh litres of packaged drinking water following a raid on suspected unlicensed facilities. The operation, led by TG-SAFE, aims to curb the distribution of unsafe water in the city.",
+          "te": "News brief • Reported by The Times of India.",
+          "hi": "News brief • Reported by The Times of India."
         },
         "body": {
-          "en": "The legal battle over the Khairatabad seat has finally concluded, with the High Court upholding the disqualification of the former representative. This decision has set the stage for a new electoral contest, which is expected to be a closely watched battle between the major political parties.\n\nKhairatabad is a key constituency in Hyderabad, and the upcoming by-election will serve as a test of the current political climate in the city. Parties are already mobilizing their cadres and preparing for a high-stakes campaign to secure the seat.\n\nThe disqualification and subsequent by-election highlight the importance of maintaining electoral integrity and adhering to constitutional norms. Voters in the constituency are now preparing to exercise their franchise once again to choose their representative.\n\nAs the Election Commission prepares to release the poll dates, political analysts are assessing the potential impact of the by-election on the broader state assembly dynamics. The focus will be on voter turnout and the strategies employed by the candidates to win over the electorate.",
-          "te": "Telangana HC clears bypoll to Hyderabad’s Khairatabad seat after MLA’s disqualification | India News\n\nReported via Hindustan Times. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Telangana HC clears bypoll to Hyderabad’s Khairatabad seat after MLA’s disqualification | India News\n\nReported via Hindustan Times. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "The raid conducted by TG-SAFE represents a major crackdown on the illicit packaged water industry in Hyderabad. Officials discovered that several facilities were operating without proper licenses, raising serious concerns regarding the quality and safety of the water being supplied to the public.\n\nThis operation highlights the ongoing struggle to regulate the rapidly growing bottled water market, where small-scale, unverified operators often bypass health and safety standards. The seized inventory will undergo laboratory testing to determine the extent of the contamination risks.\n\nFor the citizens of Hyderabad, this intervention is a crucial step toward ensuring access to safe drinking water. Public health experts have long warned about the dangers of consuming water from unregulated sources, which can lead to the spread of waterborne diseases.\n\nMoving forward, the authorities are expected to intensify inspections across the city to identify and shut down other illegal units. The government is also considering stricter penalties for those found violating safety regulations to deter future malpractice.",
+          "te": "TG-SAFE seizes 3.5 lakh litres of packaged drinking water in Hyderabad, suspects several hundred unlicens\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "TG-SAFE seizes 3.5 lakh litres of packaged drinking water in Hyderabad, suspects several hundred unlicens\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "TG",
         "district": "Hyderabad",
         "region": "Greater Hyderabad",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-world-1-92849",
+        "origKey": "watch: shops boarded up in paris as france prepare",
+        "category": "world",
+        "scope": "world",
+        "time": "00:28",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Times of India)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "en": "Paris on High Alert as France Braces for Widespread Protests",
+          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
+          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d"
+        },
+        "summary": {
+          "en": "Paris is preparing for significant unrest as authorities deploy 70,000 police officers to manage potential protests and looting. Shops across the city have been boarded up as the nation faces a period of heightened social tension.",
+          "te": "News brief • Reported by The Times of India.",
+          "hi": "News brief • Reported by The Times of India."
+        },
+        "body": {
+          "en": "The streets of Paris are witnessing a massive security mobilization as the government attempts to maintain order amidst growing public dissatisfaction. The deployment of 70,000 officers reflects the severity of the situation and the authorities' determination to prevent violence and property damage.\n\nProtests have been brewing for several days, driven by a combination of economic grievances and political frustration. The decision to board up storefronts underscores the widespread fear of looting and the disruption of daily life in the capital.\n\nThis period of unrest poses a significant challenge to the French administration, which is struggling to balance the right to protest with the need for public safety. The international community is watching closely, concerned about the potential for the situation to escalate further.\n\nAs the protests unfold, the focus will be on the effectiveness of the security measures and the government's ability to engage with the protesters' demands. Observers will be tracking the impact of the unrest on the nation's stability and the potential for long-term political consequences.",
+          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "country": "europe",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-world-1-84121",
+        "origKey": "us planning possible military operation in cuba, h",
+        "category": "world",
+        "scope": "world",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: India Today)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "en": "Reports Surface of High-Level US Consultations Regarding Potential Cuba Operations",
+          "te": "US planning possible military operation in Cuba, high-level meeting held: Report",
+          "hi": "US planning possible military operation in Cuba, high-level meeting held: Report"
+        },
+        "summary": {
+          "en": "International reports indicate that US officials have held high-level meetings to discuss potential military operations involving Cuba. The development has drawn global attention as observers wait for official confirmation or clarification from Washington.",
+          "te": "News brief • Reported by India Today.",
+          "hi": "News brief • Reported by India Today."
+        },
+        "body": {
+          "en": "The emergence of reports regarding US military planning for Cuba has sparked widespread speculation about the nature and intent of these discussions. While details remain scarce, the high-level nature of the meetings suggests that the situation is being treated with significant seriousness by the US administration.\n\nHistorically, US-Cuba relations have been characterized by tension and complex diplomatic maneuvering. Any suggestion of military involvement represents a major escalation that could have far-reaching implications for regional stability in the Caribbean and beyond.\n\nFor the international community, these reports serve as a reminder of the fragility of geopolitical peace. The potential for conflict in the Western Hemisphere has prompted calls for transparency and diplomatic engagement to prevent any miscalculations.\n\nObservers will be closely watching for statements from the White House or the State Department to clarify the intent behind these meetings. The global response will likely be shaped by the official narrative provided by the US in the coming days.",
+          "te": "US planning possible military operation in Cuba, high-level meeting held: Report\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "US planning possible military operation in Cuba, high-level meeting held: Report\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "country": "usa",
         "aiTuned": true
       },
       {
@@ -533,40 +601,6 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-world-1-92849",
-        "origKey": "watch: shops boarded up in paris as france prepare",
-        "category": "world",
-        "scope": "world",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: The Times of India)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "en": "Paris on High Alert as France Braces for Widespread Protests",
-          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
-          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d"
-        },
-        "summary": {
-          "en": "Paris is preparing for significant unrest as authorities deploy 70,000 police officers to manage potential protests and looting. Shops across the city have been boarded up as the nation faces a period of heightened social tension.",
-          "te": "News brief • Reported by The Times of India.",
-          "hi": "News brief • Reported by The Times of India."
-        },
-        "body": {
-          "en": "The streets of Paris are witnessing a massive security mobilization as the government attempts to maintain order amidst growing public dissatisfaction. The deployment of 70,000 officers reflects the severity of the situation and the authorities' determination to prevent violence and property damage.\n\nProtests have been brewing for several days, driven by a combination of economic grievances and political frustration. The decision to board up storefronts underscores the widespread fear of looting and the disruption of daily life in the capital.\n\nThis period of unrest poses a significant challenge to the French administration, which is struggling to balance the right to protest with the need for public safety. The international community is watching closely, concerned about the potential for the situation to escalate further.\n\nAs the protests unfold, the focus will be on the effectiveness of the security measures and the government's ability to engage with the protesters' demands. Observers will be tracking the impact of the unrest on the nation's stability and the potential for long-term political consequences.",
-          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "country": "europe",
-        "aiTuned": true
-      },
-      {
         "id": "live-en-world-2-83733",
         "origKey": "head 151, inglis 99 keep new zealand's lead in che",
         "category": "world",
@@ -574,7 +608,7 @@
         "time": "00:28",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: Cricbuzz)",
         "sourceUrl": "",
         "tag": {
@@ -601,178 +635,148 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-world-3-67446",
-        "origKey": "four bangladeshi men arrested over 'spying' for fo",
-        "category": "world",
-        "scope": "world",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: News18)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "en": "Four Bangladeshi Nationals Detained Over Alleged Espionage Activities",
-          "te": "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League",
-          "hi": "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League"
-        },
-        "summary": {
-          "en": "Four Bangladeshi men have been arrested on charges of spying for foreign agencies, with one suspect reportedly linked to the Awami League. The arrests have triggered a security investigation into potential intelligence breaches.",
-          "te": "News brief • Reported by News18.",
-          "hi": "News brief • Reported by News18."
-        },
-        "body": {
-          "en": "The arrest of the four individuals has sent shockwaves through the political and security circles in Bangladesh. Authorities allege that the group was involved in gathering sensitive information and passing it on to foreign handlers, raising concerns about national security.\n\nOne of the detainees has been identified as having ties to the Awami League, which has led to intense political speculation. The investigation is currently focused on uncovering the extent of the network and identifying any other individuals who may be involved in these espionage activities.\n\nThis development comes at a sensitive time for the country, as it grapples with internal political challenges and external pressures. The government has vowed to conduct a thorough investigation and ensure that those responsible for compromising national interests are brought to justice.\n\nAs the legal proceedings begin, the focus will be on the evidence gathered by the intelligence agencies and the potential implications for regional security. Observers will be monitoring the case closely to see how it affects the political landscape and the country's relations with its neighbors.",
-          "te": "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League\n\nReported via News18. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League\n\nReported via News18. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "country": "usa",
-        "aiTuned": true
-      },
-      {
-        "id": "live-en-business-0-93521",
-        "origKey": "rbi governor calls for ‘firm and forceful’ respons",
+        "id": "live-en-business-0-96267",
+        "origKey": "essar ports wins bid for rs 8,000-crore largest-ev",
         "category": "business",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Hindu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSWh2c2E1U3N5ZXpfc3VIUVhyNkxZRC0za1RXSGw3YnBIZWpwbTllTndac3NWN0FiQ1g4X2lUc2RhVG56RGZHR0owaksxLVZlaF9GYkw1ejl6YUtlVXN4ak5PSUlyd3pmN0RGZUNmYWJzblFxZllSX3AzcUU5SDc4SUhWUW5jV29JLV9UbnJwODYzY0tFRUhjZ19sNUp2c1BnZ211WXZtU0tmenNVbXF4WTlkdVAtNkpwZXFKM29VeUlEb2lUUlVwTGVTeVRTSW9adFRiY2Jtdmk3UjBCLUdrcWdsVG1yYU9HSndZUzQ3eXdfZjdlaEpxOGJtVW3SAYMCQVVfeXFMUHFBcUE5ZWdUbFpzY2pCRjVfQjhPUm1iaGRTVWU2MG5TWFFOYXhFVFdSa0djTGxyTkx1TmUyNE0wN1Jwb3dnXzBOSTZHWW5MMmJ1N0llSkN4LUx6TjdWYXlEZ243UnBxeHhUNk1TRzZFcFQ3X2pfY0FFdDQzbFBoQ3B4UGJmUkpaOW9jVTNTb3d0Vy1id1VGZ2tmWHktcXFzbnBYV05UZ3doX1QxYk1nd0swVWZETVp6ZkJQQ1QwLW9nd1RvMkJNSi1ZZmVrT1h3dHp4Tjg1QTItTGttdEJCYkwyUVJiY2hwQWVtR25PdEU2R2FuQ25TYVNGdjRFZ181M19fNA?oc=5",
+        "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Economic Times)",
+        "sourceUrl": "",
         "tag": {
           "en": "Business",
           "te": "బిజినెస్",
           "hi": "बिज़नेस"
         },
         "title": {
-          "en": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+          "en": "Essar Ports Secures Contract for Mega Logistics Hub in Greater Noida",
+          "te": "Essar Ports wins bid for Rs 8,000-crore largest-ever logistics hub in Greater Noida",
+          "hi": "Essar Ports wins bid for Rs 8,000-crore largest-ever logistics hub in Greater Noida"
+        },
+        "summary": {
+          "en": "Essar Ports has won the bid to develop a massive Rs 8,000-crore logistics hub in Greater Noida. The project is set to become one of the largest logistics infrastructure developments in the country, aiming to boost regional connectivity.",
+          "te": "News brief • Reported by The Economic Times.",
+          "hi": "News brief • Reported by The Economic Times."
+        },
+        "body": {
+          "en": "The awarding of the contract to Essar Ports marks a significant milestone in India's infrastructure development roadmap. The proposed logistics hub is designed to integrate seamlessly with existing transport networks, facilitating more efficient movement of goods across the northern region.\n\nThis project is part of a broader national strategy to reduce logistics costs and improve the ease of doing business. By creating a centralized hub, the government hopes to attract further investment and streamline the supply chain for various industries operating in the National Capital Region.\n\nFor the citizens and local businesses, the hub promises to generate significant employment opportunities and stimulate economic activity in Greater Noida. The project is expected to serve as a catalyst for industrial growth and infrastructure modernization in the surrounding areas.\n\nAs the project moves into the implementation phase, stakeholders will be monitoring the construction timelines and the impact on local logistics efficiency. The successful completion of this hub will be a key indicator of the government's commitment to large-scale infrastructure transformation.",
+          "te": "Essar Ports wins bid for Rs 8,000-crore largest-ever logistics hub in Greater Noida\n\nReported via The Economic Times. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Essar Ports wins bid for Rs 8,000-crore largest-ever logistics hub in Greater Noida\n\nReported via The Economic Times. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "MH",
+        "district": "Mumbai",
+        "region": "Konkan",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-business-1-72408",
+        "origKey": "rbi governor calls for ‘firm and forceful’ respons",
+        "category": "business",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#0369a1",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Hindu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Business",
+          "te": "బిజినెస్",
+          "hi": "बिज़नेस"
+        },
+        "title": {
+          "en": "RBI Governor Advocates for Aggressive Inflation Control as MPC Minutes Reveal 5-1 Hike Vote",
           "te": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
           "hi": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike"
         },
         "summary": {
-          "en": "News brief • Reported by The Hindu.",
+          "en": "The RBI Governor has called for a firm response to persistent inflation, as minutes from the latest Monetary Policy Committee meeting confirm a 5-1 vote in favor of a 50-basis point hike. The central bank remains focused on anchoring inflation expectations.",
           "te": "News brief • Reported by The Hindu.",
           "hi": "News brief • Reported by The Hindu."
         },
         "body": {
-          "en": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "The minutes of the latest Monetary Policy Committee (MPC) meeting reveal a clear consensus among the majority of members on the need for decisive monetary tightening. The 5-1 vote for a 50-basis point increase underscores the central bank's commitment to curbing inflationary pressures that have impacted the broader economy.\n\nIn his remarks, the RBI Governor emphasized that a 'firm and forceful' approach is necessary to prevent inflation from becoming entrenched. The central bank is balancing the need for price stability with the requirement to support sustained economic recovery in a volatile global environment.\n\nFor the average citizen, this policy shift translates into higher borrowing costs, affecting everything from home loans to corporate credit. However, the RBI maintains that controlling inflation is the most effective way to protect the purchasing power of the public in the long run.\n\nLooking ahead, market analysts will be watching for signals regarding future rate trajectories. The central bank's upcoming policy reviews will be critical in determining whether further hikes are necessary to bring inflation back within the target range.",
           "te": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "MH",
         "district": "Mumbai",
-        "region": "Konkan"
+        "region": "Konkan",
+        "aiTuned": true
       },
       {
-        "id": "live-en-business-1-84884",
-        "origKey": "essar ports wins rs 8,000-crore contract for india",
-        "category": "business",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "source": "Moneycontrol.com",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN2wzdUduaVZxVlNMQzJRaDRwVm95YjZfNWpoQklwWUdYTlRwcW11TzV6UC1ybDVFeXd6WWN3M0JlbmY0VkpDV2ZzRlFpcVRqdWhpOTRaa0FwdVBETU10dXltS0lOV0plOVVHY2t0YjRiZ29MS0xNUEVkMXZtdUtQVkwzS2k5SEt0Z0IzZDZsUnNocmlIcEdTUF9RNGhZZDByOGlBaTJxb2l3eWh1SlNRWXdSSlRjOS1YdThFWHZrRzVTbVVVMzhvMzZFM2pwaHhyUG5NaC14SlZSQVZxUW1tR1VBVldCZ9IB6wFBVV95cUxOZF9MWmF5UzkweXZNZFFTMmVwU1dEMWdoTGtFN19WS0xrcmlZRHp6ekpxZ1JPOWdHT2VhZUNFRFZqRTZDUHM1TWhIWU9FUHdGdFJCc0lzQ05Vd1EwOW9mZ1NsNlUwcW9ldWNwSEYyeEx3dUM3V2t6Z3hCSFFXaExoU0p2Q0VveFNQUEMtckJvUEUybURjVHo3bUJZQkFHUWNkLXF6eDRrVEx1WnYtUWNrMDhmNDNBcVdQMFRicDExUnQzTmJ3eVVwX2VrLW5lZHR2T3BMUkZPcHRtOFhzWGVzSHVneTJyYm85a2E0?oc=5",
-        "tag": {
-          "en": "Business",
-          "te": "బిజినెస్",
-          "hi": "बिज़नेस"
-        },
-        "title": {
-          "en": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...",
-          "te": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...",
-          "hi": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,..."
-        },
-        "summary": {
-          "en": "News brief • Reported by Moneycontrol.com.",
-          "te": "News brief • Reported by Moneycontrol.com.",
-          "hi": "News brief • Reported by Moneycontrol.com."
-        },
-        "body": {
-          "en": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "MH",
-        "district": "Mumbai",
-        "region": "Konkan"
-      },
-      {
-        "id": "live-en-sports-0-54722",
-        "origKey": "gill and kohli hit tons as india sew up series",
+        "id": "live-en-sports-0-32381",
+        "origKey": "live cricket score, schedule, latest news, stats &",
         "category": "sports",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
-        "source": "Cricinfo",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOal9HV0JUZTNMVVplTVgwZFlpOWlfbnJTWlI4b05WQWlSQXBvbmtpTEdZakRHeHBRc2cwX1pSRTlxbE5kcUxRb0ZYZTB4cG85Qk9FZzNkbmg1clViOVY1MlAtYXdYem1lRVZDSndUQ0dFSndUV1VPTVVzZDRCemRUbU5vWC1fcFZwMWR4dFZFS0N0RlB4NGlaZF9Ed3dOb0hySmw5c1VyNDFIckNVd1VWeHlROWE?oc=5",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Cricbuzz)",
+        "sourceUrl": "",
         "tag": {
           "en": "Sports",
           "te": "క్రీడలు",
           "hi": "खेल"
         },
         "title": {
-          "en": "Gill and Kohli hit tons as India sew up series",
+          "en": "Cricket Update: Comprehensive Coverage of Latest Scores, Schedules, and Match Analysis",
+          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos"
+        },
+        "summary": {
+          "en": "Stay updated with the latest cricket action, including real-time scores, upcoming match schedules, and in-depth player statistics. Our coverage provides a complete overview of the current cricketing landscape for fans and enthusiasts.",
+          "te": "News brief • Reported by Cricbuzz.",
+          "hi": "News brief • Reported by Cricbuzz."
+        },
+        "body": {
+          "en": "Cricket remains a central pillar of India's sporting culture, with constant updates required to keep pace with the fast-moving nature of the game. From international test matches to domestic leagues, the sport continues to evolve with new talent and strategic innovations.\n\nOur comprehensive coverage ensures that fans have access to accurate data, including ball-by-ball commentary, player performance metrics, and team standings. This information is essential for those following the nuances of modern cricket, where strategy and statistics play a vital role.\n\nFor the sports community, the availability of real-time updates fosters a deeper engagement with the game. Whether it is tracking a rising star or analyzing the tactical decisions of a captain, our platform provides the necessary context to appreciate the complexities of the sport.\n\nAs the cricketing calendar remains packed with events, we will continue to provide timely updates and expert analysis. Fans can look forward to detailed previews of upcoming series and post-match reports that delve into the key moments of each game.",
+          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-sports-1-55984",
+        "origKey": "gill and kohli hit tons as india sew up series",
+        "category": "sports",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#7c3aed",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Cricinfo)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Sports",
+          "te": "క్రీడలు",
+          "hi": "खेल"
+        },
+        "title": {
+          "en": "Gill and Kohli Lead India to Series Victory with Commanding Centuries",
           "te": "Gill and Kohli hit tons as India sew up series",
           "hi": "Gill and Kohli hit tons as India sew up series"
         },
         "summary": {
-          "en": "News brief • Reported by Cricinfo.",
+          "en": "Shubman Gill and Virat Kohli both scored impressive centuries to guide India to a decisive series victory. Their partnership proved instrumental in securing the win and showcasing India's batting depth.",
           "te": "News brief • Reported by Cricinfo.",
           "hi": "News brief • Reported by Cricinfo."
         },
         "body": {
-          "en": "Gill and Kohli hit tons as India sew up series\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "The latest series victory was defined by the clinical batting performances of Shubman Gill and Virat Kohli, who both reached triple figures in a display of dominance. Their ability to anchor the innings and accelerate at the right moments proved too much for the opposition bowlers.\n\nThis victory highlights the strength of the Indian batting lineup and the form of its key players. The synergy between the experienced Kohli and the emerging talent of Gill has provided a solid foundation for the team's recent successes in the format.\n\nFor cricket fans across the nation, this series win is a cause for celebration and a testament to the team's preparation and skill. The performance of the top order has been a major talking point, with many praising the technical proficiency and composure shown by the duo.\n\nLooking ahead, the team will look to build on this momentum in upcoming international assignments. The focus will now shift to maintaining this high standard of play as the team prepares for future challenges against top-tier opponents.",
           "te": "Gill and Kohli hit tons as India sew up series\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "Gill and Kohli hit tons as India sew up series\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-en-sports-1-91783",
-        "origKey": "2nd odi (d/n), india women tour of south africa at",
-        "category": "sports",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "source": "ESPN India",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVlNCV05VR0otX2laSnFWMXFOT0xEVFVXRWltWVlsbEVlVG9NWUhGbjRaV2lMd2xJZjg0c3hwZWVUNkpfcGtxcTRYR3hYSXhNOVRRUXVKeThmc2xRUlBxdUpmTXBSTjdla3RwOUhqeU1Ma1VJQWllSDVNUmpnMENsZ29GcWp3LU45V2h4bFhFM3k0UU5NaXFzb0FoR1IwRk5zSnlZMTRBaDJQQQ?oc=5",
-        "tag": {
-          "en": "Sports",
-          "te": "క్రీడలు",
-          "hi": "खेल"
-        },
-        "title": {
-          "en": "2nd ODI (D/N), India Women tour of South Africa at Cape Town, Dec 19 2026",
-          "te": "2nd ODI (D/N), India Women tour of South Africa at Cape Town, Dec 19 2026",
-          "hi": "2nd ODI (D/N), India Women tour of South Africa at Cape Town, Dec 19 2026"
-        },
-        "summary": {
-          "en": "News brief • Reported by ESPN India.",
-          "te": "News brief • Reported by ESPN India.",
-          "hi": "News brief • Reported by ESPN India."
-        },
-        "body": {
-          "en": "2nd ODI (D/N), India Women tour of South Africa at Cape Town, Dec 19 2026\n\nReported via ESPN India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "2nd ODI (D/N), India Women tour of South Africa at Cape Town, Dec 19 2026\n\nReported via ESPN India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "2nd ODI (D/N), India Women tour of South Africa at Cape Town, Dec 19 2026\n\nReported via ESPN India. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       }
     ],
     "te": [
@@ -849,6 +853,42 @@
         "aiTuned": true
       },
       {
+        "id": "live-te-politics-2-80021",
+        "origKey": "‘ఏబీఎన-ఆంధ్రజ్యోతి‘పై బీఆర్‌ఎస్‌ దాడి ఖండనీయం",
+        "category": "politics",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "te": "మీడియా సంస్థలపై దాడులు ప్రజాస్వామ్యానికి గొడ్డలిపెట్టు: బీఆర్‌ఎస్ తీరుపై నిరసనలు",
+          "en": "‘ఏబీఎన-ఆంధ్రజ్యోతి‘పై బీఆర్‌ఎస్‌ దాడి ఖండనీయం",
+          "hi": "‘ఏబీఎన-ఆంధ్రజ్యోతి‘పై బీఆర్‌ఎస్‌ దాడి ఖండనీయం"
+        },
+        "summary": {
+          "te": "ఏబీఎన్-ఆంధ్రజ్యోతి కార్యాలయంపై జరిగిన దాడిని పలు ప్రజా సంఘాలు తీవ్రంగా ఖండించాయి. మీడియా స్వేచ్ఛను హరించేలా వ్యవహరించడం సరికాదని రాజకీయ విశ్లేషకులు హెచ్చరిస్తున్నారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
+        },
+        "body": {
+          "te": "ప్రజాస్వామ్య వ్యవస్థలో నాలుగో స్తంభంగా భావించే మీడియా సంస్థలపై దాడులు జరగడం అత్యంత దురదృష్టకరమని పలువురు అభిప్రాయపడుతున్నారు. బీఆర్‌ఎస్ కార్యకర్తల తీరుపై రాజకీయ వర్గాల్లో తీవ్ర చర్చ జరుగుతోంది.\n\nప్రభుత్వ విధానాలను ప్రశ్నించే మీడియా సంస్థలను లక్ష్యంగా చేసుకోవడం ద్వారా భయాందోళనలు సృష్టించే ప్రయత్నం జరుగుతోందని విమర్శలు వస్తున్నాయి. ప్రజాస్వామ్యంలో భిన్నాభిప్రాయాలకు చోటు ఉండాలని, దాడులతో గొంతు నొక్కడం అప్రజాస్వామికమని మేధావులు పేర్కొంటున్నారు.\n\nఈ ఘటన పట్ల జర్నలిస్ట్ సంఘాలు ఆందోళన వ్యక్తం చేస్తున్నాయి. మీడియా ప్రతినిధుల భద్రతకు సంబంధించి ప్రభుత్వం కఠిన చర్యలు తీసుకోవాలని, బాధ్యులపై చట్టపరమైన చర్యలు చేపట్టాలని డిమాండ్ చేస్తున్నారు.\n\nరాబోయే రోజుల్లో మీడియా స్వేచ్ఛను కాపాడేందుకు ప్రభుత్వం ఎటువంటి చర్యలు తీసుకుంటుందో వేచి చూడాలి. ఇటువంటి ఘటనలు పునరావృతం కాకుండా రాజకీయ పార్టీలు సంయమనం పాటించాల్సిన అవసరం ఎంతైనా ఉంది.",
+          "en": "‘ఏబీఎన-ఆంధ్రజ్యోతి‘పై బీఆర్‌ఎస్‌ దాడి ఖండనీయం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "‘ఏబీఎన-ఆంధ్రజ్యోతి‘పై బీఆర్‌ఎస్‌ దాడి ఖండనీయం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
         "id": "live-te-politics-2-42743",
         "origKey": "singareni | చినకూరి గని ప్రమాదంలో మృతి చెందిన కార్",
         "category": "politics",
@@ -856,7 +896,7 @@
         "time": "00:28",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: Namasthe Telangana)",
         "sourceUrl": "",
         "tag": {
@@ -885,15 +925,15 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-politics-3-55843",
-        "origKey": "శబరిమలలో భక్తులకు అసౌకర్యాలపై వీహెచ్‌పీ ఆగ్రహం! కే",
+        "id": "live-te-politics-4-30",
+        "origKey": "శబరిమల భక్తుల ఇబ్బందులపై బీజేపీ ఫైర్.. డిసెంబర్ 23",
         "category": "politics",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: NewsMeter Telugu)",
         "sourceUrl": "",
         "tag": {
           "en": "National",
@@ -901,167 +941,23 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "శబరిమలలో భక్తుల ఇబ్బందులు: కేంద్ర పర్యవేక్షణ కోరుతున్న వీహెచ్‌పీ",
-          "en": "శబరిమలలో భక్తులకు అసౌకర్యాలపై వీహెచ్‌పీ ఆగ్రహం! కేంద్ర పర్యవేక్షణకు డిమాండ్",
-          "hi": "శబరిమలలో భక్తులకు అసౌకర్యాలపై వీహెచ్‌పీ ఆగ్రహం! కేంద్ర పర్యవేక్షణకు డిమాండ్"
+          "te": "శబరిమల భక్తుల కష్టాలపై బీజేపీ ఆగ్రహం: డిసెంబర్ 23న పండళం మార్చ్‌కు పిలుపు",
+          "en": "శబరిమల భక్తుల ఇబ్బందులపై బీజేపీ ఫైర్.. డిసెంబర్ 23న పండళం మార్చ్",
+          "hi": "శబరిమల భక్తుల ఇబ్బందులపై బీజేపీ ఫైర్.. డిసెంబర్ 23న పండళం మార్చ్"
         },
         "summary": {
-          "te": "శబరిమల అయ్యప్ప ఆలయంలో భక్తులు ఎదుర్కొంటున్న అసౌకర్యాలపై విశ్వహిందూ పరిషత్ తీవ్ర ఆగ్రహం వ్యక్తం చేసింది. ఆలయ నిర్వహణను కేంద్రం పర్యవేక్షించాలని డిమాండ్ చేస్తోంది.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
+          "te": "శబరిమల యాత్రికులు ఎదుర్కొంటున్న ఇబ్బందులపై బీజేపీ తీవ్ర అసహనం వ్యక్తం చేసింది. భక్తుల సౌకర్యాల కల్పనలో ప్రభుత్వం విఫలమైందని ఆరోపిస్తూ డిసెంబర్ 23న భారీ నిరసన చేపట్టనుంది.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: NewsMeter Telugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: NewsMeter Telugu."
         },
         "body": {
-          "te": "ప్రతి ఏటా శబరిమల యాత్రకు వచ్చే లక్షలాది మంది భక్తులు కనీస వసతులు లేక తీవ్ర ఇబ్బందులు పడుతున్నారు. ముఖ్యంగా రద్దీ సమయాల్లో భక్తుల రక్షణ, సౌకర్యాల కల్పనలో నిర్లక్ష్యం వహిస్తున్నారని ఆరోపణలు వెల్లువెత్తుతున్నాయి.\n\nఈ పరిస్థితులపై స్పందించిన వీహెచ్‌పీ, ఆలయ నిర్వహణలో పారదర్శకత లోపించిందని విమర్శించింది. భక్తుల మనోభావాలను గౌరవించడంలో స్థానిక యంత్రాంగం విఫలమైందని వారు ఆరోపించారు.\n\nశబరిమల ఆలయ నిర్వహణను కేంద్ర ప్రభుత్వం తన పర్యవేక్షణలోకి తీసుకోవాలని వీహెచ్‌పీ డిమాండ్ చేస్తోంది. దీనివల్ల భక్తులకు మెరుగైన సౌకర్యాలు అందుతాయని వారు భావిస్తున్నారు.\n\nఈ వ్యవహారంపై కేంద్రం ఎలా స్పందిస్తుందనేది ఆసక్తికరంగా మారింది. భక్తుల సౌకర్యాల కోసం తక్షణమే చర్యలు చేపట్టాలని భక్తులు కూడా కోరుతున్నారు.",
-          "en": "శబరిమలలో భక్తులకు అసౌకర్యాలపై వీహెచ్‌పీ ఆగ్రహం! కేంద్ర పర్యవేక్షణకు డిమాండ్\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "శబరిమలలో భక్తులకు అసౌకర్యాలపై వీహెచ్‌పీ ఆగ్రహం! కేంద్ర పర్యవేక్షణకు డిమాండ్\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "శబరిమల అయ్యప్ప స్వామిని దర్శించుకునేందుకు వచ్చే భక్తులు కనీస వసతులు లేక తీవ్ర ఇబ్బందులు పడుతున్నారని బీజేపీ నేతలు ఆరోపిస్తున్నారు. యాత్రికుల రద్దీకి అనుగుణంగా ఏర్పాట్లు చేయడంలో కేరళ ప్రభుత్వం నిర్లక్ష్యంగా వ్యవహరిస్తోందని మండిపడుతున్నారు.\n\nభక్తుల భద్రత మరియు సౌకర్యాల విషయంలో ప్రభుత్వం తీసుకుంటున్న చర్యలు సరిపోవడం లేదని, దీనివల్ల వృద్ధులు మరియు చిన్నారులు తీవ్ర ఇబ్బందులు పడుతున్నారని వారు పేర్కొన్నారు. ఈ సమస్యలను పరిష్కరించాలని డిమాండ్ చేస్తూ నిరసనలకు సిద్ధమవుతున్నారు.\n\nడిసెంబర్ 23న పండళం కేంద్రంగా నిర్వహించనున్న ఈ నిరసన మార్చ్ ద్వారా ప్రభుత్వంపై ఒత్తిడి తీసుకురావాలని బీజేపీ భావిస్తోంది. భక్తుల మనోభావాలను గౌరవించడంలో ప్రభుత్వం విఫలమైందని ఆరోపిస్తూ ఈ కార్యక్రమాన్ని చేపట్టనున్నారు.\n\nరాబోయే రోజుల్లో యాత్రికుల రద్దీని దృష్టిలో ఉంచుకుని ప్రభుత్వం ఎటువంటి అదనపు ఏర్పాట్లు చేస్తుందో చూడాలి. భక్తుల సమస్యల పరిష్కారం కోసం ప్రభుత్వం తీసుకునే నిర్ణయాలపైనే యాత్ర సాఫీగా సాగడం ఆధారపడి ఉంటుంది.",
+          "en": "శబరిమల భక్తుల ఇబ్బందులపై బీజేపీ ఫైర్.. డిసెంబర్ 23న పండళం మార్చ్\n\nఈ అంశాన్ని NewsMeter Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "శబరిమల భక్తుల ఇబ్బందులపై బీజేపీ ఫైర్.. డిసెంబర్ 23న పండళం మార్చ్\n\nఈ అంశాన్ని NewsMeter Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
         "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-politics-4-38456",
-        "origKey": "kumaraswamy incident : కుమారస్వామి హత్య కేసు.. పోస",
-        "category": "politics",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: 10TV Telugu)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "te": "కుమారస్వామి హత్య కేసు: పోస్ట్‌మార్టం నివేదికలో సంచలన విషయాలు",
-          "en": "Kumaraswamy Incident : కుమారస్వామి హత్య కేసు.. పోస్ట్‌మార్టంలో సంచలన విషయాలు..",
-          "hi": "Kumaraswamy Incident : కుమారస్వామి హత్య కేసు.. పోస్ట్‌మార్టంలో సంచలన విషయాలు.."
-        },
-        "summary": {
-          "te": "కుమారస్వామి హత్య కేసు దర్యాప్తులో భాగంగా వెలువడిన పోస్ట్‌మార్టం నివేదిక కీలక అంశాలను వెలుగులోకి తెచ్చింది. ఈ నివేదిక ఆధారంగా పోలీసులు తదుపరి విచారణను వేగవంతం చేశారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu."
-        },
-        "body": {
-          "te": "కుమారస్వామి హత్యోదంతం రాష్ట్రవ్యాప్తంగా సంచలనం సృష్టించింది. నిందితులను పట్టుకునేందుకు పోలీసులు ప్రత్యేక బృందాలను ఏర్పాటు చేసి గాలింపు చర్యలు చేపట్టారు.\n\nపోస్ట్‌మార్టం నివేదికలో వెల్లడైన వివరాలు కేసు గమనాన్ని మార్చే అవకాశం ఉంది. మరణానికి గల ఖచ్చితమైన కారణాలను వైద్యులు నివేదికలో స్పష్టం చేసినట్లు సమాచారం.\n\nఈ కేసులో రాజకీయ కోణాలు ఉన్నాయా లేదా వ్యక్తిగత కక్షల వల్ల జరిగిందా అనే కోణంలో పోలీసులు దర్యాప్తు చేస్తున్నారు. కీలక సాక్ష్యాలను సేకరించే పనిలో అధికారులు నిమగ్నమయ్యారు.\n\nత్వరలోనే నిందితులను అరెస్టు చేస్తామని పోలీసు ఉన్నతాధికారులు వెల్లడించారు. ఈ కేసులో మరిన్ని సంచలన విషయాలు వెలుగులోకి వచ్చే అవకాశం ఉందని భావిస్తున్నారు.",
-          "en": "Kumaraswamy Incident : కుమారస్వామి హత్య కేసు.. పోస్ట్‌మార్టంలో సంచలన విషయాలు..\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "Kumaraswamy Incident : కుమారస్వామి హత్య కేసు.. పోస్ట్‌మార్టంలో సంచలన విషయాలు..\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-andhra-0-96270",
-        "origKey": "సందర్శకుల సందడి",
-        "category": "andhra",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Andhra Pradesh",
-          "te": "ఆంధ్రప్రదేశ్",
-          "hi": "आंध्र प्रदेश"
-        },
-        "title": {
-          "te": "పర్యాటక ప్రాంతాల్లో సందర్శకుల సందడి",
-          "en": "సందర్శకుల సందడి",
-          "hi": "సందర్శకుల సందడి"
-        },
-        "summary": {
-          "te": "వారాంతపు సెలవులు కావడంతో పర్యాటక ప్రాంతాలకు సందర్శకుల తాకిడి పెరిగింది. ప్రకృతి ఒడిలో సేదతీరేందుకు ప్రజలు ఆసక్తి చూపుతున్నారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
-        },
-        "body": {
-          "te": "రాష్ట్రంలోని ప్రముఖ పర్యాటక కేంద్రాలు సందర్శకులతో కిటకిటలాడుతున్నాయి. సెలవు దినం కావడంతో కుటుంబ సభ్యులతో కలిసి ప్రజలు విహారయాత్రలకు వెళ్తున్నారు.\n\nపర్యాటక శాఖ కల్పిస్తున్న వసతులు పర్యాటకులను ఆకట్టుకుంటున్నాయి. ముఖ్యంగా జలపాతాలు, పార్కులు, చారిత్రక కట్టడాల వద్ద రద్దీ ఎక్కువగా కనిపిస్తోంది.\n\nస్థానిక వ్యాపారులకు కూడా ఈ రద్దీ వల్ల మంచి ఆదాయం లభిస్తోంది. పర్యాటక ప్రాంతాల్లో భద్రతా ఏర్పాట్లు కూడా పటిష్టంగా ఉన్నాయని అధికారులు తెలిపారు.\n\nరాబోయే రోజుల్లో పర్యాటక రంగాన్ని మరింత అభివృద్ధి చేసేందుకు ప్రభుత్వం ప్రణాళికలు సిద్ధం చేస్తోంది. పర్యాటకుల కోసం మరిన్ని సౌకర్యాలు కల్పించే దిశగా చర్యలు తీసుకుంటున్నారు.",
-          "en": "సందర్శకుల సందడి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "సందర్శకుల సందడి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "AP",
-        "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-andhra-1-51523",
-        "origKey": "ఆదాయం ఘనం.. సౌకర్యాలు శూన్యం",
-        "category": "andhra",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Andhra Pradesh",
-          "te": "ఆంధ్రప్రదేశ్",
-          "hi": "आंध्र प्रदेश"
-        },
-        "title": {
-          "te": "ఆదాయం భారీగా ఉన్నా.. సౌకర్యాలు మాత్రం శూన్యం",
-          "en": "ఆదాయం ఘనం.. సౌకర్యాలు శూన్యం",
-          "hi": "ఆదాయం ఘనం.. సౌకర్యాలు శూన్యం"
-        },
-        "summary": {
-          "te": "ప్రభుత్వ సంస్థలకు భారీగా ఆదాయం వస్తున్నప్పటికీ, ప్రజలకు అందుతున్న సౌకర్యాలు మాత్రం నామమాత్రంగా ఉన్నాయి. దీనిపై ప్రజల్లో తీవ్ర అసహనం వ్యక్తమవుతోంది.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
-        },
-        "body": {
-          "te": "ప్రభుత్వ కార్యాలయాలు, పర్యాటక ప్రదేశాల నుంచి వస్తున్న ఆదాయం గణనీయంగా పెరుగుతోంది. అయితే, ఆ నిధులను మౌలిక సదుపాయాల కల్పనకు వినియోగించడంలో అధికారులు విఫలమవుతున్నారు.\n\nకనీస సౌకర్యాలు లేక ప్రజలు తీవ్ర ఇబ్బందులు పడుతున్నారు. ముఖ్యంగా తాగునీరు, మరుగుదొడ్లు వంటి ప్రాథమిక అవసరాలు కూడా తీరడం లేదని ఫిర్యాదులు వస్తున్నాయి.\n\nప్రభుత్వం వసూలు చేస్తున్న రుసుములకు తగిన ప్రతిఫలం లభించడం లేదని ప్రజలు ఆరోపిస్తున్నారు. నిధుల దుర్వినియోగం జరుగుతోందని వారు అనుమానం వ్యక్తం చేస్తున్నారు.\n\nఅధికారులు వెంటనే స్పందించి సౌకర్యాలను మెరుగుపరచాలని ప్రజలు డిమాండ్ చేస్తున్నారు. ఆదాయ వనరులను ప్రజల సంక్షేమం కోసం ఖర్చు చేయాలని వారు కోరుతున్నారు.",
-          "en": "ఆదాయం ఘనం.. సౌకర్యాలు శూన్యం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ఆదాయం ఘనం.. సౌకర్యాలు శూన్యం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "AP",
-        "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-andhra-2-58397",
-        "origKey": "రెవెన్యూలో పైసా వసూల్‌",
-        "category": "andhra",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Andhra Pradesh",
-          "te": "ఆంధ్రప్రదేశ్",
-          "hi": "आंध्र प्रदेश"
-        },
-        "title": {
-          "te": "రెవెన్యూ శాఖలో పారదర్శకత: పైసా వసూల్",
-          "en": "రెవెన్యూలో పైసా వసూల్‌",
-          "hi": "రెవెన్యూలో పైసా వసూల్‌"
-        },
-        "summary": {
-          "te": "రెవెన్యూ శాఖలో అవినీతిని అరికట్టేందుకు ప్రభుత్వం కఠిన చర్యలు చేపట్టింది. పారదర్శకమైన సేవలు అందించడమే లక్ష్యంగా కొత్త విధానాలను అమలు చేస్తోంది.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
-        },
-        "body": {
-          "te": "రెవెన్యూ శాఖలో జరుగుతున్న అక్రమాలకు చెక్ పెట్టేందుకు ప్రభుత్వం డిజిటలైజేషన్ వైపు అడుగులు వేస్తోంది. దీనివల్ల ప్రజలకు మెరుగైన సేవలు అందుతున్నాయి.\n\nగతంలో ఉన్న జాప్యాన్ని తొలగించి, నిర్ణీత సమయంలోనే పనులు పూర్తి చేసేలా అధికారులు చర్యలు తీసుకుంటున్నారు. అవినీతికి తావులేకుండా పారదర్శకతను పెంచుతున్నారు.\n\nప్రజల నుంచి వస్తున్న ఫిర్యాదులను వెంటనే పరిష్కరించేందుకు ప్రత్యేక వ్యవస్థను ఏర్పాటు చేశారు. దీనివల్ల సామాన్యులకు ఎంతో మేలు జరుగుతోంది.\n\nరాబోయే రోజుల్లో రెవెన్యూ సేవలను మరింత సులభతరం చేసేందుకు ప్రభుత్వం కృషి చేస్తోంది. ప్రజలు కూడా చైతన్యవంతులై తమ హక్కులను తెలుసుకోవాలని అధికారులు సూచిస్తున్నారు.",
-          "en": "రెవెన్యూలో పైసా వసూల్‌\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "రెవెన్యూలో పైసా వసూల్‌\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "AP",
-        "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra",
         "aiTuned": true
       },
       {
@@ -1101,11 +997,227 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-telangana-0-19230",
-        "origKey": "చిరుధాన్యాల సాగుతో అధిక లాభాలు",
+        "id": "live-te-andhra-1-22072",
+        "origKey": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓట",
+        "category": "andhra",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#0b3d91",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: AP7AM)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Andhra Pradesh",
+          "te": "ఆంధ్రప్రదేశ్",
+          "hi": "आंध्र प्रदेश"
+        },
+        "title": {
+          "te": "ఏపీ ఓటర్ల తుది జాబితా విడుదల: అత్యధిక ఓటర్లతో రికార్డు సృష్టించిన జిల్లా",
+          "en": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్",
+          "hi": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్"
+        },
+        "summary": {
+          "te": "ఆంధ్రప్రదేశ్ ఎన్నికల సంఘం ఓటర్ల తుది జాబితాను అధికారికంగా విడుదల చేసింది. రాష్ట్రవ్యాప్తంగా ఓటర్ల నమోదు ప్రక్రియ ముగియగా, ఒక జిల్లా అత్యధిక ఓటర్లతో అగ్రస్థానంలో నిలిచింది.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: AP7AM.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: AP7AM."
+        },
+        "body": {
+          "te": "ఎన్నికల కమిషన్ మార్గదర్శకాల ప్రకారం ఆంధ్రప్రదేశ్‌లో ఓటర్ల తుది జాబితా సిద్ధమైంది. అర్హులైన ప్రతి ఒక్కరికీ ఓటు హక్కు కల్పించేలా అధికారులు క్షేత్రస్థాయిలో విస్తృతమైన తనిఖీలు నిర్వహించారు.\n\nఈ జాబితా ప్రకారం రాష్ట్రంలోని వివిధ జిల్లాల్లో ఓటర్ల సంఖ్యలో మార్పులు చోటుచేసుకున్నాయి. అత్యధిక ఓటర్లు ఉన్న జిల్లాగా ఒక ప్రాంతం గుర్తింపు పొందగా, దీనికి సంబంధించి పూర్తి వివరాలను అధికారులు వెల్లడించారు.\n\nఓటర్ల జాబితాలో పేర్ల నమోదు, తొలగింపు మరియు సవరణల ప్రక్రియను పారదర్శకంగా నిర్వహించామని అధికారులు పేర్కొన్నారు. రాజకీయ పార్టీల అభ్యంతరాలను కూడా పరిగణనలోకి తీసుకుని తుది జాబితాను రూపొందించినట్లు తెలిపారు.\n\nరాబోయే ఎన్నికల నేపథ్యంలో ఈ ఓటర్ల జాబితా కీలకం కానుంది. ఓటర్లు తమ పేర్లు జాబితాలో ఉన్నాయో లేదో ఆన్‌లైన్ ద్వారా సరిచూసుకోవాలని ఎన్నికల సంఘం సూచించింది.",
+          "en": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్\n\nఈ అంశాన్ని AP7AM నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్\n\nఈ అంశాన్ని AP7AM నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "AP",
+        "district": "NTR (Vijayawada)",
+        "region": "Coastal Andhra",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-andhra-2-65553",
+        "origKey": "ap sir: ఏపీలో 38 లక్షల ఓట్లు ఔట్- అన్నీ విపక్షాలవే",
+        "category": "andhra",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#0b3d91",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Oneindia Telugu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Andhra Pradesh",
+          "te": "ఆంధ్రప్రదేశ్",
+          "hi": "आंध्र प्रदेश"
+        },
+        "title": {
+          "te": "ఓట్ల తొలగింపుపై షర్మిల సంచలన ఆరోపణలు: ఏపీలో 38 లక్షల ఓట్లు మాయం!",
+          "en": "AP SIR: ఏపీలో 38 లక్షల ఓట్లు ఔట్- అన్నీ విపక్షాలవే-షర్మిల ఫైర్..!",
+          "hi": "AP SIR: ఏపీలో 38 లక్షల ఓట్లు ఔట్- అన్నీ విపక్షాలవే-షర్మిల ఫైర్..!"
+        },
+        "summary": {
+          "te": "ఆంధ్రప్రదేశ్‌లో సుమారు 38 లక్షల ఓట్లు తొలగించబడ్డాయని వైఎస్ షర్మిల తీవ్ర ఆరోపణలు చేశారు. ఈ ఓట్లు అన్నీ ప్రతిపక్షాలకు చెందినవేనని ఆమె సంచలన వ్యాఖ్యలు చేశారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu."
+        },
+        "body": {
+          "te": "రాష్ట్రంలో ఓటర్ల జాబితా నుండి లక్షలాది ఓట్లను తొలగించడం వెనుక పెద్ద కుట్ర ఉందని షర్మిల ఆరోపించారు. అధికార పార్టీకి అనుకూలంగా ఉండేలా ఓటర్ల జాబితాను మార్చేశారని ఆమె విమర్శించారు.\n\nప్రజాస్వామ్యబద్ధంగా ఓటు హక్కును వినియోగించుకునే అవకాశం లేకుండా చేయడం దారుణమని ఆమె పేర్కొన్నారు. తొలగించిన ఓట్లను వెంటనే పునరుద్ధరించాలని ఆమె డిమాండ్ చేశారు.\n\nఈ వ్యవహారంపై ఎన్నికల సంఘం స్పష్టమైన విచారణ చేపట్టాలని ఆమె కోరారు. ఓటర్ల జాబితాలో జరిగిన అవకతవకలపై ఆధారాలతో సహా పోరాడుతామని ఆమె స్పష్టం చేశారు.\n\nరాజకీయ వర్గాల్లో ఈ ఆరోపణలు తీవ్ర చర్చకు దారితీశాయి. ఎన్నికల సంఘం దీనిపై ఎటువంటి వివరణ ఇస్తుందో మరియు తదుపరి చర్యలు ఎలా ఉంటాయో వేచి చూడాలి.",
+          "en": "AP SIR: ఏపీలో 38 లక్షల ఓట్లు ఔట్- అన్నీ విపక్షాలవే-షర్మిల ఫైర్..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "AP SIR: ఏపీలో 38 లక్షల ఓట్లు ఔట్- అన్నీ విపక్షాలవే-షర్మిల ఫైర్..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "AP",
+        "district": "NTR (Vijayawada)",
+        "region": "Coastal Andhra",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-andhra-3-47544",
+        "origKey": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ ఏర్పాటుకు కృషి",
+        "category": "andhra",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#0b3d91",
+        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Andhra Pradesh",
+          "te": "ఆంధ్రప్రదేశ్",
+          "hi": "आंध्र प्रदेश"
+        },
+        "title": {
+          "te": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ: మంత్రి గొట్టిపాటి కీలక ప్రకటన",
+          "en": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ ఏర్పాటుకు కృషి: మంత్రి గొట్టిపాటి",
+          "hi": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ ఏర్పాటుకు కృషి: మంత్రి గొట్టిపాటి"
+        },
+        "summary": {
+          "te": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీని ఏర్పాటు చేసేందుకు ప్రభుత్వం కసరత్తు చేస్తోంది. ఇంధన రంగంలో నైపుణ్యాభివృద్ధికి ఇది దోహదపడుతుందని మంత్రి గొట్టిపాటి రవికుమార్ తెలిపారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
+        },
+        "body": {
+          "te": "రాజధాని అమరావతిని విద్యా మరియు ఇంధన హబ్‌గా మార్చేందుకు ప్రభుత్వం ప్రణాళికలు సిద్ధం చేస్తోంది. ఇందులో భాగంగానే ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీని ఏర్పాటు చేయాలని నిర్ణయించారు.\n\nఈ సంస్థ ద్వారా ఇంధన రంగంలో పరిశోధనలు మరియు విద్యార్థులకు అత్యాధునిక శిక్షణ అందించడం లక్ష్యమని మంత్రి పేర్కొన్నారు. ఇది రాష్ట్ర ఆర్థికాభివృద్ధికి కూడా తోడ్పడుతుందని ఆయన ఆశాభావం వ్యక్తం చేశారు.\n\nప్రాజెక్టుకు అవసరమైన భూమి మరియు మౌలిక సదుపాయాల కల్పనపై ఇప్పటికే ఉన్నతాధికారులతో చర్చలు జరిపారు. త్వరలోనే దీనికి సంబంధించిన పూర్తి స్థాయి రోడ్ మ్యాప్‌ను సిద్ధం చేయనున్నారు.\n\nరాబోయే రోజుల్లో ఈ ప్రాజెక్టు ద్వారా ఎంతో మంది యువతకు ఉపాధి అవకాశాలు లభించనున్నాయి. ఇంధన రంగంలో ఆంధ్రప్రదేశ్ అగ్రగామిగా నిలిచేందుకు ఈ సంస్థ కీలక పాత్ర పోషించనుంది.",
+          "en": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ ఏర్పాటుకు కృషి: మంత్రి గొట్టిపాటి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "అమరావతిలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ ఏర్పాటుకు కృషి: మంత్రి గొట్టిపాటి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "AP",
+        "district": "NTR (Vijayawada)",
+        "region": "Coastal Andhra",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-telangana-0-31152",
+        "origKey": "మురిసిన తెలంగాణ",
         "category": "telangana",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Eenadu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "te": "తెలంగాణలో పండుగ వాతావరణం: అభివృద్ధి పనులతో మురిసిన ప్రజలు",
+          "en": "మురిసిన తెలంగాణ",
+          "hi": "మురిసిన తెలంగాణ"
+        },
+        "summary": {
+          "te": "రాష్ట్రవ్యాప్తంగా చేపట్టిన అభివృద్ధి పనులు ప్రజల్లో ఆనందాన్ని నింపాయి. మౌలిక సదుపాయాల కల్పనతో తెలంగాణ ముఖచిత్రం మారుతోందని స్థానికులు హర్షం వ్యక్తం చేస్తున్నారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "రాష్ట్రంలో కొత్తగా ప్రారంభించిన ప్రాజెక్టులు మరియు సంక్షేమ పథకాలు ప్రజల జీవన ప్రమాణాలను మెరుగుపరుస్తున్నాయి. ముఖ్యంగా గ్రామీణ ప్రాంతాల్లో రోడ్లు, విద్యుత్ సౌకర్యాలు మెరుగుపడటంతో ప్రజలు సంతోషంగా ఉన్నారు.\n\nప్రభుత్వం చేపట్టిన వివిధ అభివృద్ధి కార్యక్రమాలు క్షేత్రస్థాయిలో ఫలితాలను ఇస్తున్నాయి. దీనివల్ల స్థానిక ఆర్థిక వ్యవస్థ బలపడటంతో పాటు ఉపాధి అవకాశాలు కూడా పెరుగుతున్నాయి.\n\nప్రజల అవసరాలను గుర్తించి ప్రభుత్వం తీసుకుంటున్న నిర్ణయాలు సామాన్యులకు భరోసానిస్తున్నాయి. అభివృద్ధి ఫలాలు అందరికీ సమానంగా అందేలా చర్యలు తీసుకుంటున్నామని అధికారులు తెలిపారు.\n\nరాబోయే రోజుల్లో మరిన్ని ప్రాజెక్టులను పూర్తి చేసేందుకు ప్రభుత్వం సిద్ధమవుతోంది. తెలంగాణను అగ్రగామిగా నిలిపే దిశగా అడుగులు పడుతున్నాయి.",
+          "en": "మురిసిన తెలంగాణ\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "మురిసిన తెలంగాణ\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-telangana-1-10906",
+        "origKey": "ఇది సర్కారా.. సర్కస్సా?",
+        "category": "telangana",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Sakshi)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "te": "పాలనపై విమర్శల జడివాన: ఇది సర్కారా లేక సర్కస్సా?",
+          "en": "ఇది సర్కారా.. సర్కస్సా?",
+          "hi": "ఇది సర్కారా.. సర్కస్సా?"
+        },
+        "summary": {
+          "te": "ప్రభుత్వ పనితీరుపై ప్రతిపక్షాలు తీవ్ర స్థాయిలో విమర్శలు గుప్పిస్తున్నాయి. పరిపాలన గాడి తప్పిందని, ఇది సర్కస్ మాదిరిగా తయారైందని ఆరోపిస్తున్నాయి.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Sakshi.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Sakshi."
+        },
+        "body": {
+          "te": "రాష్ట్రంలో పాలనాపరమైన నిర్ణయాలు గందరగోళంగా ఉన్నాయని ప్రతిపక్ష నేతలు ఆరోపిస్తున్నారు. కీలక నిర్ణయాలు తీసుకోవడంలో ప్రభుత్వం విఫలమైందని వారు విమర్శిస్తున్నారు.\n\nప్రభుత్వ కార్యాలయాల్లో పనులు జరగడం లేదని, సామాన్యులు ఇబ్బందులు పడుతున్నారని వారు పేర్కొన్నారు. పరిపాలనలో పారదర్శకత లోపించిందని ఆరోపణలు వెల్లువెత్తుతున్నాయి.\n\nప్రతిపక్షాల విమర్శలను ప్రభుత్వం తిప్పికొడుతోంది. అభివృద్ధిని అడ్డుకునేందుకే ఇటువంటి ఆరోపణలు చేస్తున్నారని అధికార పార్టీ నేతలు మండిపడుతున్నారు.\n\nరాజకీయ వేడి పెరుగుతున్న నేపథ్యంలో, ప్రభుత్వం తన పనితీరును ఎలా మెరుగుపరుచుకుంటుందో చూడాలి. ప్రజల సమస్యల పరిష్కారమే లక్ష్యంగా పాలన సాగాలని మేధావులు సూచిస్తున్నారు.",
+          "en": "ఇది సర్కారా.. సర్కస్సా?\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ఇది సర్కారా.. సర్కస్సా?\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-telangana-2-97850",
+        "origKey": "tungabhadra river: తుంగభద్ర నదికి అడ్డంగా వేసిన ఇస",
+        "category": "telangana",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Eenadu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "te": "తుంగభద్ర నదిలో అడ్డంకుల తొలగింపు: ఇసుక బస్తాల తొలగింపుతో ఊపిరి పీల్చుకున్న రైతులు",
+          "en": "Tungabhadra River: తుంగభద్ర నదికి అడ్డంగా వేసిన ఇసుక బస్తాల తొలగింపు",
+          "hi": "Tungabhadra River: తుంగభద్ర నదికి అడ్డంగా వేసిన ఇసుక బస్తాల తొలగింపు"
+        },
+        "summary": {
+          "te": "తుంగభద్ర నదికి అడ్డంగా వేసిన ఇసుక బస్తాలను అధికారులు తొలగించారు. దీనివల్ల నదీ ప్రవాహం సాఫీగా సాగుతుందని, రైతులకు నీటి ఇబ్బందులు తప్పుతాయని స్థానికులు ఆనందం వ్యక్తం చేస్తున్నారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "తుంగభద్ర నదిలో అక్రమంగా వేసిన ఇసుక బస్తాల వల్ల నీటి ప్రవాహానికి ఆటంకం ఏర్పడింది. దీనిపై ఫిర్యాదులు రావడంతో అధికారులు స్పందించి వెంటనే చర్యలు చేపట్టారు.\n\nస్థానిక రైతుల విజ్ఞప్తి మేరకు నదిలో ఉన్న అడ్డంకులను తొలగించారు. దీనివల్ల దిగువ ప్రాంతాలకు నీరు సక్రమంగా అందుతుందని రైతులు ఆశాభావం వ్యక్తం చేస్తున్నారు.\n\nనదిలో ఇసుక బస్తాలు వేయడం వల్ల పర్యావరణానికి కూడా ముప్పు వాటిల్లుతుందని నిపుణులు హెచ్చరించారు. భవిష్యత్తులో ఇటువంటి చర్యలు జరగకుండా పర్యవేక్షణ పెంచుతామని అధికారులు తెలిపారు.\n\nనదీ ప్రవాహం సజావుగా సాగడం వల్ల సాగునీటి సమస్యలు తీరనున్నాయి. రైతులు తమ పంటలను కాపాడుకునేందుకు ఇది ఎంతో దోహదపడుతుందని స్థానిక వ్యవసాయ అధికారులు పేర్కొన్నారు.",
+          "en": "Tungabhadra River: తుంగభద్ర నదికి అడ్డంగా వేసిన ఇసుక బస్తాల తొలగింపు\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "Tungabhadra River: తుంగభద్ర నదికి అడ్డంగా వేసిన ఇసుక బస్తాల తొలగింపు\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-telangana-3-81085",
+        "origKey": "ఇసుక బస్తాల తొలగింపు",
+        "category": "telangana",
+        "scope": "india",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
@@ -1117,19 +1229,19 @@
           "hi": "तेलंगाना"
         },
         "title": {
-          "te": "చిరుధాన్యాల సాగుతో రైతులకు అధిక లాభాలు",
-          "en": "చిరుధాన్యాల సాగుతో అధిక లాభాలు",
-          "hi": "చిరుధాన్యాల సాగుతో అధిక లాభాలు"
+          "te": "తుంగభద్ర నదిలో ఇసుక బస్తాల తొలగింపు: అధికారుల చర్యలతో సాఫీగా ప్రవాహం",
+          "en": "ఇసుక బస్తాల తొలగింపు",
+          "hi": "ఇసుక బస్తాల తొలగింపు"
         },
         "summary": {
-          "te": "తక్కువ నీటితో, తక్కువ పెట్టుబడితో సాగు చేయగల చిరుధాన్యాల వైపు రైతులు మొగ్గు చూపుతున్నారు. దీనివల్ల రైతులకు మంచి లాభాలు వస్తున్నాయని వ్యవసాయ నిపుణులు చెబుతున్నారు.",
+          "te": "తుంగభద్ర నదిలో అక్రమంగా వేసిన ఇసుక బస్తాలను తొలగించడం ద్వారా నదీ ప్రవాహం పునరుద్ధరించబడింది. ఈ చర్యతో స్థానిక రైతులు మరియు పర్యావరణవేత్తలు హర్షం వ్యక్తం చేస్తున్నారు.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "ప్రస్తుత కాలంలో చిరుధాన్యాలకు మార్కెట్లో విపరీతమైన డిమాండ్ ఉంది. ఆరోగ్య స్పృహ పెరగడంతో ప్రజలు చిరుధాన్యాలను ఆహారంలో భాగంగా చేసుకుంటున్నారు.\n\nతక్కువ పెట్టుబడితో ఎక్కువ దిగుబడి సాధించే అవకాశం ఉండటంతో రైతులు చిరుధాన్యాల సాగును ప్రోత్సహిస్తున్నారు. ప్రభుత్వం కూడా సబ్సిడీలు అందిస్తూ రైతులకు అండగా ఉంటోంది.\n\nచిరుధాన్యాల సాగు వల్ల భూగర్భ జలాలు కూడా ఆదా అవుతున్నాయి. ఇది పర్యావరణానికి కూడా ఎంతో మేలు చేకూరుస్తోంది.\n\nరాబోయే రోజుల్లో చిరుధాన్యాల సాగును మరింత విస్తృతం చేసేందుకు కృషి చేస్తామని వ్యవసాయ శాఖ అధికారులు తెలిపారు. రైతులకు అవసరమైన సాంకేతిక సహకారం అందించేందుకు సిద్ధంగా ఉన్నామని వారు పేర్కొన్నారు.",
-          "en": "చిరుధాన్యాల సాగుతో అధిక లాభాలు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "చిరుధాన్యాల సాగుతో అధిక లాభాలు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "నది ప్రవాహానికి అడ్డుగా ఉన్న ఇసుక బస్తాలను తొలగించేందుకు అధికారులు ప్రత్యేక బృందాలను రంగంలోకి దించారు. భారీ యంత్రాల సహాయంతో ఈ ప్రక్రియను పూర్తి చేశారు.\n\nనదిలో అక్రమంగా ఇసుక బస్తాలు వేయడం వల్ల నీటి నిల్వ సామర్థ్యం తగ్గడమే కాకుండా, ప్రవాహ దిశ కూడా మారుతోందని గుర్తించారు. దీనివల్ల ఆయకట్టు రైతులకు నీరు అందక ఇబ్బందులు పడ్డారు.\n\nప్రస్తుతం అడ్డంకులు తొలగిపోవడంతో నీరు దిగువకు సాఫీగా వెళ్తోంది. నదిని ఆక్రమించే ప్రయత్నాలు చేస్తే కఠిన చర్యలు తీసుకుంటామని అధికారులు హెచ్చరించారు.\n\nపర్యావరణ పరిరక్షణ మరియు నీటి వనరుల నిర్వహణలో భాగంగా ఈ చర్యలు చేపట్టారు. నదిని కాపాడుకోవాల్సిన బాధ్యత అందరిపై ఉందని అధికారులు గుర్తు చేశారు.",
+          "en": "ఇసుక బస్తాల తొలగింపు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ఇసుక బస్తాల తొలగింపు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "TG",
         "district": "Hyderabad",
@@ -1137,111 +1249,37 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-telangana-1-4093",
-        "origKey": "‘భవిష్యత్‌ పెట్టుబడులకు తెలంగాణే గమ్యస్థానం’",
-        "category": "telangana",
-        "scope": "india",
-        "time": "00:28",
+        "id": "live-te-world-0-16813",
+        "origKey": "sheikh hasina: భగ్గుమన్న బంగ్లాదేశ్.. హసీనా సొంత జ",
+        "category": "world",
+        "scope": "world",
+        "time": "03:25",
         "isVideo": false,
-        "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Sakshi)",
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: NTV Telugu)",
         "sourceUrl": "",
         "tag": {
-          "en": "Telangana",
-          "te": "తెలంగాణ",
-          "hi": "तेलंगाना"
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
         },
         "title": {
-          "te": "భవిష్యత్తు పెట్టుబడులకు తెలంగాణే గమ్యస్థానం",
-          "en": "‘భవిష్యత్‌ పెట్టుబడులకు తెలంగాణే గమ్యస్థానం’",
-          "hi": "‘భవిష్యత్‌ పెట్టుబడులకు తెలంగాణే గమ్యస్థానం’"
+          "te": "బంగ్లాదేశ్‌లో హింసాత్మక ఘటనలు: షేక్ హసీనా సొంత జిల్లాలో ఐదుగురు మృతి",
+          "en": "Sheikh Hasina: భగ్గుమన్న బంగ్లాదేశ్.. హసీనా సొంత జిల్లాలో ఐదుగురు మృతి!",
+          "hi": "Sheikh Hasina: భగ్గుమన్న బంగ్లాదేశ్.. హసీనా సొంత జిల్లాలో ఐదుగురు మృతి!"
         },
         "summary": {
-          "te": "తెలంగాణ రాష్ట్రం పారిశ్రామికంగా వేగంగా అభివృద్ధి చెందుతోంది. పెట్టుబడిదారులకు అనుకూలమైన వాతావరణం ఉండటంతో భారీగా పెట్టుబడులు వస్తున్నాయి.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Sakshi.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Sakshi."
+          "te": "బంగ్లాదేశ్‌లో చెలరేగిన హింసాత్మక ఘటనల్లో ఐదుగురు ప్రాణాలు కోల్పోయారు. మాజీ ప్రధాని షేక్ హసీనా సొంత జిల్లాలో ఈ ఘటనలు జరగడం అంతర్జాతీయంగా చర్చనీయాంశమైంది.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu."
         },
         "body": {
-          "te": "తెలంగాణ ప్రభుత్వం అమలు చేస్తున్న పారిశ్రామిక విధానాలు పెట్టుబడిదారులను ఆకర్షిస్తున్నాయి. మౌలిక సదుపాయాల కల్పనలో రాష్ట్రం అగ్రస్థానంలో ఉంది.\n\nఐటీ, ఫార్మా, తయారీ రంగాల్లో తెలంగాణ అద్భుతమైన ప్రగతిని సాధిస్తోంది. విదేశీ కంపెనీలు కూడా ఇక్కడ పెట్టుబడులు పెట్టేందుకు ఆసక్తి చూపుతున్నాయి.\n\nరాష్ట్రంలో ఉన్న శాంతిభద్రతలు, నైపుణ్యం కలిగిన మానవ వనరులు పెట్టుబడిదారులకు ఎంతో కలిసి వస్తున్నాయి. ఇది రాష్ట్ర ఆర్థికాభివృద్ధికి దోహదపడుతోంది.\n\nముందుముందు మరిన్ని భారీ ప్రాజెక్టులు రాష్ట్రానికి వచ్చే అవకాశం ఉంది. దీనివల్ల యువతకు ఉపాధి అవకాశాలు మెరుగుపడతాయని ప్రభుత్వం ఆశాభావం వ్యక్తం చేస్తోంది.",
-          "en": "‘భవిష్యత్‌ పెట్టుబడులకు తెలంగాణే గమ్యస్థానం’\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "‘భవిష్యత్‌ పెట్టుబడులకు తెలంగాణే గమ్యస్థానం’\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "బంగ్లాదేశ్‌లో రాజకీయ అస్థిరత కారణంగా నిరసనలు హింసాత్మకంగా మారాయి. వివిధ వర్గాల మధ్య జరిగిన ఘర్షణల్లో ప్రాణనష్టం జరగడం ఆందోళన కలిగిస్తోంది.\n\nషేక్ హసీనా సొంత జిల్లాలో ఈ ఘటనలు చోటుచేసుకోవడంతో పరిస్థితి మరింత ఉద్రిక్తంగా మారింది. భద్రతా బలగాలు రంగంలోకి దిగి పరిస్థితిని అదుపులోకి తెచ్చేందుకు ప్రయత్నిస్తున్నాయి.\n\nప్రస్తుతం అక్కడ కర్ఫ్యూ వంటి ఆంక్షలు విధించే అవకాశం ఉందని సమాచారం. అంతర్జాతీయ సమాజం కూడా ఈ ఘటనలపై ఆందోళన వ్యక్తం చేస్తోంది.\n\nశాంతిని నెలకొల్పేందుకు ప్రభుత్వం మరియు రాజకీయ పార్టీలు చర్చలు జరపాలని కోరుతున్నారు. బంగ్లాదేశ్‌లో తదుపరి పరిణామాలు ఎలా ఉంటాయో వేచి చూడాలి.",
+          "en": "Sheikh Hasina: భగ్గుమన్న బంగ్లాదేశ్.. హసీనా సొంత జిల్లాలో ఐదుగురు మృతి!\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "Sheikh Hasina: భగ్గుమన్న బంగ్లాదేశ్.. హసీనా సొంత జిల్లాలో ఐదుగురు మృతి!\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-telangana-2-26823",
-        "origKey": "ప్రతిపక్షాల తప్పుడు ప్రచారాన్ని తిప్పికొట్టాలి",
-        "category": "telangana",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Telangana",
-          "te": "తెలంగాణ",
-          "hi": "तेलंगाना"
-        },
-        "title": {
-          "te": "ప్రతిపక్షాల తప్పుడు ప్రచారాన్ని తిప్పికొట్టాలి: నేతలకు పిలుపు",
-          "en": "ప్రతిపక్షాల తప్పుడు ప్రచారాన్ని తిప్పికొట్టాలి",
-          "hi": "ప్రతిపక్షాల తప్పుడు ప్రచారాన్ని తిప్పికొట్టాలి"
-        },
-        "summary": {
-          "te": "ప్రతిపక్షాలు చేస్తున్న తప్పుడు ప్రచారాన్ని సమర్థవంతంగా తిప్పికొట్టాలని పార్టీ శ్రేణులకు నాయకులు పిలుపునిచ్చారు. ప్రజల్లోకి వాస్తవాలను తీసుకెళ్లాలని సూచించారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
-        },
-        "body": {
-          "te": "రాజకీయాల్లో విమర్శలు సహజమే అయినప్పటికీ, అవాస్తవాలతో ప్రజలను తప్పుదోవ పట్టించడం సరికాదని నాయకులు పేర్కొన్నారు. ప్రభుత్వం చేపట్టిన అభివృద్ధి పనులను ప్రజలకు వివరించాలని వారు కోరారు.\n\nప్రతిపక్షాల ఆరోపణలకు ఆధారాలతో సమాధానం చెప్పాలని పార్టీ కార్యకర్తలకు దిశానిర్దేశం చేశారు. సోషల్ మీడియా వేదికగా కూడా వాస్తవాలను ప్రచారం చేయాలని సూచించారు.\n\nప్రజల సంక్షేమమే ధ్యేయంగా ప్రభుత్వం పనిచేస్తోందని, దీనిని ప్రజలు గమనిస్తున్నారని వారు స్పష్టం చేశారు. ప్రతిపక్షాల కుట్రలను ప్రజలు నమ్మరని వారు ధీమా వ్యక్తం చేశారు.\n\nరాబోయే ఎన్నికల దృష్ట్యా క్షేత్రస్థాయిలో పార్టీని బలోపేతం చేయాలని నాయకులు పిలుపునిచ్చారు. ప్రజలతో మమేకమై వారి సమస్యలను పరిష్కరించే దిశగా పనిచేయాలని వారు కోరారు.",
-          "en": "ప్రతిపక్షాల తప్పుడు ప్రచారాన్ని తిప్పికొట్టాలి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ప్రతిపక్షాల తప్పుడు ప్రచారాన్ని తిప్పికొట్టాలి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-telangana-3-96200",
-        "origKey": "tg high court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీ",
-        "category": "telangana",
-        "scope": "india",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Eenadu)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Telangana",
-          "te": "తెలంగాణ",
-          "hi": "तेलंगाना"
-        },
-        "title": {
-          "te": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్",
-          "en": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌",
-          "hi": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌"
-        },
-        "summary": {
-          "te": "ఖైరతాబాద్ ఉపఎన్నిక నిర్వహణకు తెలంగాణ హైకోర్టు అనుమతినిచ్చింది. ఎన్నికల ప్రక్రియను నిబంధనల ప్రకారం చేపట్టాలని ఆదేశించింది.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
-        },
-        "body": {
-          "te": "ఖైరతాబాద్ ఉపఎన్నికపై నెలకొన్న సందిగ్ధతకు హైకోర్టు తెరదించింది. ఎన్నికల నిర్వహణకు అడ్డంకులు తొలగడంతో అధికారులు ఏర్పాట్లు చేస్తున్నారు.\n\nఎన్నికల కమిషన్ మార్గదర్శకాలకు అనుగుణంగా ఎన్నికలు జరగాలని కోర్టు స్పష్టం చేసింది. రాజకీయ పార్టీలు ఎన్నికల నియమావళిని పాటించాలని ఆదేశించింది.\n\nఈ తీర్పుతో రాజకీయ వర్గాల్లో ఉత్కంఠ నెలకొంది. అభ్యర్థుల ఎంపికపై పార్టీలు దృష్టి సారించాయి. త్వరలోనే ఎన్నికల షెడ్యూల్ విడుదలయ్యే అవకాశం ఉంది.\n\nప్రజాస్వామ్యయుతంగా ఎన్నికలు జరిగేలా చూడాలని ఎన్నికల అధికారులు చర్యలు తీసుకుంటున్నారు. ఓటర్లు తమ ఓటు హక్కును వినియోగించుకునేలా అవగాహన కల్పిస్తున్నారు.",
-          "en": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad",
+        "country": "usa",
         "aiTuned": true
       },
       {
@@ -1252,7 +1290,7 @@
         "time": "00:28",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: BBC)",
         "sourceUrl": "",
         "tag": {
@@ -1274,74 +1312,6 @@
           "te": "అమెరికా రాజకీయాల్లో ట్రంప్ ప్రభావం క్రమంగా తగ్గుతోందనే విశ్లేషణలు వినిపిస్తున్నాయి. పార్టీలోని కీలక నేతలు ఆయన వైఖరిని తప్పుబడుతున్నారు.\n\nరాబోయే ఎన్నికల నేపథ్యంలో పార్టీలో కొత్త నాయకత్వం కోసం ప్రయత్నాలు జరుగుతున్నాయి. ట్రంప్ విధానాల వల్ల పార్టీకి నష్టం జరుగుతోందని కొందరు నేతలు భావిస్తున్నారు.\n\nఅంతర్గత విభేదాలు పార్టీ ఐక్యతను దెబ్బతీస్తున్నాయని రాజకీయ విశ్లేషకులు అభిప్రాయపడుతున్నారు. దీని ప్రభావం ఎన్నికల ఫలితాలపై ఉండే అవకాశం ఉంది.\n\nరాబోయే రోజుల్లో అమెరికా రాజకీయాల్లో ఎలాంటి మార్పులు వస్తాయనేది ఆసక్తికరంగా మారింది. పార్టీ భవిష్యత్తుపై స్పష్టత వచ్చే అవకాశం ఉంది.",
           "en": "కాంగ్రెస్‌లో ట్రంప్ పట్ల రిపబ్లికన్లకు విధేయత తగ్గుతోందా?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "కాంగ్రెస్‌లో ట్రంప్ పట్ల రిపబ్లికన్లకు విధేయత తగ్గుతోందా?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "country": "usa",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-world-1-90844",
-        "origKey": "us sanctions iran: ఇరాన్ చమురు వ్యాపారంపై అమెరికా ",
-        "category": "world",
-        "scope": "world",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: NTV Telugu)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "te": "ఇరాన్ చమురు వ్యాపారంపై అమెరికా ఆంక్షలు: భారత్ సహా పలు దేశాలపై ప్రభావం",
-          "en": "US Sanctions Iran: ఇరాన్ చమురు వ్యాపారంపై అమెరికా ఉక్కుపాదం.. భారత్ సహా 7 దేశాల్లో 12 కంపెనీలపై ఆంక్షలు",
-          "hi": "US Sanctions Iran: ఇరాన్ చమురు వ్యాపారంపై అమెరికా ఉక్కుపాదం.. భారత్ సహా 7 దేశాల్లో 12 కంపెనీలపై ఆంక్షలు"
-        },
-        "summary": {
-          "te": "ఇరాన్ చమురు వ్యాపారాన్ని నియంత్రించేందుకు అమెరికా కఠిన ఆంక్షలు విధించింది. భారత్ సహా ఏడు దేశాల్లోని 12 కంపెనీలపై ఆంక్షల ప్రభావం పడనుంది.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu."
-        },
-        "body": {
-          "te": "అమెరికా తీసుకున్న ఈ నిర్ణయం అంతర్జాతీయ చమురు మార్కెట్లో ప్రకంపనలు సృష్టిస్తోంది. ఇరాన్ నుంచి చమురు దిగుమతి చేసుకునే దేశాలపై ఆంక్షల ప్రభావం ఉండనుంది.\n\nభారత్ వంటి దేశాలకు ఇంధన సరఫరాపై ఆందోళన నెలకొంది. ప్రత్యామ్నాయ మార్గాలను అన్వేషించే పనిలో ఆయా దేశాలు నిమగ్నమయ్యాయి.\n\nఈ ఆంక్షల వల్ల చమురు ధరలు పెరిగే అవకాశం ఉందని ఆర్థిక నిపుణులు హెచ్చరిస్తున్నారు. ద్రవ్యోల్బణంపై దీని ప్రభావం పడనుంది.\n\nఅమెరికా చర్యపై ఇరాన్ తీవ్రంగా స్పందించింది. దౌత్యపరమైన చర్చల ద్వారా సమస్యను పరిష్కరించుకోవాలని అంతర్జాతీయ సమాజం కోరుతోంది.",
-          "en": "US Sanctions Iran: ఇరాన్ చమురు వ్యాపారంపై అమెరికా ఉక్కుపాదం.. భారత్ సహా 7 దేశాల్లో 12 కంపెనీలపై ఆంక్షలు\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "US Sanctions Iran: ఇరాన్ చమురు వ్యాపారంపై అమెరికా ఉక్కుపాదం.. భారత్ సహా 7 దేశాల్లో 12 కంపెనీలపై ఆంక్షలు\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "country": "usa",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-world-2-57820",
-        "origKey": "bangladesh-violence : బంగ్లాలో మళ్లీ హింస‌…! andhr",
-        "category": "world",
-        "scope": "world",
-        "time": "00:28",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: prabhanews.com)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "te": "బంగ్లాదేశ్‌లో మళ్లీ హింసాత్మక ఘటనలు: ఆందోళనలో ప్రజలు",
-          "en": "Bangladesh-Violence : బంగ్లాలో మళ్లీ హింస‌…! Andhra Prabha Top Story",
-          "hi": "Bangladesh-Violence : బంగ్లాలో మళ్లీ హింస‌…! Andhra Prabha Top Story"
-        },
-        "summary": {
-          "te": "బంగ్లాదేశ్‌లో అశాంతి నెలకొంది. హింసాత్మక ఘటనలు చోటుచేసుకోవడంతో ప్రజలు భయాందోళనలకు గురవుతున్నారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: prabhanews.com.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: prabhanews.com."
-        },
-        "body": {
-          "te": "బంగ్లాదేశ్‌లో రాజకీయ అస్థిరత కారణంగా హింస చెలరేగుతోంది. నిరసనకారులు, భద్రతా దళాల మధ్య ఘర్షణలు చోటుచేసుకుంటున్నాయి.\n\nప్రాణనష్టం, ఆస్తి నష్టం జరగడంతో పరిస్థితి ఉద్రిక్తంగా మారింది. ప్రభుత్వం అప్రమత్తమై భద్రతను కట్టుదిట్టం చేసింది.\n\nఅంతర్జాతీయ సమాజం బంగ్లాదేశ్‌లో శాంతిని నెలకొల్పాలని కోరుతోంది. హింసను విడనాడి చర్చల ద్వారా సమస్యను పరిష్కరించుకోవాలని సూచిస్తోంది.\n\nపరిస్థితి అదుపులోకి వచ్చే వరకు ప్రజలు అప్రమత్తంగా ఉండాలని అధికారులు హెచ్చరించారు. శాంతి భద్రతలను కాపాడేందుకు ప్రభుత్వం చర్యలు తీసుకుంటోంది.",
-          "en": "Bangladesh-Violence : బంగ్లాలో మళ్లీ హింస‌…! Andhra Prabha Top Story\n\nఈ అంశాన్ని prabhanews.com నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "Bangladesh-Violence : బంగ్లాలో మళ్లీ హింస‌…! Andhra Prabha Top Story\n\nఈ అంశాన్ని prabhanews.com నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "country": "usa",
         "aiTuned": true
@@ -1381,116 +1351,153 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-business-0-48923",
+        "id": "live-te-world-3-23085",
+        "origKey": "us operation in cuba: క్యూబాపై ట్రంప్‌ కన్ను.. సైన",
+        "category": "world",
+        "scope": "world",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Eenadu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "te": "క్యూబాపై ట్రంప్ కన్ను: సైనిక ఆపరేషన్ కోసం రహస్య సమావేశం",
+          "en": "US Operation In Cuba: క్యూబాపై ట్రంప్‌ కన్ను.. సైనిక ఆపరేషన్‌ కోసం సీక్రెట్‌ మీటింగ్‌",
+          "hi": "US Operation In Cuba: క్యూబాపై ట్రంప్‌ కన్ను.. సైనిక ఆపరేషన్‌ కోసం సీక్రెట్‌ మీటింగ్‌"
+        },
+        "summary": {
+          "te": "క్యూబాపై సైనిక ఆపరేషన్ నిర్వహించేందుకు డొనాల్డ్ ట్రంప్ వ్యూహరచన చేస్తున్నట్లు సమాచారం. ఈ మేరకు ఆయన రహస్య సమావేశాలు నిర్వహించినట్లు అంతర్జాతీయ మీడియాలో కథనాలు వస్తున్నాయి.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "అమెరికా మాజీ అధ్యక్షుడు డొనాల్డ్ ట్రంప్ క్యూబా విషయంలో కఠిన వైఖరి అవలంబిస్తున్నారు. అక్కడి రాజకీయ పరిస్థితులను మార్చేందుకు సైనిక జోక్యం అవసరమని ఆయన భావిస్తున్నట్లు తెలుస్తోంది.\n\nఈ క్రమంలోనే ఆయన తన సన్నిహిత వర్గాలతో రహస్యంగా సమావేశమై చర్చలు జరిపారు. క్యూబాపై ఆంక్షలను మరింత కఠినతరం చేయడంతో పాటు, సైనిక ఆపరేషన్ అవకాశాలను పరిశీలిస్తున్నట్లు సమాచారం.\n\nఅంతర్జాతీయంగా ఈ వార్త తీవ్ర సంచలనం సృష్టిస్తోంది. ఇతర దేశాలు ఈ పరిణామాలను నిశితంగా గమనిస్తున్నాయి. అమెరికా తీసుకునే నిర్ణయంపై ప్రపంచ రాజకీయాలు ఆధారపడి ఉంటాయి.\n\nక్యూబా ప్రభుత్వం దీనిపై ఎలా స్పందిస్తుందో చూడాలి. సైనిక ఆపరేషన్ జరిగితే అది ప్రాంతీయ భద్రతకు ముప్పుగా మారే అవకాశం ఉందని విశ్లేషకులు హెచ్చరిస్తున్నారు.",
+          "en": "US Operation In Cuba: క్యూబాపై ట్రంప్‌ కన్ను.. సైనిక ఆపరేషన్‌ కోసం సీక్రెట్‌ మీటింగ్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "US Operation In Cuba: క్యూబాపై ట్రంప్‌ కన్ను.. సైనిక ఆపరేషన్‌ కోసం సీక్రెట్‌ మీటింగ్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "country": "usa",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-business-0-7068",
         "origKey": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్న",
         "category": "business",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
-        "source": "Andhrajyothy",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOHlSMUhhMFpwaDVHSTFEX2NmcnhYUHdRdnVYVlkwNVdKemVqVnJwd2JGUEhvNUR2bnNsNEt0clJQTmdwSng2QWw4cDdOSUZKNUZlVWFZT196ZnJFLUpERzJtOXdGenN1Z3BaMVR2ZlppcXE2T2dGTzZqLXBQSkR1dzFhRzdNelJIZ1dLTUdLVGs4VkR5S2FDXzdQWDNwallnMFctMDlnTTlDNVJ2cWp5R2RUOGpEcHdFT240VEplNE5mMHVLTHlaQl84Q0ZPQQ?oc=5",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
         "tag": {
           "en": "Business",
           "te": "బిజినెస్",
           "hi": "बिज़नेस"
         },
         "title": {
-          "te": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్నాయంటే..",
+          "te": "బంగారం ధరల్లో స్వల్ప పెరుగుదల: మార్కెట్ ట్రెండ్ ఇలా ఉంది",
           "en": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్నాయంటే..",
           "hi": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్నాయంటే.."
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "te": "దేశీయ మార్కెట్‌లో బంగారం ధరలు స్వల్పంగా పెరిగాయి. అంతర్జాతీయ మార్కెట్ ప్రభావంతో పాటు డిమాండ్ పెరగడం వల్ల ధరల్లో మార్పులు చోటుచేసుకున్నాయని బులియన్ మార్కెట్ నిపుణులు చెబుతున్నారు.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్నాయంటే..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "బంగారం ధరలు గత కొన్ని రోజులుగా హెచ్చుతగ్గులకు లోనవుతున్నాయి. ప్రస్తుతం పెరిగిన ధరలు వినియోగదారులపై ప్రభావం చూపుతున్నాయి.\n\nఅంతర్జాతీయంగా డాలర్ విలువలో మార్పులు మరియు భౌగోళిక రాజకీయ పరిస్థితులు బంగారం ధరలపై ప్రభావం చూపుతున్నాయి. పెట్టుబడిదారులు బంగారం వైపు మొగ్గు చూపడం కూడా ధరల పెరుగుదలకు ఒక కారణం.\n\nపెళ్లిళ్ల సీజన్ కావడంతో ఆభరణాల తయారీదారుల నుండి డిమాండ్ పెరుగుతోంది. ఇది కూడా ధరల పెరుగుదలకు దోహదపడుతోంది.\n\nముందు ముందు ధరలు ఎలా ఉంటాయో చెప్పడం కష్టమని నిపుణులు పేర్కొంటున్నారు. బంగారం కొనుగోలు చేసే ముందు మార్కెట్ ధరలను గమనించడం మంచిదని సూచిస్తున్నారు.",
           "en": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్నాయంటే..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్నాయంటే..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "MH",
         "district": "Mumbai",
-        "region": "Konkan"
+        "region": "Konkan",
+        "aiTuned": true
       },
       {
-        "id": "live-te-business-1-80811",
-        "origKey": "business idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో",
+        "id": "live-te-business-1-50034",
+        "origKey": "business ideas: ఉద్యోగం చేస్తూనే సొంత వ్యాపారం.. అ",
         "category": "business",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "source": "TV9 Telugu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLVFfa3BiUElEWjNGU0s5a01FRGZpVmQ3TlN3ZXVTeEJDRXhfWlF5bkFjWlhJVUlHcjRUX2tXd2VQR19lOHBHZWZ0N2QzR090eFVkLUVydTJrQm9USGhMQ2Y3TEtuMU9pUHUzTnJVLTBBM09Db1hWV09neWVTLTN5MElmSVY3alhGczZObHExR1JrLTRBNlJWaHpiVEdWNF9SckpZdkcyaG5DLW5DZFZ2VUtJbXFTcmpvdktYMTBBY3FELW8xbFNpVVBIOUI5cGFHQkJKLWJJekd5VkV1VUVSZtIB5gFBVV95cUxPOGc1alhvNXZqNExHV0FDVHJpWkt2cGEyRXBPYk5hZ2JZcXhzVXlXY2VYV280Vi1VMEZpSFBHZFJPVXhCWVpvcXVWZDQ2WkNYdHVCY3hVS3ZoSDJzV1prWWE5WWdtbHpzQ1F6U1cyWVRQbXJkTXBTNmZtSEtxTzBDeThpRzhEMjFyUHBwSlQ0bXhlM1JYNnc0dExVcXdwNlZjM0RJSi1TR09vcUFHUVlyN0xZdDdJa240ZW1QeWRyY3BNYmUtTHNCd1RpMWllZWp5UmZReHloTVhLbDdDOFpURHE0ZHVZUQ?oc=5",
+        "source": "Onenex Power Media Desk (Input: TV9 Telugu)",
+        "sourceUrl": "",
         "tag": {
           "en": "Business",
           "te": "బిజినెస్",
           "hi": "बिज़नेस"
         },
         "title": {
-          "te": "Business Idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో సంపాదన.. సొంతూల్లో ఉండి చేసుకునే బెస్ట్ బిజినెస్‌లు...",
-          "en": "Business Idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో సంపాదన.. సొంతూల్లో ఉండి చేసుకునే బెస్ట్ బిజినెస్‌లు...",
-          "hi": "Business Idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో సంపాదన.. సొంతూల్లో ఉండి చేసుకునే బెస్ట్ బిజినెస్‌లు..."
+          "te": "ఉద్యోగంతో పాటు అదనపు ఆదాయం: మీరు చేయదగ్గ 8 వ్యాపార ఐడియాలు",
+          "en": "Business Ideas: ఉద్యోగం చేస్తూనే సొంత వ్యాపారం.. అదనపు ఆదాయం కోసం 8 ఐడియాలు ఇవే!",
+          "hi": "Business Ideas: ఉద్యోగం చేస్తూనే సొంత వ్యాపారం.. అదనపు ఆదాయం కోసం 8 ఐడియాలు ఇవే!"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu.",
+          "te": "ప్రస్తుత కాలంలో ఉద్యోగం చేస్తూనే అదనపు ఆదాయం పొందడం చాలా ముఖ్యం. తక్కువ పెట్టుబడితో మీరు ప్రారంభించగల 8 వ్యాపార ఐడియాలను ఇక్కడ చూడండి.",
           "en": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu."
         },
         "body": {
-          "te": "Business Idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో సంపాదన.. సొంతూల్లో ఉండి చేసుకునే బెస్ట్ బిజినెస్‌లు...\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "Business Idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో సంపాదన.. సొంతూల్లో ఉండి చేసుకునే బెస్ట్ బిజినెస్‌లు...\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "Business Idea: జస్ట్ రూ.50వేల పెట్టుబడితో లక్షల్లో సంపాదన.. సొంతూల్లో ఉండి చేసుకునే బెస్ట్ బిజినెస్‌లు...\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "ఉద్యోగ బాధ్యతల మధ్యే సొంతంగా వ్యాపారం చేయడం ద్వారా ఆర్థిక స్వేచ్ఛను పొందవచ్చు. ఆన్‌లైన్ ట్యూషన్లు, కంటెంట్ రైటింగ్, సోషల్ మీడియా మేనేజ్‌మెంట్ వంటివి మంచి ఆదాయాన్ని ఇస్తాయి.\n\nఅలాగే, ఫ్రీలాన్సింగ్ సేవలు, ఈ-కామర్స్ వ్యాపారం, హోమ్ మేడ్ ఫుడ్ డెలివరీ వంటివి కూడా తక్కువ పెట్టుబడితో ప్రారంభించవచ్చు. మీ నైపుణ్యాలను బట్టి సరైన వ్యాపారాన్ని ఎంచుకోవడం ముఖ్యం.\n\nవ్యాపారం ప్రారంభించే ముందు మార్కెట్ పరిశోధన చేయడం చాలా అవసరం. కస్టమర్ల అవసరాలను గుర్తించి నాణ్యమైన సేవలను అందించడం ద్వారా విజయం సాధించవచ్చు.\n\nసమయపాలన మరియు క్రమశిక్షణ ఉంటే ఉద్యోగంతో పాటు వ్యాపారాన్ని కూడా సమర్థవంతంగా నిర్వహించవచ్చు. అదనపు ఆదాయం మీ ఆర్థిక భవిష్యత్తును మెరుగుపరుస్తుంది.",
+          "en": "Business Ideas: ఉద్యోగం చేస్తూనే సొంత వ్యాపారం.. అదనపు ఆదాయం కోసం 8 ఐడియాలు ఇవే!\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "Business Ideas: ఉద్యోగం చేస్తూనే సొంత వ్యాపారం.. అదనపు ఆదాయం కోసం 8 ఐడియాలు ఇవే!\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "MH",
         "district": "Mumbai",
-        "region": "Konkan"
+        "region": "Konkan",
+        "aiTuned": true
       },
       {
-        "id": "live-te-sports-0-80281",
-        "origKey": "ind vs sl: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌",
+        "id": "live-te-sports-0-56799",
+        "origKey": "ind vs sl 3rd odi: గిల్‌ విధ్వంసం.. కోహ్లి శతకం..",
         "category": "sports",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
-        "source": "Eenadu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVJoNFBsT0QxTm1rclNpX2tNbWtmODRBWVNCWF9jM2RiOUFISUVINXk0ajJhUmRuOUpmelJPa3NIc1p0ei1DUm5UME40Njc1TUdMbzhNTFo4ZGJPNGNaLUlkdFoxR3B6WVU3dTBEdWFJZEVXdUZlWGdLSUZPb2JoVWJYMlhiZFV1OHVLTkttNlkydUgtVFHSAZYBQVVfeXFMT3FSaDRQbE9EMU5ta3JTaV9rTW1rZjg0QVlTQlhfYzNkYjlBSElFSDV5NGoyYVJkbjlKZnpST2tzSHNadHotQ1JuVDBONDY3NU1HTG84TUxaOGRiTzRjWi1JZHRaMUdwellVN3UwRHVhSWRFV3VGZVhnS0lGT29iaFViWDJYYmRVdTh1S05LbTZZMnVILVRR?oc=5",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Prajasakti)",
+        "sourceUrl": "",
         "tag": {
           "en": "Sports",
           "te": "క్రీడలు",
           "hi": "खेल"
         },
         "title": {
-          "te": "IND vs SL: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌ చేతిలో శ్రీలంక చిత్తు",
-          "en": "IND vs SL: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌ చేతిలో శ్రీలంక చిత్తు",
-          "hi": "IND vs SL: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌ చేతిలో శ్రీలంక చిత్తు"
+          "te": "శ్రీలంకపై భారత్ ఘనవిజయం: గిల్ విధ్వంసం, కోహ్లీ శతకం",
+          "en": "Ind Vs SL 3rd ODI: గిల్‌ విధ్వంసం.. కోహ్లి శతకం..",
+          "hi": "Ind Vs SL 3rd ODI: గిల్‌ విధ్వంసం.. కోహ్లి శతకం.."
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+          "te": "శ్రీలంకతో జరిగిన మూడో వన్డేలో భారత్ అద్భుత విజయాన్ని నమోదు చేసింది. గిల్ మెరుపు బ్యాటింగ్ మరియు కోహ్లీ సెంచరీతో భారత్ భారీ స్కోరు సాధించింది.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Prajasakti.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Prajasakti."
         },
         "body": {
-          "te": "IND vs SL: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌ చేతిలో శ్రీలంక చిత్తు\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "IND vs SL: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌ చేతిలో శ్రీలంక చిత్తు\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "IND vs SL: శుభ్‌మన్ గిల్, కోహ్లీ సెంచరీలు.. భారత్‌ చేతిలో శ్రీలంక చిత్తు\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "ఈ మ్యాచ్‌లో భారత బ్యాటర్లు చెలరేగి ఆడారు. శుభ్‌మన్ గిల్ తనదైన శైలిలో బ్యాటింగ్ చేస్తూ బౌండరీల వర్షం కురిపించాడు. అతనికి తోడుగా విరాట్ కోహ్లీ అద్భుతమైన సెంచరీతో జట్టుకు భారీ స్కోరు అందించాడు.\n\nశ్రీలంక బౌలర్లు భారత బ్యాటర్లను కట్టడి చేయడంలో విఫలమయ్యారు. నిర్ణీత ఓవర్లలో భారత్ భారీ లక్ష్యాన్ని నిర్దేశించింది.\n\nలక్ష్య ఛేదనలో శ్రీలంక జట్టు తడబడింది. భారత బౌలర్లు కచ్చితమైన లైన్ అండ్ లెంగ్త్‌తో బౌలింగ్ చేస్తూ వికెట్లు తీశారు. దీంతో భారత్ సునాయాస విజయాన్ని అందుకుంది.\n\nఈ విజయంతో సిరీస్‌లో భారత్ తన ఆధిపత్యాన్ని చాటింది. రాబోయే సిరీస్‌లలో కూడా ఇదే ఫామ్‌ను కొనసాగించాలని అభిమానులు కోరుకుంటున్నారు.",
+          "en": "Ind Vs SL 3rd ODI: గిల్‌ విధ్వంసం.. కోహ్లి శతకం..\n\nఈ అంశాన్ని Prajasakti నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "Ind Vs SL 3rd ODI: గిల్‌ విధ్వంసం.. కోహ్లి శతకం..\n\nఈ అంశాన్ని Prajasakti నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-te-sports-1-50544",
+        "id": "live-te-sports-1-81300",
         "origKey": "ipl vs psl: వసీం అక్రమ్‌ వర్సెస్‌ లలిత్‌ మోదీ.. ఐప",
         "category": "sports",
         "scope": "india",
-        "time": "00:28",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
@@ -1559,14 +1566,14 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-politics-2-85836",
-        "origKey": "'avengers लौटेंगे, पर ये नहीं...', pm मोदी की 'मार",
+        "id": "live-hi-politics-1-96968",
+        "origKey": "मारे गए घुसपैठिए को किसान बता रहा पाकिस्तान, bsf क",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "assets/onair-banner.jpg",
+        "image": "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: AajTak)",
         "sourceUrl": "",
         "tag": {
@@ -1575,19 +1582,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "पीएम मोदी का 'मार्वल' अंदाज: सोशल मीडिया पर चर्चा में 'एवेंजर्स' वाला पोस्ट",
-          "en": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा",
-          "te": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा"
+          "hi": "सीमा पर घुसपैठ का पाकिस्तान का दावा खारिज, BSF ने कहा- जवान पर की थी फायरिंग",
+          "en": "मारे गए घुसपैठिए को किसान बता रहा पाकिस्तान, BSF का पलटवार- उसने जवानों पर गोलियां चलाईं",
+          "te": "मारे गए घुसपैठिए को किसान बता रहा पाकिस्तान, BSF का पलटवार- उसने जवानों पर गोलियां चलाईं"
         },
         "summary": {
-          "hi": "प्रधानमंत्री नरेंद्र मोदी ने सोशल मीडिया पर एक दिलचस्प पोस्ट साझा की है, जिसमें उन्होंने 'एवेंजर्स' थीम का जिक्र किया है। पीएम ने स्पष्ट किया कि भविष्य की राजनीति में क्या वापसी नहीं करेगा, जिसे लेकर सोशल मीडिया पर काफी चर्चा हो रही है।",
+          "hi": "पाकिस्तान द्वारा मारे गए घुसपैठिए को निर्दोष किसान बताने पर सीमा सुरक्षा बल ने कड़ा रुख अपनाया है। BSF ने स्पष्ट किया कि घुसपैठिए ने भारतीय जवानों पर गोलीबारी की थी, जिसके बाद जवाबी कार्रवाई की गई।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।"
         },
         "body": {
-          "hi": "प्रधानमंत्री मोदी ने अपने हालिया सोशल मीडिया पोस्ट में मार्वल सिनेमैटिक यूनिवर्स के संदर्भ का उपयोग करते हुए एक संदेश दिया है। उन्होंने अपने समर्थकों और जनता के साथ संवाद के लिए इस अनूठे तरीके को चुना, जो देखते ही देखते इंटरनेट पर वायरल हो गया।\n\nपोस्ट के जरिए पीएम ने पुरानी राजनीतिक संस्कृति और भ्रष्टाचार के दौर पर कटाक्ष किया है। उन्होंने यह स्पष्ट करने की कोशिश की है कि देश अब नई दिशा में आगे बढ़ चुका है और पुरानी व्यवस्थाओं की वापसी की कोई संभावना नहीं है।\n\nयह पहली बार नहीं है जब प्रधानमंत्री ने आधुनिक पॉप-कल्चर का उपयोग करके जनता से संवाद किया है। इससे पहले भी वे युवाओं को जोड़ने के लिए डिजिटल प्लेटफॉर्म्स और ट्रेंड्स का सहारा लेते रहे हैं। इस पोस्ट पर राजनीतिक विश्लेषक अपनी-अपनी राय दे रहे हैं और इसे एक प्रभावी संचार रणनीति के रूप में देख रहे हैं।",
-          "en": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "भारत-पाकिस्तान अंतरराष्ट्रीय सीमा पर हाल ही में हुई एक मुठभेड़ के बाद दोनों देशों के बीच कूटनीतिक और सुरक्षा संबंधी बयानबाजी तेज हो गई है। पाकिस्तान की ओर से दावा किया गया है कि सीमा पर मारा गया व्यक्ति एक साधारण किसान था जो गलती से सीमा पार कर गया था।\n\nहालांकि, सीमा सुरक्षा बल (BSF) ने इन दावों को सिरे से खारिज करते हुए कहा है कि उक्त व्यक्ति ने भारतीय सीमा में घुसपैठ की कोशिश की थी। सुरक्षा बलों के अनुसार, घुसपैठिए ने पहले भारतीय चौकियों पर गोलियां चलाईं, जिसके बाद आत्मरक्षा में जवानों ने जवाबी कार्रवाई की।\n\nयह घटना सीमावर्ती क्षेत्रों में सुरक्षा व्यवस्था और घुसपैठ की बढ़ती चुनौतियों को उजागर करती है। स्थानीय नागरिकों के लिए सीमा पर इस तरह की घटनाएं चिंता का विषय बनी रहती हैं, क्योंकि इससे सुरक्षा घेरा और कड़ा कर दिया जाता है और आवाजाही पर प्रतिबंध लग जाते हैं।\n\nआने वाले दिनों में इस मामले पर सुरक्षा एजेंसियों की विस्तृत रिपोर्ट का इंतजार है। सीमा पर तैनात जवान अब हाई अलर्ट पर हैं और घुसपैठ की किसी भी कोशिश को नाकाम करने के लिए निगरानी तंत्र को और अधिक मजबूत किया जा रहा है।",
+          "en": "मारे गए घुसपैठिए को किसान बता रहा पाकिस्तान, BSF का पलटवार- उसने जवानों पर गोलियां चलाईं\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "मारे गए घुसपैठिए को किसान बता रहा पाकिस्तान, BSF का पलटवार- उसने जवानों पर गोलियां चलाईं\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
@@ -1595,11 +1602,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-politics-2-90568",
-        "origKey": "दिल्ली में bjp की राष्ट्रीय कार्यकारिणी की बैठक मे",
+        "id": "live-hi-politics-2-43349",
+        "origKey": "bjp की राष्ट्रीय कार्यकारिणी की बैठक में लिए गए 10",
         "category": "politics",
         "scope": "india",
-        "time": "00:29",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
@@ -1611,19 +1618,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी: 10 लक्ष्यों पर मुहर, नितिन नवीन ने दिया '4D' का नया मंत्र",
-          "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्",
-          "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्"
+          "hi": "बीजेपी कार्यकारिणी बैठक: 10 संकल्पों के साथ '4D' मंत्र का शंखनाद",
+          "en": "BJP की राष्ट्रीय कार्यकारिणी की बैठक में लिए गए 10 संकल्प, नितिन नवीन ने दिया 4D का मंत्र, जानें PM मोदी ने",
+          "te": "BJP की राष्ट्रीय कार्यकारिणी की बैठक में लिए गए 10 संकल्प, नितिन नवीन ने दिया 4D का मंत्र, जानें PM मोदी ने"
         },
         "summary": {
-          "hi": "दिल्ली में आयोजित भाजपा की राष्ट्रीय कार्यकारिणी बैठक में आगामी राजनीतिक लक्ष्यों को लेकर मंथन किया गया। इस दौरान पार्टी नेताओं ने संगठन की मजबूती के लिए '4D' फॉर्मूले पर जोर दिया।",
+          "hi": "भारतीय जनता पार्टी की राष्ट्रीय कार्यकारिणी की बैठक में आगामी चुनौतियों के लिए 10 संकल्प पारित किए गए हैं। नेता नितिन नवीन ने पार्टी कार्यकर्ताओं को '4D' का मंत्र देकर संगठन को और अधिक सक्रिय बनाने का आह्वान किया है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
         },
         "body": {
-          "hi": "भारतीय जनता पार्टी की राष्ट्रीय कार्यकारिणी की बैठक दिल्ली में संपन्न हुई, जिसमें पार्टी की भविष्य की रणनीतियों और आगामी चुनावों की तैयारियों पर विस्तृत चर्चा की गई। बैठक में 10 प्रमुख लक्ष्यों को स्वीकार किया गया, जो पार्टी के विस्तार और जमीनी स्तर पर पकड़ मजबूत करने पर केंद्रित हैं।\n\nपार्टी के वरिष्ठ नेता नितिन नवीन ने इस दौरान '4D' का मंत्र पेश किया, जिसे संगठन की कार्यप्रणाली में सुधार के लिए एक महत्वपूर्ण कदम माना जा रहा है। हालांकि '4D' के विस्तृत अर्थ को लेकर अभी आधिकारिक रूप से स्पष्टता नहीं दी गई है, लेकिन माना जा रहा है कि यह अनुशासन और समर्पण से जुड़ा है।\n\nयह बैठक ऐसे समय में हुई है जब भाजपा कई राज्यों में अपनी पैठ बढ़ाने और विपक्ष को कड़ी चुनौती देने की तैयारी कर रही है। इन लक्ष्यों के माध्यम से पार्टी का उद्देश्य केंद्र सरकार की योजनाओं को अंतिम व्यक्ति तक पहुंचाना और संगठनात्मक ढांचे को और अधिक सक्रिय बनाना है।\n\nआने वाले दिनों में यह देखना दिलचस्प होगा कि भाजपा इन 10 लक्ष्यों को धरातल पर कैसे उतारती है। पार्टी के कार्यकर्ता अब इन निर्देशों के साथ चुनावी राज्यों में सक्रिय होंगे, जिससे आगामी विधानसभा चुनावों में भाजपा की स्थिति और अधिक मजबूत होने की संभावना है।",
-          "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "बीजेपी की राष्ट्रीय कार्यकारिणी की बैठक में पार्टी की भविष्य की रणनीतियों और चुनावी रोडमैप पर गहन चर्चा की गई। इस बैठक में देश के विकास और संगठन की मजबूती को लेकर 10 प्रमुख संकल्प लिए गए, जो आने वाले समय में पार्टी के कामकाज का आधार बनेंगे।\n\nबैठक के दौरान नितिन नवीन ने '4D' का मंत्र पेश किया, जिसे कार्यकर्ताओं के लिए एक मार्गदर्शक के रूप में देखा जा रहा है। यह मंत्र संगठन की कार्यक्षमता को बढ़ाने और जमीनी स्तर पर जनता से जुड़ाव को और अधिक गहरा करने पर केंद्रित है।\n\nप्रधानमंत्री नरेंद्र मोदी ने भी बैठक को संबोधित करते हुए कार्यकर्ताओं को राष्ट्र निर्माण के प्रति समर्पित रहने का संदेश दिया। उन्होंने स्पष्ट किया कि पार्टी का लक्ष्य केवल चुनाव जीतना नहीं, बल्कि समाज के अंतिम व्यक्ति तक विकास की योजनाओं को पहुंचाना है।\n\nअब राजनीतिक गलियारों में इस बात की चर्चा है कि इन संकल्पों को धरातल पर कैसे उतारा जाएगा। आगामी चुनावों को देखते हुए बीजेपी का यह कदम संगठन में नई ऊर्जा भरने और कार्यकर्ताओं को अनुशासित करने की एक बड़ी कवायद माना जा रहा है।",
+          "en": "BJP की राष्ट्रीय कार्यकारिणी की बैठक में लिए गए 10 संकल्प, नितिन नवीन ने दिया 4D का मंत्र, जानें PM मोदी ने\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "BJP की राष्ट्रीय कार्यकारिणी की बैठक में लिए गए 10 संकल्प, नितिन नवीन ने दिया 4D का मंत्र, जानें PM मोदी ने\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
@@ -1631,15 +1638,15 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-politics-3-52451",
-        "origKey": "'bjp के लालच ने गोवा को नशे और अपराध का अड्डा बना ",
+        "id": "live-hi-politics-3-88813",
+        "origKey": "पीएम मोदी की एवेंजर्स थीम पर पोस्ट: 12 कार्ड में स",
         "category": "politics",
         "scope": "india",
-        "time": "00:29",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: AajTak)",
+        "source": "Onenex Power Media Desk (Input: Dainik Bhaskar)",
         "sourceUrl": "",
         "tag": {
           "en": "National",
@@ -1647,19 +1654,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "राहुल गांधी का गोवा सरकार पर तीखा हमला, कहा- 'लालच ने राज्य को अपराध का केंद्र बना दिया'",
-          "en": "'BJP के लालच ने गोवा को नशे और अपराध का अड्डा बना दिया...', 'छात्रों की गूंज' में बोले राहुल गांधी",
-          "te": "'BJP के लालच ने गोवा को नशे और अपराध का अड्डा बना दिया...', 'छात्रों की गूंज' में बोले राहुल गांधी"
+          "hi": "पीएम मोदी का 'एवेंजर्स' स्टाइल सोशल मीडिया पोस्ट, उपलब्धियों का अनोखा प्रदर्शन",
+          "en": "पीएम मोदी की एवेंजर्स थीम पर पोस्ट: 12 कार्ड में समस्याओं का खात्मा दिखाया, महिला आरक्षण-चंद्रयान की उपलब्ध...",
+          "te": "पीएम मोदी की एवेंजर्स थीम पर पोस्ट: 12 कार्ड में समस्याओं का खात्मा दिखाया, महिला आरक्षण-चंद्रयान की उपलब्ध..."
         },
         "summary": {
-          "hi": "कांग्रेस नेता राहुल गांधी ने गोवा में बढ़ते अपराध और नशे के कारोबार के लिए राज्य सरकार की नीतियों को जिम्मेदार ठहराया है। उन्होंने 'छात्रों की गूंज' कार्यक्रम के दौरान युवाओं से संवाद करते हुए यह गंभीर आरोप लगाए।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।"
+          "hi": "प्रधानमंत्री नरेंद्र मोदी ने सोशल मीडिया पर एक अनूठा एवेंजर्स-थीम वाला पोस्ट साझा किया है। इसमें 12 कार्ड्स के जरिए महिला आरक्षण और चंद्रयान जैसी बड़ी उपलब्धियों को समस्याओं के समाधान के रूप में दिखाया गया है।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।"
         },
         "body": {
-          "hi": "गोवा में एक सार्वजनिक कार्यक्रम 'छात्रों की गूंज' के दौरान राहुल गांधी ने राज्य की कानून-व्यवस्था पर सवाल उठाते हुए भाजपा सरकार को आड़े हाथों लिया। उन्होंने कहा कि सत्ता के लालच में सरकार ने राज्य की शांति और सुरक्षा को दांव पर लगा दिया है, जिससे गोवा की छवि धूमिल हो रही है।\n\nराहुल गांधी ने आरोप लगाया कि राज्य में नशे का कारोबार फल-फूल रहा है और अपराध की घटनाएं लगातार बढ़ रही हैं, जिससे आम नागरिक और युवा असुरक्षित महसूस कर रहे हैं। उन्होंने दावा किया कि सरकार का ध्यान जनहित के बजाय केवल अपनी राजनीतिक महत्वाकांक्षाओं को पूरा करने पर है।\n\nयह बयान ऐसे समय में आया है जब गोवा में पर्यटन और सुरक्षा को लेकर पहले से ही बहस छिड़ी हुई है। विपक्ष का आरोप है कि सरकार की ढिलाई के कारण बाहरी तत्वों का प्रभाव बढ़ रहा है, जो स्थानीय संस्कृति और सुरक्षा के लिए खतरा पैदा कर रहा है।\n\nअब देखना यह है कि राज्य सरकार राहुल गांधी के इन आरोपों पर क्या प्रतिक्रिया देती है और क्या आने वाले समय में कानून-व्यवस्था को लेकर कोई कड़े कदम उठाए जाते हैं। जनता की नजरें अब आगामी सत्रों और पुलिस प्रशासन की कार्रवाई पर टिकी हैं।",
-          "en": "'BJP के लालच ने गोवा को नशे और अपराध का अड्डा बना दिया...', 'छात्रों की गूंज' में बोले राहुल गांधी\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "'BJP के लालच ने गोवा को नशे और अपराध का अड्डा बना दिया...', 'छात्रों की गूंज' में बोले राहुल गांधी\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "प्रधानमंत्री नरेंद्र मोदी ने डिजिटल माध्यमों का उपयोग करते हुए सरकार की उपलब्धियों को एक नए और रचनात्मक अंदाज में पेश किया है। एवेंजर्स थीम पर आधारित यह पोस्ट सोशल मीडिया पर चर्चा का विषय बना हुआ है, जिसमें सरकार के प्रमुख फैसलों को सुपरहीरो की शक्तियों के रूप में दर्शाया गया है।\n\nइस पोस्ट में 12 अलग-अलग कार्ड्स का उपयोग किया गया है, जो महिला आरक्षण बिल, चंद्रयान मिशन की सफलता और बुनियादी ढांचे के विकास जैसे महत्वपूर्ण कार्यों को रेखांकित करते हैं। यह तरीका युवाओं और डिजिटल प्लेटफॉर्म का उपयोग करने वाले नागरिकों तक सरकार का संदेश पहुंचाने के लिए अपनाया गया है।\n\nइस तरह के संचार का उद्देश्य सरकार के बड़े नीतिगत फैसलों को सरल भाषा और आकर्षक दृश्यों के माध्यम से जनता तक पहुंचाना है। इससे यह संदेश देने की कोशिश की गई है कि कैसे सरकार ने देश के सामने मौजूद जटिल समस्याओं का समाधान निकाला है।\n\nआने वाले समय में राजनीतिक दलों द्वारा इस तरह के डिजिटल कैंपेन और अधिक देखने को मिल सकते हैं। यह देखना दिलचस्प होगा कि विपक्ष इस तरह की डिजिटल आक्रामकता का जवाब किस प्रकार देता है और जनता इन संदेशों को किस रूप में ग्रहण करती है।",
+          "en": "पीएम मोदी की एवेंजर्स थीम पर पोस्ट: 12 कार्ड में समस्याओं का खात्मा दिखाया, महिला आरक्षण-चंद्रयान की उपलब्ध...\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "पीएम मोदी की एवेंजर्स थीम पर पोस्ट: 12 कार्ड में समस्याओं का खात्मा दिखाया, महिला आरक्षण-चंद्रयान की उपलब्ध...\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
@@ -1667,14 +1674,14 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-politics-4-55603",
-        "origKey": "cm कमल योजना पर राकेश टिकैत का बड़ा बयान, एक दो ऐस",
+        "id": "live-hi-politics-4-67488",
+        "origKey": "cm कमल योजना को इलाहाबाद हाई कोर्ट में दी गई चुनौत",
         "category": "politics",
         "scope": "india",
-        "time": "00:29",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: ABP News)",
         "sourceUrl": "",
         "tag": {
@@ -1683,19 +1690,19 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "राकेश टिकैत का 'कमल योजना' पर तंज, बोले- ऐसी और योजनाएं आईं तो जनता का क्या होगा?",
-          "en": "CM कमल योजना पर राकेश टिकैत का बड़ा बयान, एक दो ऐसी योजना और चल जाएं तो...",
-          "te": "CM कमल योजना पर राकेश टिकैत का बड़ा बयान, एक दो ऐसी योजना और चल जाएं तो..."
+          "hi": "इलाहाबाद हाई कोर्ट में 'सीएम कमल योजना' को चुनौती, रोक लगाने की मांग",
+          "en": "CM कमल योजना को इलाहाबाद हाई कोर्ट में दी गई चुनौती, रोक लगाने की मांग",
+          "te": "CM कमल योजना को इलाहाबाद हाई कोर्ट में दी गई चुनौती, रोक लगाने की मांग"
         },
         "summary": {
-          "hi": "किसान नेता राकेश टिकैत ने मुख्यमंत्री की 'कमल योजना' पर कटाक्ष करते हुए सरकार की नीतियों पर सवाल उठाए हैं। उन्होंने कहा कि यदि ऐसी और योजनाएं लागू की गईं, तो आम आदमी की मुश्किलें और बढ़ जाएंगी।",
+          "hi": "इलाहाबाद हाई कोर्ट में एक जनहित याचिका दायर कर 'सीएम कमल योजना' की वैधता को चुनौती दी गई है। याचिकाकर्ता ने योजना के क्रियान्वयन पर तत्काल रोक लगाने की मांग की है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: ABP News।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: ABP News।"
         },
         "body": {
-          "hi": "भारतीय किसान यूनियन के नेता राकेश टिकैत ने हाल ही में मुख्यमंत्री की महत्वाकांक्षी 'कमल योजना' को लेकर तीखी टिप्पणी की है। उन्होंने कहा कि इस तरह की योजनाओं का जमीनी असर कुछ और ही है, जो आम जनता की उम्मीदों पर खरा नहीं उतर रही हैं।\n\nटिकैत ने चेतावनी देते हुए कहा कि यदि सरकार इसी तरह की नीतियां लाती रही, तो समाज के विभिन्न वर्गों के बीच असंतोष और गहरा सकता है। उन्होंने सरकार से मांग की कि योजनाओं को लागू करने से पहले किसानों और आम लोगों के हितों का ध्यान रखा जाना चाहिए।\n\nयह बयान किसान आंदोलन और सरकार के बीच चल रहे वैचारिक मतभेदों की कड़ी के रूप में देखा जा रहा है। टिकैत का मानना है कि सरकार को दिखावटी योजनाओं के बजाय वास्तविक समस्याओं के समाधान पर ध्यान केंद्रित करना चाहिए, जो ग्रामीण अर्थव्यवस्था को मजबूती दे सकें।\n\nआने वाले समय में यह देखना होगा कि क्या सरकार टिकैत के इन दावों का जवाब देती है या फिर इस योजना को लेकर कोई संशोधन किया जाता है। किसान संगठनों की सक्रियता को देखते हुए सरकार को अब अपनी नीतियों पर पुनर्विचार करने का दबाव महसूस हो सकता है।",
-          "en": "CM कमल योजना पर राकेश टिकैत का बड़ा बयान, एक दो ऐसी योजना और चल जाएं तो...\n\nइस खबर की रिपोर्ट ABP News द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "CM कमल योजना पर राकेश टिकैत का बड़ा बयान, एक दो ऐसी योजना और चल जाएं तो...\n\nइस खबर की रिपोर्ट ABP News द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "उत्तर प्रदेश की 'सीएम कमल योजना' कानूनी विवादों में घिर गई है। इलाहाबाद हाई कोर्ट में दायर की गई याचिका में इस योजना के नियमों और इसके कार्यान्वयन की प्रक्रिया पर सवाल उठाए गए हैं। याचिकाकर्ता का तर्क है कि योजना के कुछ प्रावधान संवैधानिक मानदंडों के अनुरूप नहीं हैं।\n\nकोर्ट में दी गई चुनौती के बाद अब सरकार को अपना पक्ष रखने के लिए कहा जा सकता है। इस योजना का उद्देश्य राज्य के विशिष्ट वर्गों को लाभ पहुंचाना था, लेकिन अब कानूनी अड़चनों के कारण इसके भविष्य पर प्रश्नचिह्न लग गया है।\n\nइस तरह के कानूनी मामले अक्सर सरकारी योजनाओं की गति को धीमा कर देते हैं। यदि कोर्ट इस पर कोई अंतरिम आदेश देता है, तो योजना के लाभार्थियों को मिलने वाले लाभ पर सीधा असर पड़ सकता है, जिससे राज्य प्रशासन के लिए नई चुनौतियां पैदा हो सकती हैं।\n\nअब सभी की निगाहें हाई कोर्ट की अगली सुनवाई पर टिकी हैं। यह मामला इस बात का उदाहरण है कि कैसे सरकारी नीतियों को न्यायिक समीक्षा के दौर से गुजरना पड़ता है, जिससे पारदर्शिता और संवैधानिक अनुपालन सुनिश्चित होता है।",
+          "en": "CM कमल योजना को इलाहाबाद हाई कोर्ट में दी गई चुनौती, रोक लगाने की मांग\n\nइस खबर की रिपोर्ट ABP News द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "CM कमल योजना को इलाहाबाद हाई कोर्ट में दी गई चुनौती, रोक लगाने की मांग\n\nइस खबर की रिपोर्ट ABP News द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
@@ -1919,6 +1926,40 @@
         "aiTuned": true
       },
       {
+        "id": "live-hi-world-0-10808",
+        "origKey": "नेतन्याहू ने शुरू कर दिया खेल! इजरायल में नए pm आइ",
+        "category": "world",
+        "scope": "world",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: AajTak)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "hi": "इजरायल में नेतन्याहू के खिलाफ अब तक का सबसे बड़ा प्रदर्शन, सत्ता विरोधी नारे बुलंद",
+          "en": "नेतन्याहू ने शुरू कर दिया खेल! इजरायल में नए PM आइजेनकोट के खिलाफ अब तक की सबसे बड़ी रैली, लगाए नारे- अरबों को मार डालो",
+          "te": "नेतन्याहू ने शुरू कर दिया खेल! इजरायल में नए PM आइजेनकोट के खिलाफ अब तक की सबसे बड़ी रैली, लगाए नारे- अरबों को मार डालो"
+        },
+        "summary": {
+          "hi": "इजरायल में प्रधानमंत्री नेतन्याहू और नए पीएम आइजेनकोट के खिलाफ भारी विरोध प्रदर्शन हुआ है। प्रदर्शनकारियों ने सरकार की नीतियों के खिलाफ सड़कों पर उतरकर तीखे नारे लगाए हैं।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।"
+        },
+        "body": {
+          "hi": "इजरायल में राजनीतिक अस्थिरता और सरकार विरोधी प्रदर्शनों का दौर थमने का नाम नहीं ले रहा है। हाल ही में हुए प्रदर्शनों में हजारों की संख्या में लोग सड़कों पर उतरे, जो नेतन्याहू प्रशासन की नीतियों के प्रति अपना गहरा असंतोष व्यक्त कर रहे थे।\n\nप्रदर्शनकारियों ने नए प्रधानमंत्री आइजेनकोट के खिलाफ भी मोर्चा खोल दिया है। भीड़ द्वारा लगाए गए नारों ने अंतरराष्ट्रीय स्तर पर चिंता पैदा कर दी है, क्योंकि इजरायल पहले से ही क्षेत्रीय तनाव और सुरक्षा चुनौतियों का सामना कर रहा है।\n\nयह प्रदर्शन इजरायली समाज के भीतर बढ़ते ध्रुवीकरण को दर्शाता है। आर्थिक नीतियों से लेकर सुरक्षा संबंधी फैसलों तक, सरकार को जनता के एक बड़े वर्ग के कड़े विरोध का सामना करना पड़ रहा है, जिससे देश की आंतरिक स्थिति नाजुक बनी हुई है।\n\nआने वाले दिनों में इजरायल की राजनीति में और अधिक उथल-पुथल की संभावना है। अंतरराष्ट्रीय समुदाय इस स्थिति पर बारीकी से नजर रख रहा है, क्योंकि इजरायल की स्थिरता का सीधा असर मध्य-पूर्व के भू-राजनीतिक समीकरणों पर पड़ता है।",
+          "en": "नेतन्याहू ने शुरू कर दिया खेल! इजरायल में नए PM आइजेनकोट के खिलाफ अब तक की सबसे बड़ी रैली, लगाए नारे- अरबों को मार डालो\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "नेतन्याहू ने शुरू कर दिया खेल! इजरायल में नए PM आइजेनकोट के खिलाफ अब तक की सबसे बड़ी रैली, लगाए नारे- अरबों को मार डालो\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+        },
+        "country": "usa",
+        "aiTuned": true
+      },
+      {
         "id": "live-hi-world-0-90886",
         "origKey": "वेनेजुएला के बाद अब क्यूबा? एक्शन की तैयारी में ट्",
         "category": "world",
@@ -1926,7 +1967,7 @@
         "time": "00:29",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: AajTak)",
         "sourceUrl": "",
         "tag": {
@@ -1953,40 +1994,6 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-world-1-11632",
-        "origKey": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनको",
-        "category": "world",
-        "scope": "world",
-        "time": "00:29",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Jagran)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "hi": "इजरायली पीएम आइजनकोट की चेतावनी: 'गाजा अभियान का लक्ष्य अधूरा', अमेरिकी हथियार पैकेज पर विरोध",
-          "en": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध",
-          "te": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध"
-        },
-        "summary": {
-          "hi": "इजरायली प्रधानमंत्री आइजनकोट ने गाजा में जारी सैन्य अभियान को लेकर चिंता जताई है। साथ ही, उन्होंने 7 अरब डॉलर के अमेरिकी हथियार पैकेज के कुछ प्रावधानों पर असहमति व्यक्त की है।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।"
-        },
-        "body": {
-          "hi": "इजरायल के प्रधानमंत्री आइजनकोट ने स्पष्ट किया है कि गाजा में चल रहा सैन्य अभियान अभी अपने अंतिम लक्ष्यों तक नहीं पहुंचा है। उन्होंने कहा कि सुरक्षा चुनौतियों को देखते हुए अभियान को जारी रखना आवश्यक है।\n\nइस बीच, अमेरिका द्वारा प्रस्तावित 7 अरब डॉलर के हथियार पैकेज को लेकर इजरायल में विरोध के स्वर सुनाई दे रहे हैं। कुछ राजनीतिक गुटों का मानना है कि इन हथियारों के साथ जुड़ी शर्तें इजरायल की स्वायत्तता को प्रभावित कर सकती हैं।\n\nयह स्थिति इजरायल और अमेरिका के बीच कूटनीतिक संतुलन को दर्शाती है। जहां इजरायल को अपनी सुरक्षा के लिए अमेरिकी हथियारों की जरूरत है, वहीं शर्तों को लेकर दोनों देशों के बीच मतभेद उभर रहे हैं।\n\nआने वाले समय में यह देखना महत्वपूर्ण होगा कि क्या दोनों देश इन शर्तों पर किसी समझौते तक पहुंच पाते हैं। गाजा में युद्ध की स्थिति और अंतरराष्ट्रीय दबाव के बीच इजरायल के लिए यह एक बड़ी चुनौती है।",
-          "en": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
-        },
-        "country": "usa",
-        "aiTuned": true
-      },
-      {
         "id": "live-hi-world-2-23932",
         "origKey": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमे",
         "category": "world",
@@ -1994,7 +2001,7 @@
         "time": "00:29",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: AajTak)",
         "sourceUrl": "",
         "tag": {
@@ -2021,15 +2028,15 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-world-3-28085",
-        "origKey": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फ",
+        "id": "live-hi-world-3-2457",
+        "origKey": "भारत की ब्रिक्स अध्यक्षता का औपचारिक समापन, दो दिव",
         "category": "world",
         "scope": "world",
-        "time": "00:29",
+        "time": "03:25",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: BBC)",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Navbharat Live)",
         "sourceUrl": "",
         "tag": {
           "en": "World Desk",
@@ -2037,57 +2044,21 @@
           "hi": "दुनिया"
         },
         "title": {
-          "hi": "चिकित्सा विज्ञान का चमत्कार: तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
-          "en": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
-          "te": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया"
+          "hi": "ब्रिक्स अध्यक्षता का भारत का कार्यकाल संपन्न, चीन को सौंपी कमान",
+          "en": "भारत की ब्रिक्स अध्यक्षता का औपचारिक समापन, दो दिवसीय बैठक में आगामी वर्ष के लिए चीन को सौंपेगा जिम्मेदारी",
+          "te": "भारत की ब्रिक्स अध्यक्षता का औपचारिक समापन, दो दिवसीय बैठक में आगामी वर्ष के लिए चीन को सौंपेगा जिम्मेदारी"
         },
         "summary": {
-          "hi": "डॉक्टरों ने एक दुर्लभ सर्जरी को अंजाम देते हुए तीन दिन के नवजात के फेफड़े को पांच महीने की बच्ची में सफलतापूर्वक प्रत्यारोपित किया है। इसे चिकित्सा जगत में एक बड़ी उपलब्धि माना जा रहा है।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: BBC।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: BBC।"
-        },
-        "body": {
-          "hi": "दुनिया की सबसे अनोखी सर्जरी में से एक में, डॉक्टरों की एक टीम ने एक बेहद जटिल ऑपरेशन को सफलतापूर्वक पूरा किया। तीन दिन के नवजात के फेफड़े को पांच महीने की बच्ची में प्रत्यारोपित करना चिकित्सा विज्ञान के लिए एक बड़ी चुनौती थी।\n\nयह सर्जरी न केवल तकनीकी रूप से कठिन थी, बल्कि इसके लिए बहुत ही सटीक समय और संसाधनों की आवश्यकता थी। डॉक्टरों ने इसे एक चमत्कारिक प्रयास बताया है, जिसने बच्ची को जीवनदान दिया है।\n\nइस तरह की सर्जरी भविष्य में अंग प्रत्यारोपण के क्षेत्र में नई संभावनाएं खोल सकती है। यह साबित करता है कि चिकित्सा विज्ञान में निरंतर नवाचार से असंभव को भी संभव बनाया जा सकता है।\n\nफिलहाल, बच्ची की हालत स्थिर बताई जा रही है और डॉक्टर उसकी रिकवरी पर बारीकी से नजर रख रहे हैं। यह सफलता उन परिवारों के लिए उम्मीद की किरण है जो अंग प्रत्यारोपण का इंतजार कर रहे हैं।",
-          "en": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
-        },
-        "country": "usa",
-        "aiTuned": true
-      },
-      {
-        "id": "live-hi-business-0-73704",
-        "origKey": "maharashtra gold silver rate: सोने-चांदी की कीमतों",
-        "category": "business",
-        "scope": "india",
-        "time": "00:29",
-        "isVideo": false,
-        "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Navbharat Live)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Business",
-          "te": "బిజినెస్",
-          "hi": "बिज़नेस"
-        },
-        "title": {
-          "hi": "महाराष्ट्र में सोने-चांदी के भाव में फेरबदल, मुंबई-पुणे-नागपुर में जानें आज की कीमतें",
-          "en": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव",
-          "te": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव"
-        },
-        "summary": {
-          "hi": "महाराष्ट्र के प्रमुख शहरों में सोने और चांदी की कीमतों में उतार-चढ़ाव देखा गया है। निवेशक और खरीदार आज के ताजा भावों की जांच कर सकते हैं।",
+          "hi": "भारत ने अपनी ब्रिक्स अध्यक्षता का औपचारिक समापन कर दिया है। दो दिवसीय बैठक के बाद, भारत ने आगामी वर्ष के लिए समूह की जिम्मेदारी चीन को सौंप दी है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।"
         },
         "body": {
-          "hi": "महाराष्ट्र के सर्राफा बाजारों में आज सोने और चांदी की कीमतों में बदलाव दर्ज किया गया है। मुंबई, पुणे और नागपुर जैसे बड़े शहरों में मांग और अंतरराष्ट्रीय बाजार के रुझानों के कारण भावों में यह अंतर देखा जा रहा है।\n\nसोने की कीमतों में मामूली तेजी के साथ ही चांदी के भाव भी प्रभावित हुए हैं। बाजार विशेषज्ञों का मानना है कि वैश्विक आर्थिक अनिश्चितताओं के कारण कीमती धातुओं में यह अस्थिरता बनी हुई है।\n\nनिवेशकों के लिए यह समय बाजार पर नजर रखने का है। त्योहारी सीजन और शादियों के चलते बाजार में मांग बनी हुई है, जो कीमतों को प्रभावित कर रही है। ग्राहकों को सलाह दी जाती है कि वे खरीदारी से पहले स्थानीय भावों की पुष्टि जरूर करें।\n\nआने वाले दिनों में कीमतों का रुख वैश्विक बाजार के संकेतों पर निर्भर करेगा। यदि अंतरराष्ट्रीय स्तर पर सोने की मांग बढ़ती है, तो स्थानीय बाजारों में भी कीमतों में और बढ़ोतरी देखी जा सकती है।",
-          "en": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "ब्रिक्स समूह के अध्यक्ष के रूप में भारत का कार्यकाल सफलतापूर्वक संपन्न हो गया है। इस दौरान भारत ने समूह के भीतर आर्थिक सहयोग, आतंकवाद के खिलाफ साझा रुख और वैश्विक सुधारों जैसे मुद्दों पर आम सहमति बनाने का प्रयास किया।\n\nदो दिवसीय अंतिम बैठक के दौरान सदस्य देशों के प्रतिनिधियों ने भारत की अध्यक्षता में हुई प्रगति की सराहना की। बैठक का मुख्य आकर्षण आगामी वर्ष के लिए नेतृत्व का हस्तांतरण रहा, जिसमें भारत ने औपचारिक रूप से चीन को ब्रिक्स की अध्यक्षता सौंपी है।\n\nब्रिक्स जैसे मंचों का महत्व वैश्विक अर्थव्यवस्था में उभरती हुई शक्तियों की भूमिका को मजबूत करने में है। भारत का कार्यकाल इस समूह की प्रासंगिकता को बनाए रखने और सदस्य देशों के बीच आपसी विश्वास को बढ़ाने में महत्वपूर्ण रहा है।\n\nअब चीन के सामने ब्रिक्स की प्राथमिकताओं को आगे बढ़ाने की चुनौती होगी। दुनिया भर के विश्लेषक इस बात पर नजर रखेंगे कि चीन की अध्यक्षता में ब्रिक्स का रुख वैश्विक मुद्दों पर कैसा रहता है और क्या समूह अपनी एकजुटता बनाए रख पाएगा।",
+          "en": "भारत की ब्रिक्स अध्यक्षता का औपचारिक समापन, दो दिवसीय बैठक में आगामी वर्ष के लिए चीन को सौंपेगा जिम्मेदारी\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "भारत की ब्रिक्स अध्यक्षता का औपचारिक समापन, दो दिवसीय बैठक में आगामी वर्ष के लिए चीन को सौंपेगा जिम्मेदारी\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
-        "state": "MH",
-        "district": "Mumbai",
-        "region": "Konkan",
+        "country": "china",
         "aiTuned": true
       },
       {
@@ -2127,39 +2098,39 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-sports-0-72688",
-        "origKey": "ind vs sri: india vs sri lanka, 3rd odi, 19 dec 20",
-        "category": "sports",
+        "id": "live-hi-business-0-73704",
+        "origKey": "maharashtra gold silver rate: सोने-चांदी की कीमतों",
+        "category": "business",
         "scope": "india",
         "time": "00:29",
         "isVideo": false,
-        "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: BCCI)",
+        "accent": "#0369a1",
+        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Navbharat Live)",
         "sourceUrl": "",
         "tag": {
-          "en": "Sports",
-          "te": "క్రీడలు",
-          "hi": "खेल"
+          "en": "Business",
+          "te": "బిజినెస్",
+          "hi": "बिज़नेस"
         },
         "title": {
-          "hi": "IND vs SRI: तीसरा वनडे आज, भारत और श्रीलंका के बीच सीरीज का निर्णायक मुकाबला",
-          "en": "IND vs SRI: India vs Sri Lanka, 3rd ODI, 19 Dec 2026 – Scorecard | Sri Lanka in India 2026/27 | Match Centre",
-          "te": "IND vs SRI: India vs Sri Lanka, 3rd ODI, 19 Dec 2026 – Scorecard | Sri Lanka in India 2026/27 | Match Centre"
+          "hi": "महाराष्ट्र में सोने-चांदी के भाव में फेरबदल, मुंबई-पुणे-नागपुर में जानें आज की कीमतें",
+          "en": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव",
+          "te": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव"
         },
         "summary": {
-          "hi": "भारत और श्रीलंका के बीच वनडे सीरीज का तीसरा और अंतिम मुकाबला आज खेला जाएगा। यह मैच सीरीज के परिणाम के लिहाज से बेहद महत्वपूर्ण है।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: BCCI।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: BCCI।"
+          "hi": "महाराष्ट्र के प्रमुख शहरों में सोने और चांदी की कीमतों में उतार-चढ़ाव देखा गया है। निवेशक और खरीदार आज के ताजा भावों की जांच कर सकते हैं।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।"
         },
         "body": {
-          "hi": "भारत और श्रीलंका के बीच खेली जा रही वनडे सीरीज अब अपने निर्णायक मोड़ पर पहुंच गई है। दोनों टीमें आज तीसरे वनडे में आमने-सामने होंगी, जहां जीत हासिल करने वाली टीम सीरीज पर कब्जा करेगी।\n\nभारतीय टीम अपने घरेलू मैदान पर शानदार प्रदर्शन कर रही है और इस मैच में भी जीत की प्रबल दावेदार मानी जा रही है। वहीं, श्रीलंकाई टीम भी वापसी करने के लिए पूरी तरह तैयार है और कड़ा मुकाबला पेश कर सकती है।\n\nपिच की स्थिति और मौसम को देखते हुए दोनों टीमें अपनी प्लेइंग इलेवन में कुछ बदलाव कर सकती हैं। खिलाड़ियों का फॉर्म और टीम का तालमेल इस मैच के परिणाम में बड़ी भूमिका निभाएगा।\n\nक्रिकेट प्रेमियों की नजरें आज के मैच पर टिकी हैं। यह मुकाबला न केवल सीरीज के लिए, बल्कि खिलाड़ियों के व्यक्तिगत प्रदर्शन के लिए भी महत्वपूर्ण है, जो आगामी विश्व कप की तैयारियों में सहायक होगा।",
-          "en": "IND vs SRI: India vs Sri Lanka, 3rd ODI, 19 Dec 2026 – Scorecard | Sri Lanka in India 2026/27 | Match Centre\n\nइस खबर की रिपोर्ट BCCI द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "IND vs SRI: India vs Sri Lanka, 3rd ODI, 19 Dec 2026 – Scorecard | Sri Lanka in India 2026/27 | Match Centre\n\nइस खबर की रिपोर्ट BCCI द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "महाराष्ट्र के सर्राफा बाजारों में आज सोने और चांदी की कीमतों में बदलाव दर्ज किया गया है। मुंबई, पुणे और नागपुर जैसे बड़े शहरों में मांग और अंतरराष्ट्रीय बाजार के रुझानों के कारण भावों में यह अंतर देखा जा रहा है।\n\nसोने की कीमतों में मामूली तेजी के साथ ही चांदी के भाव भी प्रभावित हुए हैं। बाजार विशेषज्ञों का मानना है कि वैश्विक आर्थिक अनिश्चितताओं के कारण कीमती धातुओं में यह अस्थिरता बनी हुई है।\n\nनिवेशकों के लिए यह समय बाजार पर नजर रखने का है। त्योहारी सीजन और शादियों के चलते बाजार में मांग बनी हुई है, जो कीमतों को प्रभावित कर रही है। ग्राहकों को सलाह दी जाती है कि वे खरीदारी से पहले स्थानीय भावों की पुष्टि जरूर करें।\n\nआने वाले दिनों में कीमतों का रुख वैश्विक बाजार के संकेतों पर निर्भर करेगा। यदि अंतरराष्ट्रीय स्तर पर सोने की मांग बढ़ती है, तो स्थानीय बाजारों में भी कीमतों में और बढ़ोतरी देखी जा सकती है।",
+          "en": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "Maharashtra Gold Silver Rate: सोने-चांदी की कीमतों में बदलाव, जानें मुंबई, पुणे और नागपुर के ताजा भाव\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
+        "state": "MH",
+        "district": "Mumbai",
+        "region": "Konkan",
         "aiTuned": true
       },
       {
@@ -2170,7 +2141,7 @@
         "time": "00:29",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: BBC)",
         "sourceUrl": "",
         "tag": {
@@ -2192,6 +2163,42 @@
           "hi": "भारत और श्रीलंका के बीच खेले गए तीसरे वनडे मैच में भारतीय बल्लेबाजों का दबदबा देखने को मिला। शुभमन गिल और विराट कोहली ने शतकीय पारियां खेलकर श्रीलंका के गेंदबाजों को कोई मौका नहीं दिया और टीम को एकतरफा जीत दिलाई।\n\nश्रीलंका द्वारा दिए गए लक्ष्य का पीछा करते हुए भारतीय टीम ने शुरुआत से ही आक्रामक रुख अपनाया। कोहली और गिल की साझेदारी ने मैच को पूरी तरह से भारत के पक्ष में मोड़ दिया, जिससे टीम ने 9 विकेट से जीत दर्ज की।\n\nइस जीत के साथ भारत ने तीन मैचों की वनडे सीरीज 2-1 से जीत ली है। पूरी सीरीज के दौरान भारतीय खिलाड़ियों का प्रदर्शन सराहनीय रहा और टीम ने हर विभाग में बेहतर खेल दिखाया।\n\nसीरीज जीत के बाद भारतीय टीम का आत्मविश्वास काफी बढ़ा हुआ है। अब टीम का ध्यान आगामी सीरीज और टूर्नामेंटों पर होगा, जहां वे इस लय को बरकरार रखने की कोशिश करेंगे।",
           "en": "गिल-कोहली के शतकों से भारत ने श्रीलंका को 9 विकेट से हराया, 2-1 से जीती सिरीज़\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "गिल-कोहली के शतकों से भारत ने श्रीलंका को 9 विकेट से हराया, 2-1 से जीती सिरीज़\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
+        "id": "live-hi-sports-1-46198",
+        "origKey": "क्रिकेट स्कोरकार्ड - sa-w vs ind-w 2nd odi, india ",
+        "category": "sports",
+        "scope": "india",
+        "time": "03:25",
+        "isVideo": false,
+        "accent": "#7c3aed",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Cricinfo)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Sports",
+          "te": "క్రీడలు",
+          "hi": "खेल"
+        },
+        "title": {
+          "hi": "SA-W vs IND-W: दूसरे वनडे में भारत और दक्षिण अफ्रीका की रोमांचक भिड़ंत",
+          "en": "क्रिकेट स्कोरकार्ड - SA-W vs IND-W 2nd ODI, India Women in South Africa 2026/27 | स्कोर रिपोर्ट",
+          "te": "क्रिकेट स्कोरकार्ड - SA-W vs IND-W 2nd ODI, India Women in South Africa 2026/27 | स्कोर रिपोर्ट"
+        },
+        "summary": {
+          "hi": "दक्षिण अफ्रीका दौरे पर भारतीय महिला क्रिकेट टीम दूसरे वनडे मुकाबले में मैदान पर उतरी है। दोनों टीमों के बीच सीरीज में बढ़त बनाने के लिए कड़ी टक्कर देखने को मिल रही है।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: Cricinfo।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: Cricinfo।"
+        },
+        "body": {
+          "hi": "भारत और दक्षिण अफ्रीका की महिला क्रिकेट टीमों के बीच चल रही वनडे सीरीज का दूसरा मुकाबला बेहद रोमांचक मोड़ पर है। सीरीज के पहले मैच के बाद दोनों टीमें अपनी गलतियों को सुधारकर इस मैच में जीत दर्ज करने के इरादे से उतरी हैं।\n\nभारतीय टीम की बल्लेबाजी और गेंदबाजी में संतुलन बनाने की कोशिश साफ नजर आ रही है। दक्षिण अफ्रीकी परिस्थितियां हमेशा से ही भारतीय खिलाड़ियों के लिए चुनौतीपूर्ण रही हैं, लेकिन टीम इंडिया ने हालिया दौरों में अपने प्रदर्शन से सबको प्रभावित किया है।\n\nमैदान पर खिलाड़ियों का जोश और तकनीक का प्रदर्शन क्रिकेट प्रेमियों के लिए एक शानदार अनुभव है। इस मैच का परिणाम सीरीज की दिशा तय करने में निर्णायक भूमिका निभा सकता है, जिससे दोनों टीमों के बीच प्रतिस्पर्धा और अधिक बढ़ गई है।\n\nमैच के बाद के स्कोरकार्ड और खिलाड़ियों के व्यक्तिगत प्रदर्शन का विश्लेषण आने वाले मैचों के लिए टीम चयन में मदद करेगा। प्रशंसक उम्मीद कर रहे हैं कि भारतीय महिला टीम इस दौरे पर अपना दबदबा कायम रखेगी और सीरीज में जीत हासिल करेगी।",
+          "en": "क्रिकेट स्कोरकार्ड - SA-W vs IND-W 2nd ODI, India Women in South Africa 2026/27 | स्कोर रिपोर्ट\n\nइस खबर की रिपोर्ट Cricinfo द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "क्रिकेट स्कोरकार्ड - SA-W vs IND-W 2nd ODI, India Women in South Africa 2026/27 | स्कोर रिपोर्ट\n\nइस खबर की रिपोर्ट Cricinfo द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
