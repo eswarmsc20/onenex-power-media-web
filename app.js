@@ -474,13 +474,149 @@
     modal.classList.add("open");
   }
 
+  function getStoryShareUrl(art) {
+    const base = window.location.origin && window.location.origin.startsWith("http")
+      ? `${window.location.origin}${window.location.pathname}`
+      : "https://eswarmsc20.github.io/onenex-power-media-web/";
+    return `${base}?story=${encodeURIComponent(art.id)}&lang=${state.lang}`;
+  }
+
+  function buildBrandedShareText(art) {
+    const readMoreLabel = state.lang === "te"
+      ? "👉 పూర్తి వార్త చదవండి:"
+      : state.lang === "hi"
+      ? "👉 पूरी खबर पढ़ें:"
+      : "👉 Read Full Story:";
+    const shareUrl = getStoryShareUrl(art);
+    return (
+      `🔴 *ONENEX POWER MEDIA WORKS*\n` +
+      `━━━━━━━━━━━━━━━\n` +
+      `📰 *${art.title[state.lang]}*\n\n` +
+      `${art.summary[state.lang]}\n\n` +
+      `${readMoreLabel}\n${shareUrl}\n\n` +
+      `📺 YouTube: @OnenexPowerMedia\n` +
+      `🌐 Web: onenexpowermedia.com`
+    );
+  }
+
   window.shareArticle = function (platform) {
     if (!state.currentArticle) return;
-    const text = encodeURIComponent(`${state.currentArticle.title[state.lang]} — ONENEX POWER MEDIA`);
-    const url = encodeURIComponent(DATA.social.website);
-    if (platform === "whatsapp") window.open(`https://wa.me/?text=${text}%20${url}`, "_blank");
-    if (platform === "facebook") window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, "_blank");
-    if (platform === "x") window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, "_blank");
+    const art = state.currentArticle;
+    const brandedText = buildBrandedShareText(art);
+    const shareUrl = getStoryShareUrl(art);
+
+    if (platform === "whatsapp") {
+      window.open(`https://wa.me/?text=${encodeURIComponent(brandedText)}`, "_blank");
+    } else if (platform === "facebook") {
+      window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&quote=${encodeURIComponent("ONENEX POWER MEDIA WORKS — " + art.title[state.lang])}`, "_blank");
+    } else if (platform === "x") {
+      const tweet = `🔴 ONENEX POWER MEDIA | ${art.title[state.lang]}`;
+      window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(tweet)}&url=${encodeURIComponent(shareUrl)}`, "_blank");
+    } else if (platform === "copy") {
+      navigator.clipboard.writeText(brandedText).then(() => {
+        const btn = document.getElementById("btn-copy-share");
+        if (btn) {
+          const orig = btn.textContent;
+          btn.textContent = "✅ Copied!";
+          setTimeout(() => { btn.textContent = orig; }, 1800);
+        }
+      });
+    }
+  };
+
+  // Generate & download a polished ONENEX POWER MEDIA branded PNG news card (1080x1350)
+  window.downloadBrandedCard = function () {
+    if (!state.currentArticle) return;
+    const art = state.currentArticle;
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext("2d");
+
+    // Deep Navy -> Dark Slate background
+    const bgGrad = ctx.createLinearGradient(0, 0, 0, 1350);
+    bgGrad.addColorStop(0, "#072863");
+    bgGrad.addColorStop(0.55, "#0f172a");
+    bgGrad.addColorStop(1, "#052e16");
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, 1080, 1350);
+
+    // Top Green Accent Strip
+    ctx.fillStyle = "#16a34a";
+    ctx.fillRect(0, 0, 1080, 14);
+
+    // Brand Header
+    ctx.fillStyle = "#22c55e";
+    ctx.font = "900 46px 'Segoe UI', 'Noto Sans Telugu', sans-serif";
+    ctx.fillText("ONENEX", 56, 86);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillText("POWER MEDIA WORKS", 252, 86);
+
+    // Category Pill
+    const tagTxt = (art.tag[state.lang] || "BREAKING").toUpperCase();
+    ctx.fillStyle = "#dc2626";
+    ctx.fillRect(56, 118, Math.min(420, tagTxt.length * 22 + 56), 46);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 24px 'Segoe UI', 'Noto Sans Telugu', sans-serif";
+    ctx.fillText("● " + tagTxt, 76, 150);
+
+    // Wrap text helper
+    function drawWrapped(text, x, y, maxW, lineH, maxLines) {
+      const words = text.split(" ");
+      let line = "";
+      let lines = 0;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + " " + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, y);
+          line = words[i];
+          y += lineH;
+          lines++;
+          if (lines >= maxLines - 1) break;
+        } else {
+          line = test;
+        }
+      }
+      if (line) ctx.fillText(line, x, y);
+      return y + lineH;
+    }
+
+    // Headline Box
+    ctx.fillStyle = "rgba(255,255,255,0.07)";
+    ctx.fillRect(46, 210, 988, 930);
+    ctx.strokeStyle = "rgba(34,197,94,0.45)";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(46, 210, 988, 930);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 50px 'Noto Sans Telugu', 'Segoe UI', sans-serif";
+    let nextY = drawWrapped(art.title[state.lang], 82, 310, 916, 72, 5);
+
+    // Green divider
+    ctx.fillStyle = "#22c55e";
+    ctx.fillRect(82, nextY + 12, 180, 6);
+
+    // Summary
+    ctx.fillStyle = "#e2e8f0";
+    ctx.font = "500 34px 'Noto Sans Telugu', 'Segoe UI', sans-serif";
+    drawWrapped(art.summary[state.lang], 82, nextY + 80, 916, 54, 6);
+
+    // Branded Footer Bar
+    ctx.fillStyle = "#0b3d91";
+    ctx.fillRect(0, 1200, 1080, 150);
+    ctx.fillStyle = "#16a34a";
+    ctx.fillRect(0, 1200, 1080, 6);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 30px 'Segoe UI', sans-serif";
+    ctx.fillText("🌐 onenexpowermedia.com   |   ▶ YouTube: @OnenexPowerMedia", 68, 1268);
+    ctx.fillStyle = "#cbd5e1";
+    ctx.font = "600 24px 'Segoe UI', 'Noto Sans Telugu', sans-serif";
+    ctx.fillText("English  •  తెలుగు  •  हिन्दी   |   National Multilingual Digital News", 68, 1314);
+
+    const a = document.createElement("a");
+    a.download = `Onenex_Power_Media_News_${art.id}.png`;
+    a.href = canvas.toDataURL("image/png");
+    a.click();
   };
 
   function renderAll() {
@@ -675,8 +811,24 @@
         if (dateEl) dateEl.textContent = `🟢 Auto-Updated: ${live.updatedAt}`;
       }
       renderAll();
+      checkDeepLinkStory();
     } catch (e) {
-      // Gracefully keep built-in curated stories when opened offline via file://
+      checkDeepLinkStory();
+    }
+  }
+
+  function checkDeepLinkStory() {
+    const params = new URLSearchParams(window.location.search);
+    const storyId = params.get("story");
+    const langParam = params.get("lang");
+    if (langParam && ["en", "te", "hi"].includes(langParam) && state.lang !== langParam) {
+      state.lang = langParam;
+      document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-lang") === state.lang));
+      renderAll();
+    }
+    if (storyId) {
+      const found = getActivePool().find((a) => a.id === storyId);
+      if (found) openModal(found);
     }
   }
 

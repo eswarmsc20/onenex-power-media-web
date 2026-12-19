@@ -4,10 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ONENEX POWER MEDIA WORKS — National &amp; World Digital News</title>
+  <meta name="description" content="ONENEX POWER MEDIA WORKS — National Multilingual Digital News Network in English, తెలుగు &amp; हिन्दी. Breaking News, World Desk, Andhra Pradesh, Telangana &amp; National Politics.">
+  <meta property="og:site_name" content="ONENEX POWER MEDIA WORKS">
+  <meta property="og:title" content="ONENEX POWER MEDIA WORKS — National &amp; World Digital News">
+  <meta property="og:description" content="Breaking News, National Politics, Andhra Pradesh, Telangana &amp; World Coverage in English, తెలుగు &amp; हिन्दी.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://eswarmsc20.github.io/onenex-power-media-web/assets/onair-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261219d">
+  <link rel="stylesheet" href="styles.css?v=20261219e">
 </head>
 <body>
 
@@ -282,17 +289,28 @@
       <div class="modal-content">
         <div class="modal-paragraphs" id="modal-body"></div>
         <div class="modal-source-bar" id="modal-source-bar"></div>
-        <div class="share-row">
-          <span id="t-share">Share this story:</span>
-          <button class="share-chip" style="background:#16a34a;" onclick="shareArticle('whatsapp')">WhatsApp</button>
-          <button class="share-chip" style="background:#1877f2;" onclick="shareArticle('facebook')">Facebook</button>
-          <button class="share-chip" style="background:#0f172a;" onclick="shareArticle('x')">X (Twitter)</button>
+        <div class="modal-brand-finish">
+          <div class="mbf-left">
+            <img src="assets/onenex-logo.png" alt="Onenex Power Media" class="mbf-logo">
+            <div>
+              <div class="mbf-title"><span style="color:var(--accent);">ONENEX</span> <span style="color:var(--primary);">POWER MEDIA WORKS</span></div>
+              <div class="mbf-sub">English &bull; తెలుగు &bull; हिन्दी &bull; onenexpowermedia.com</div>
+            </div>
+          </div>
+          <div class="share-row">
+            <span id="t-share" style="width:100%; font-size:0.78rem; color:var(--text-muted);">Share this story:</span>
+            <button class="share-chip" style="background:#16a34a;" onclick="shareArticle('whatsapp')">💬 WhatsApp</button>
+            <button class="share-chip" style="background:#1877f2;" onclick="shareArticle('facebook')">📘 Facebook</button>
+            <button class="share-chip" style="background:#0f172a;" onclick="shareArticle('x')">𝕏 Post</button>
+            <button class="share-chip" style="background:#0b3d91;" onclick="shareArticle('copy')" id="btn-copy-share">🔗 Copy</button>
+            <button class="share-chip" style="background:#ea580c;" onclick="downloadBrandedCard()">🖼️ Save Card</button>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
-  <script src="data.js?v=20261219d"></script>
-  <script src="app.js?v=20261219d"></script>
+  <script src="data.js?v=20261219e"></script>
+  <script src="app.js?v=20261219e"></script>
 </body>
 </html>
