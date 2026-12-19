@@ -62,13 +62,13 @@ body.lang-te .nav-item {
   font-weight: 700;
 }
 body.lang-te .slide-headline {
-  font-size: 1.5rem;
+  font-size: 1.14rem;
   font-weight: 800;
-  line-height: 1.42;
+  line-height: 1.38;
 }
 body.lang-te .slide-summary {
-  font-size: 0.94rem;
-  line-height: 1.58;
+  font-size: 0.83rem;
+  line-height: 1.48;
 }
 body.lang-te .news-body h3 {
   font-size: 0.98rem;
@@ -268,12 +268,26 @@ body.dark .sidebar-ad-box {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.35; transform: scale(0.75); }
 }
-.ticker-text {
-  white-space: nowrap;
+.ticker-viewport {
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
-  text-overflow: ellipsis;
-  color: #e2e8f0;
-  font-weight: 500;
+  position: relative;
+}
+.ticker-text {
+  display: inline-block;
+  white-space: nowrap;
+  color: #f1f5f9;
+  font-weight: 600;
+  padding-left: 100%;
+  animation: tickerScroll 42s linear infinite;
+}
+.ticker-viewport:hover .ticker-text {
+  animation-play-state: paused;
+}
+@keyframes tickerScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
 }
 .top-controls {
   display: flex;
@@ -728,14 +742,14 @@ body.dark .geo-bar-title { color: #60a5fa; }
   padding: 28px 24px 18px;
 }
 .slide-headline {
-  font-size: 1.38rem;
-  font-weight: 900;
-  line-height: 1.28;
-  text-shadow: 0 2px 8px rgba(0,0,0,0.45);
-  margin-bottom: 6px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.55);
+  margin-bottom: 5px;
 }
 .slide-summary {
-  font-size: 0.86rem;
+  font-size: 0.79rem;
   color: #e2e8f0;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -1311,9 +1325,9 @@ body.lang-te .modal-paragraphs p {
     font-size: 0.74rem;
     flex-shrink: 0;
   }
-  .slide-headline { font-size: 1.04rem; line-height: 1.32; }
-  body.lang-te .slide-headline { font-size: 1.08rem; line-height: 1.4; }
-  .slide-summary { font-size: 0.78rem; }
+  .slide-headline { font-size: 0.92rem; line-height: 1.3; }
+  body.lang-te .slide-headline { font-size: 0.96rem; line-height: 1.36; }
+  .slide-summary { font-size: 0.73rem; }
   .carousel-arrow { width: 28px; height: 34px; font-size: 1.05rem; }
   .carousel-arrow.prev { left: 6px; }
   .carousel-arrow.next { right: 6px; }

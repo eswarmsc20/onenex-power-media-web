@@ -117,8 +117,8 @@
   }
 
   function updateTicker() {
-    const list = DATA.tickers[state.lang];
-    tickerEl.textContent = list[state.tickerIdx % list.length];
+    const list = DATA.tickers[state.lang] || DATA.tickers.en;
+    tickerEl.textContent = list.join("   ★   ");
   }
 
   // --- 10-SLIDE AUTOMATIC SCROLLING HERO CAROUSEL ---
@@ -185,9 +185,6 @@
 
   // Auto-scroll 10 hero updates every 4 seconds
   setInterval(() => {
-    state.tickerIdx = (state.tickerIdx + 1) % DATA.tickers[state.lang].length;
-    updateTicker();
-
     if (!state.heroPaused && state.activeCategory === "home" && !state.searchQuery.trim()) {
       state.heroIdx = (state.heroIdx + 1) % HERO_COUNT;
       updateHeroActive();
