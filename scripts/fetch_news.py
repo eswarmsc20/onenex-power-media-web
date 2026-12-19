@@ -155,7 +155,7 @@ def tune_lang_batch_with_gemini(lang: str, articles: list, api_key: str):
     if not api_key or not articles:
         return
 
-    fresh = [a for a in articles if not a.get("aiTuned")][:12]
+    fresh = [a for a in articles if not a.get("aiTuned")][:8]
     if not fresh:
         return
 
@@ -174,36 +174,45 @@ def tune_lang_batch_with_gemini(lang: str, articles: list, api_key: str):
         f"INPUT:\n{json.dumps(batch, ensure_ascii=False)}"
     )
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.35}
     }).encode("utf-8")
 
+    models_to_try = ["gemini-3.1-flash-lite", "gemini-flash-latest", "gemini-3-flash-preview"]
+    rewritten = None
+    for model_name in models_to_try:
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={urllib.parse.quote(api_key)}"
+            req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=65) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+            raw_out = res["candidates"][0]["content"]["parts"][0]["text"]
+            rewritten = json.loads(raw_out)
+            print(f"[AI] [{lang}] Used model {model_name}")
+            break
+        except Exception as exc:
+            print(f"[WARN] [{lang}] {model_name} failed: {exc}")
+
+    if not rewritten:
+        return
+
     try:
-        req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=50) as resp:
-            res = json.loads(resp.read().decode("utf-8"))
-        raw_out = res["candidates"][0]["content"]["parts"][0]["text"]
-        rewritten = json.loads(raw_out)
         by_id = {r["id"]: r for r in rewritten if isinstance(r, dict) and "id" in r}
         count = 0
         for a in fresh:
             if a["id"] in by_id:
                 r = by_id[a["id"]]
-                t_new = r.get("title", a["title"][lang])
-                s_new = r.get("summary", a["summary"][lang])
-                b_new = r.get("body", a["body"][lang])
-                a["title"][lang] = t_new
-                a["summary"][lang] = s_new
-                a["body"][lang] = b_new
+                a["title"][lang] = r.get("title", a["title"][lang])
+                a["summary"][lang] = r.get("summary", a["summary"][lang])
+                a["body"][lang] = r.get("body", a["body"][lang])
                 a["aiTuned"] = True
                 a["source"] = f"Onenex Power Media Desk (Input: {a['source']})"
-                a["sourceUrl"] = ""  # Original AI-rewritten copy keeps readers on Onenex Power Media
+                a["sourceUrl"] = ""
                 count += 1
         print(f"[AI] [{lang}] Gemini tuned {count} original reports.")
     except Exception as exc:
-        print(f"[WARN] [{lang}] Gemini tuning skipped: {exc}")
+        print(f"[WARN] [{lang}] Gemini parse failed: {exc}")
 
 
 def fetch_rss_for_lang(lang: str, cache: dict):

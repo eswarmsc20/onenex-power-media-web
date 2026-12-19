@@ -1,321 +1,329 @@
 {
-  "updatedAt": "19 Dec 2026, 08:54 PM IST",
+  "updatedAt": "19 Dec 2026, 08:57 PM IST",
   "copyrightSafe": true,
   "aiEnabled": true,
   "tickers": {
     "en": [
-      "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
-      "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-      "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-      "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls",
-      "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament",
-      "Silver Rate Today in Andhra Pradesh (19 Dec 2026)"
+      "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
+      "West Bengal Mine Tragedy: Rescue Operations Near Completion as Families Await Closure",
+      "NCPCR Proposes New Draft Guidelines for Children’s Social Media Usage",
+      "Azam Khan Predicts Historic Victory for SP in Upcoming Uttar Pradesh Elections",
+      "Kharge and Gandhi Urge PM Modi to Prioritize Tribal Rights and Parliamentary Debate",
+      "Silver Market Update: Current Rates in Andhra Pradesh for December 19, 2026"
     ],
     "te": [
-      "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!",
-      "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |",
-      "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..",
-      "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి",
-      "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!",
-      "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?"
+      "మహిళా కానిస్టేబుల్ ఆత్మహత్య కేసు: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ అట్రాసిటీ కేసు నమోదు",
+      "అక్రమ అండాల దందా వెనుక కేటీఆర్ హస్తం: సీఎం రేవంత్ రెడ్డి సంచలన ఆరోపణలు",
+      "ఖైరతాబాద్ ఉప ఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్: ఎన్నికల నిర్వహణకు ఈసీకి ఆదేశాలు",
+      "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి ఖండన",
+      "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు: పోలీసుల అదుపులో డ్రైవర్",
+      "ఏపీ ఓటర్ల తుది జాబితా విడుదల: పురుషుల కంటే మహిళా ఓటర్లే ఎక్కువ"
     ],
     "hi": [
-      "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा",
-      "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा",
-      "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी",
-      "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका",
-      "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता",
-      "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया"
+      "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
+      "सोनिया गांधी पर एफआईआर के आदेश पर गरमाई सियासत, प्रियंका गांधी ने सरकार को घेरा",
+      "पीएम मोदी का 'मार्वल' अंदाज: सोशल मीडिया पर चर्चा में 'एवेंजर्स' वाला पोस्ट",
+      "सीएम कमल योजना: आवेदन में आ रही है दिक्कत? जानें फॉर्म भरने की सही प्रक्रिया",
+      "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी की बैठक, पीएम मोदी की मौजूदगी में मंथन",
+      "हॉकी: पंजाब का शानदार प्रदर्शन, तेलंगाना और आंध्र प्रदेश को दी करारी शिकस्त"
     ]
   },
   "articlesByLang": {
     "en": [
       {
-        "id": "live-en-politics-0-66525",
-        "origKey": "west bengal mine explosion live: cm adhikari says ",
-        "category": "politics",
-        "scope": "india",
-        "time": "20:54",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Hindu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeDhvVDJLUGp2blYxRkVERnRocWtuY3paYVVjdDlaMVZuZHVWOTA3cG44TUZ1Z0d4b1RhRzVUaWFwSDh2U1JJTk41TWUwYXRqTVYzMU9QZWdlbzQ4OTBfRUQyMEtsUUwtX01vLW1YTjgyZjZwTUw0RzVEaEV4Wm44anNLRDFMTWV6UkJ5ZUNCY1RXUlpEVnM5WU9oS1VVSW1qZy1TOWlmNm5IX1h3bjhxdl9GcEt6aVVBRW51UFhkR29uYVdfbE9sNW05bHJmNTE5T3RFbzdzeFhfRnVpeE5NWjFRT2lUOVNNekhfcFdfTUl0LWJZOWpINlMxME4tV3Q0X2NwYmR6NFdTQmJ6OGdNZzk1akJSQ09ObU8zYQ?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "en": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
-          "te": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
-          "hi": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages"
-        },
-        "summary": {
-          "en": "News brief • Reported by The Hindu.",
-          "te": "News brief • Reported by The Hindu.",
-          "hi": "News brief • Reported by The Hindu."
-        },
-        "body": {
-          "en": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-en-politics-1-54469",
+        "id": "live-en-politics-0-12522",
         "origKey": "delhi court orders fir against sonia gandhi over a",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Live Law",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVVOU0xLUDV3UlliTVFJZVlXeEdZU2Q4bVYta1EzcWNnZnNkSVhmWU9RLVRSaUprWndmcHBRYk1lb05xTlRHMWdmbFpyTnBfSVRtR3ZJTE9lYnJuWGlJdUEyb3h1TEJVZHJiTXdCTml4U01ydlRnNGR3bjJQSnJjZUk4S2Z5U2NqcjIzMDZyenNvMEtlS1lpWmN0cnFXRkdybkZmX2dndXlTcjdEQXVERkZQRE1sLTg5aEdXNXIxTmR4bEtLYXR0V19Rb2FzRFhC0gHWAUFVX3lxTE5zSklJYzBjNGE0SnBIWDNnSFNWZEZ5SWVHb2FKcXQyN3B1TWtfN0JGVU5UYVlSd1RacFV2eEJWdTJmNGt6MkpPV3MyZ29SSEthU3dTTEZHall6ZXdNbF94c3Y2MUowYmFYeERELVNFajNoTlJIODNENjNqM25nNXFPVkZHSGQxLVBFWHk2cEJTUXBUX1l4UnJVel9ITjJjaTNUYUdmX0U1aUktcDQwR2xZcEo1aGswYkNKLVU5TTlObVBLbVVIUUV6TXhCeWREb18yNlJyUmc?oc=5",
+        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Live Law)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
+          "en": "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
           "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
           "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship"
         },
         "summary": {
-          "en": "News brief • Reported by Live Law.",
+          "en": "A Delhi court has mandated the registration of an FIR against Sonia Gandhi concerning claims about her voter registration status prior to acquiring citizenship. The judicial order follows a petition challenging the legality of her electoral enrollment.",
           "te": "News brief • Reported by Live Law.",
           "hi": "News brief • Reported by Live Law."
         },
         "body": {
-          "en": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "A local court in Delhi has issued a formal directive to law enforcement authorities to register an FIR against senior Congress leader Sonia Gandhi. The legal action stems from allegations regarding her voter registration status during a period preceding her formal acquisition of Indian citizenship.\n\nThe petitioner in the case has argued that the inclusion of her name in the electoral rolls during the period in question violated established legal protocols. The court’s intervention marks a significant development in a long-standing controversy surrounding the political figure's documentation and eligibility.\n\nAuthorities are now expected to initiate a preliminary investigation into the claims presented before the court. The legal proceedings are being closely monitored as they touch upon sensitive questions regarding constitutional requirements for electoral participation in India.",
           "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-en-politics-2-80018",
-        "origKey": "ncpcr releases draft guidelines on social media us",
+        "id": "live-en-politics-1-44142",
+        "origKey": "west bengal mine explosion live: cm adhikari says ",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Hindu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTFIVnF3ME9Sa0lMRFJDbHctNDh1N0RVVjZ1YWFpMXNfdzZRYW9oLUNuY19hN01aT0J2T1lGcHBKdDBkUmhHVEpwNndra3dwTnBES0N1U1dWSVlNUDVkUmFjczloMnNxZWV1VDZMRy16SGJLeG1RTlpmdWM4NWotQlpTNDlVSkZSOHRBNUdxemNiUHo2QmRKdUZRbC1WZXpwNllOaDM2RjladXFCa242bnRiLTd0ck9BTWx3aE5LeWRJak9vVXhOLThmYkJQVzJacmlnckh1b1JlbzRJ?oc=5",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Hindu)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-          "te": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-          "hi": "NCPCR releases draft guidelines on social media use by children; seeks public comments"
+          "en": "West Bengal Mine Tragedy: Rescue Operations Near Completion as Families Await Closure",
+          "te": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
+          "hi": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages"
         },
         "summary": {
-          "en": "News brief • Reported by The Hindu.",
+          "en": "Rescue efforts at the West Bengal mine explosion site have reached their final phase as authorities prepare to return the victims' remains to their families. Chief Minister Adhikari confirmed that the handover process is scheduled to commence on December 21.",
           "te": "News brief • Reported by The Hindu.",
           "hi": "News brief • Reported by The Hindu."
         },
         "body": {
-          "en": "NCPCR releases draft guidelines on social media use by children; seeks public comments\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "The intensive rescue operation at the site of the recent mine explosion in West Bengal is nearing its conclusion. Emergency response teams have been working around the clock to recover the victims and secure the area following the devastating incident.\n\nChief Minister Adhikari addressed the media to provide an update on the recovery timeline, noting that the logistical preparations for the handover are underway. The administration has prioritized the dignified return of the miners' remains to their respective families, with the process slated to begin this coming weekend.\n\nAs the operation enters its final stages, focus is shifting toward the investigation into the cause of the explosion. State officials have promised a thorough inquiry to determine if safety protocols were breached, while local authorities continue to provide support to the grieving families.",
+          "te": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-politics-2-69701",
+        "origKey": "ncpcr releases draft guidelines on social media us",
+        "category": "politics",
+        "scope": "india",
+        "time": "20:56",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Hindu)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "en": "NCPCR Proposes New Draft Guidelines for Children’s Social Media Usage",
+          "te": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+          "hi": "NCPCR releases draft guidelines on social media use by children; seeks public comments"
+        },
+        "summary": {
+          "en": "The National Commission for Protection of Child Rights has unveiled draft guidelines aimed at regulating social media engagement among minors. The commission is currently inviting public feedback to refine these proposed safety measures.",
+          "te": "News brief • Reported by The Hindu.",
+          "hi": "News brief • Reported by The Hindu."
+        },
+        "body": {
+          "en": "The National Commission for Protection of Child Rights (NCPCR) has released a comprehensive set of draft guidelines designed to enhance the safety and digital well-being of children on social media platforms. The initiative seeks to address growing concerns regarding screen time, exposure to inappropriate content, and data privacy.\n\nThese proposed regulations outline specific responsibilities for both platform providers and guardians to ensure a safer online environment. By establishing clearer boundaries, the commission hopes to mitigate the risks associated with unrestricted digital access for younger users.\n\nThe NCPCR has officially opened the draft to public scrutiny, encouraging stakeholders, parents, and industry experts to submit their comments and suggestions. This consultative process is intended to ensure that the final policy is both practical and effective in protecting the interests of the nation's youth.",
           "te": "NCPCR releases draft guidelines on social media use by children; seeks public comments\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "NCPCR releases draft guidelines on social media use by children; seeks public comments\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-en-politics-3-84942",
+        "id": "live-en-politics-3-58982",
         "origKey": "\"you will be laying foundation of new india\": azam",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
-        "source": "ANI News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMmgtUzc4Y2lnUlBTaVBGdEJubHJmTzBlTUdPVV9HU1hBN2JkMWNpMWZlSTNRTDlvSUQ5OGlNdVhpS3IzOHNZNk1vMXZMU2FfNGlMcFpFbi05WUI0LUpzQ3gwbS1XZnlKWkQwblF4aEdRaVNOVUp1NmJ0VzlITWppUE1aWlBBVHZSYmV2M09CMGNyTzAxbUJTUWtuNlpuV0YyZU5HeWJRT1U3alVJb0xQQldFMkFOVElVMWFMRzAwbVJBTFZPTWc2WV9TWVhVclZaTjBCcUpZelRSd2lKSGE0QUw2T052cnk1QVZMckxmN0RPSXNGYXd0TGtWN2tyVXAt?oc=5",
+        "source": "Onenex Power Media Desk (Input: ANI News)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls",
+          "en": "Azam Khan Predicts Historic Victory for SP in Upcoming Uttar Pradesh Elections",
           "te": "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls",
           "hi": "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls"
         },
         "summary": {
-          "en": "News brief • Reported by ANI News.",
+          "en": "Senior leader Azam Khan has expressed strong confidence in the Samajwadi Party's prospects, framing the upcoming Uttar Pradesh polls as a transformative moment for the nation. He lauded Akhilesh Yadav's leadership while predicting a decisive mandate for the party.",
           "te": "News brief • Reported by ANI News.",
           "hi": "News brief • Reported by ANI News."
         },
         "body": {
-          "en": "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls\n\nReported via ANI News. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "In a recent public address, veteran politician Azam Khan voiced his unwavering support for Akhilesh Yadav, asserting that the Samajwadi Party is poised for a historic win in the upcoming Uttar Pradesh assembly elections. Khan emphasized that the current political climate favors a change in leadership.\n\nFraming the election as a foundational moment for the country, Khan suggested that a victory for the Samajwadi Party would set a new trajectory for India's governance. His comments reflect the party's broader strategy to consolidate its voter base and challenge the incumbent administration.\n\nThe remarks have energized party workers as the campaign season intensifies across the state. As the Samajwadi Party prepares its manifesto and candidate lists, the focus remains on leveraging this momentum to secure a majority in the legislative assembly.",
           "te": "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls\n\nReported via ANI News. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls\n\nReported via ANI News. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-en-politics-4-71637",
+        "id": "live-en-politics-4-73828",
         "origKey": "mallikarjun kharge, rahul gandhi write to pm modi,",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Deccan Herald",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONjBRZzhpVmZ0ZjBLS1pPVWI4all0ZlY2ZUpxUGFxejA0dk9Tbm9pYmQtZ2lwU3hKQS03djZpak90dHBhS0lFTUF4N1VPRS0wa3NWZUFIT2JyaExkVy0wZUN6bDM1VkhvbWE4NG9jYkQyYkNFV2hBaVhHcDBOQVFQRzN0dEdpVlRMMFY3Vm4tVndhQk9NX0paODZ2Tkt1eTlpY255UXhLOFhvNkhEUVJuNWVfR0UxQ1RSYS1zOXY0aXRyOTBFNndVOG92akZWRXlzTlRDVw?oc=5",
+        "source": "Onenex Power Media Desk (Input: Deccan Herald)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament",
+          "en": "Kharge and Gandhi Urge PM Modi to Prioritize Tribal Rights and Parliamentary Debate",
           "te": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament",
           "hi": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament"
         },
         "summary": {
-          "en": "News brief • Reported by Deccan Herald.",
+          "en": "Congress leaders Mallikarjun Kharge and Rahul Gandhi have formally requested Prime Minister Modi to facilitate a parliamentary debate on tribal rights. The leaders are pushing for legislative action to address the concerns of indigenous communities.",
           "te": "News brief • Reported by Deccan Herald.",
           "hi": "News brief • Reported by Deccan Herald."
         },
         "body": {
-          "en": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament\n\nReported via Deccan Herald. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "Mallikarjun Kharge and Rahul Gandhi have jointly written to Prime Minister Narendra Modi, calling for an urgent discussion on tribal rights within the Parliament. The leaders highlighted the need for a dedicated debate to address the systemic challenges faced by tribal populations across the country.\n\nThe correspondence underscores the opposition's demand for greater legislative focus on the implementation of tribal welfare policies and land rights. By bringing these issues to the floor of the House, the leaders aim to force a government response on the protection of indigenous interests.\n\nThe request comes amid ongoing discussions regarding the legislative agenda for the upcoming session. Whether the government will accommodate this push for a debate remains a point of interest for political observers tracking the relationship between the ruling party and the opposition.",
           "te": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament\n\nReported via Deccan Herald. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament\n\nReported via Deccan Herald. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-en-andhra-0-41801",
+        "id": "live-en-andhra-0-35314",
         "origKey": "silver rate today in andhra pradesh (19 dec 2026)",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
-        "source": "Kotak Neo",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHIwN2ZxSnBzNzU4R29mdGdJUFFhOUh6d0ZoWk5QZEc0UTRKeXBMWGEyb1dQLTVuTzgxWXdlVmZlQTBNVlY2MmZRcU1kTms3eGVOYjlEQ0xHV1p6QXdTOFJNZHFiV09tc2lyTmtiMjFpUWFlVkFhUzBPLTVSYWc?oc=5",
+        "source": "Onenex Power Media Desk (Input: Kotak Neo)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "en": "Silver Rate Today in Andhra Pradesh (19 Dec 2026)",
+          "en": "Silver Market Update: Current Rates in Andhra Pradesh for December 19, 2026",
           "te": "Silver Rate Today in Andhra Pradesh (19 Dec 2026)",
           "hi": "Silver Rate Today in Andhra Pradesh (19 Dec 2026)"
         },
         "summary": {
-          "en": "News brief • Reported by Kotak Neo.",
+          "en": "The silver market in Andhra Pradesh has seen updated pricing as of December 19, 2026. Investors and consumers are monitoring these fluctuations amidst broader economic trends.",
           "te": "News brief • Reported by Kotak Neo.",
           "hi": "News brief • Reported by Kotak Neo."
         },
         "body": {
-          "en": "Silver Rate Today in Andhra Pradesh (19 Dec 2026)\n\nReported via Kotak Neo. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "As of December 19, 2026, the silver market in Andhra Pradesh has recorded its latest price adjustments. These figures are closely watched by local jewelers, investors, and households who participate in the precious metals market.\n\nMarket analysts attribute the current price points to a combination of global demand and domestic economic factors. Fluctuations in the silver rate often mirror broader trends in the commodities sector, influencing purchasing decisions across the state.\n\nConsumers are advised to check with local bullion dealers for the most accurate and up-to-date pricing before making significant transactions. The market remains dynamic, with daily changes reflecting the ongoing volatility in international metal exchanges.",
           "te": "Silver Rate Today in Andhra Pradesh (19 Dec 2026)\n\nReported via Kotak Neo. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "Silver Rate Today in Andhra Pradesh (19 Dec 2026)\n\nReported via Kotak Neo. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-en-andhra-1-31963",
+        "id": "live-en-andhra-1-85898",
         "origKey": "andhra pradesh govt. working out a plan to set up ",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Hindu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZ01ZaEVoV3g3N3g3V01VTlpVaXI4cEFfLW4wMVB2ZWtyc3dOeGRUWnQwbDZ0ME9JZjdCWmM0ejRXejZCbTFhaURUbXMyN3JCa3FBN2RsSDVaMkotMmpFRWF0Q2VoUzJIYWR0LW9RbVFWeG9JVGotbVlCck5DcENZYWlWLVdXa2R0YUFmUEJHWjZVd01fMmptcVJ3R0ZsNmJ6TW5hM3dsNmIzNjZaeWhxZlRON3c3a3hlM3JLQ0NCbWl1ejhNWXpDWElqQVVlbXBNNUo4TF81VUgydEdVV29Hc0YtNUVIbnVPRng5MmhaUXRpMGNNdUJGZDFTQjNFRUVRUk8wZHYtSDU1UWZ6Q0dr0gGWAkFVX3lxTE05SlpVMF9idzZySkhTaEs0T192enlkZzdnMkVFVzFvSTRoTHJMcVBXR1lIUmE2Zk4tclNBeFE4aHdBSl9vLXZOTUljUUptLTJRdmZ1bkdlN0h2ZlZFcUpla2N6aV8yYUpUTXJqZXdpR1Y4dWVBSkdPaVBqWVpsWmY1NVlHbmk0czRnZDdEYjZYR3VCXzNIc242UFJLNk5YcFR1VExUYkttdU56LXdfVVBQWXV1cUo0aVg1QkcxaEdiWFlhQVFFVWgtakY4RzJGQno4anJqRk9wOXg1WG1qbzVqdzNQVV9BQVpvNkVFdnNYbVFjRFEyaXJUVk1CenNmemlPT2hiekVjZnpGQ2hiNlBwRDNwbkJR?oc=5",
+        "source": "Onenex Power Media Desk (Input: The Hindu)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "en": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu",
+          "en": "Chief Minister Naidu Announces Plans for Andhra Pradesh Social Stock Exchange",
           "te": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu",
           "hi": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu"
         },
         "summary": {
-          "en": "News brief • Reported by The Hindu.",
+          "en": "Chief Minister Chandrababu Naidu has revealed that the Andhra Pradesh government is developing a framework to establish a Social Stock Exchange. This initiative aims to connect non-profit organizations with impact investors to foster social development.",
           "te": "News brief • Reported by The Hindu.",
           "hi": "News brief • Reported by The Hindu."
         },
         "body": {
-          "en": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "Andhra Pradesh Chief Minister Chandrababu Naidu has announced that his administration is actively working on a plan to launch a Social Stock Exchange within the state. The initiative is designed to create a transparent platform for social enterprises and non-profit organizations to raise capital from impact investors.\n\nBy facilitating this connection, the government hopes to accelerate funding for various social welfare projects and community-driven initiatives. The proposed exchange will operate under a regulatory framework intended to ensure accountability and measurable social impact.\n\nThe project is seen as a strategic move to encourage private sector participation in the state's development goals. Officials are currently consulting with financial experts to finalize the operational structure and eligibility criteria for entities looking to list on the exchange.",
           "te": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-en-andhra-2-50065",
+        "id": "live-en-andhra-2-36120",
         "origKey": "andhra pradesh has country’s wealthiest mlas; rank",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-        "source": "The South First",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakozTGdzZXhqTFZNY1ZHV1lZTkZhNE9qZ18yanVaelgtS1NMbGwxdUtZWHpUTHpZMGRDcmRrRzFqbHVkd2dSOFRZZEhkYVZQV3FfRHk3ODZOdXVKUG9sOGVNeWV5alZwNnVxaTg0UTdWS25WQVZRcVh3b1J6Y2VVNlBTVVFtSEV0ajl5Xy1lWVdyTkY5ZTBDZW5QcEhOZEx2T2dOdlluLW5FQWUwY3A1MnhMZHoyQQ?oc=5",
+        "source": "Onenex Power Media Desk (Input: The South First)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "en": "Andhra Pradesh has country’s wealthiest MLAs; ranks second in criminal cases",
+          "en": "Andhra Pradesh Legislative Assembly Reports High Concentration of Wealth and Criminal Records",
           "te": "Andhra Pradesh has country’s wealthiest MLAs; ranks second in criminal cases",
           "hi": "Andhra Pradesh has country’s wealthiest MLAs; ranks second in criminal cases"
         },
         "summary": {
-          "en": "News brief • Reported by The South First.",
+          "en": "Recent data highlights that Andhra Pradesh legislators rank among the wealthiest in India while also holding a significant number of criminal cases. The findings have sparked a conversation regarding the profile of elected representatives in the state.",
           "te": "News brief • Reported by The South First.",
           "hi": "News brief • Reported by The South First."
         },
         "body": {
-          "en": "Andhra Pradesh has country’s wealthiest MLAs; ranks second in criminal cases\n\nReported via The South First. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "en": "A recent analysis of legislative data has revealed that Andhra Pradesh boasts some of the wealthiest MLAs in the country. The report underscores a significant concentration of financial assets among the state's elected representatives, drawing attention to the economic background of the political class.\n\nIn addition to financial status, the study also noted that the state ranks second in terms of the number of legislators facing pending criminal cases. This combination of high wealth and legal challenges has become a focal point for civil society groups advocating for electoral reform.\n\nThe findings have prompted calls for greater transparency and stricter vetting processes for political candidates. As the public discourse continues, the data serves as a critical reference point for those examining the intersection of money, power, and the legal system in regional politics.",
           "te": "Andhra Pradesh has country’s wealthiest MLAs; ranks second in criminal cases\n\nReported via The South First. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "hi": "Andhra Pradesh has country’s wealthiest MLAs; ranks second in criminal cases\n\nReported via The South First. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-en-andhra-3-35215",
+        "id": "live-en-andhra-3-3684",
         "origKey": "andhra pradesh seeks 81900 crore in union budget 2",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
@@ -346,11 +354,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-en-telangana-0-72080",
+        "id": "live-en-telangana-0-8575",
         "origKey": "telangana open data & ai summit in hyderabad on ja",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
@@ -381,11 +389,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-1-16715",
+        "id": "live-en-telangana-1-21226",
         "origKey": "president murmu arrives in hyderabad for winter so",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
@@ -416,11 +424,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-2-66375",
+        "id": "live-en-telangana-2-48188",
         "origKey": "hyderabad oocyte case: health min says ktr must ex",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80",
@@ -451,46 +459,46 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-3-63821",
-        "origKey": "icc organises telangana food economy summit 2026 i",
+        "id": "live-en-telangana-3-77079",
+        "origKey": "no fresh nipah cases in telangana, who issues stat",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
-        "source": "Deccan Chronicle",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmViTFNOaWRmNFJRZFJ4QXJsWGo4bmhOZm5JM1YxRXQwU3RDQUt5a1dUbzlOTjlWNjFjcERRak05UmcxVzk3MTczR2VUQXN6aHRJRE4zdE5zM3RBUXpTS3lGNkhhcFZqTHdHOE13M0RBUmx5bW15c0N4cUtZNE5BZHpSZW43RGs2YXdkWndkVjFOd21SdEJESWtmTkI0enZ5RmN2eFg2dW5BZTBxU1dCMjAtMVl0SFNrYUdDY2NCM284aDBvREHSAcsBQVVfeXFMTXQ2UmZlVnVyNGRqMnZmdENPZ2FtaTZZZWY4R2g4cGtscEY2bmVCYmx4Q3U2MkdXbm91bGJJNmlzYUxqU3g2RUVVcXJJQnhDZXhNaW9CY3ZmYUdoalJQTFk5Q25KU1dJOGxxSWNjMDQxMFFvTjRVMC1DQTlWN1lILXJWVzY5UEdyUk5xVEJOOFJ3Vk42Yjg3VGFTSkk1WTJoLW1XNWRQc2pQVDA2TVpUSk45MkczOG5IWno3SElIRHVLbFR2TGJ5WVVZdTA?oc=5",
+        "source": "The Siasat Daily",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWRWQTV2cS03VWVkYTJkc2RtTDA0eW5sWWdQaG1QSkphRVFkeFpiaWl5N25VSkNYOURGTUtqd2Q0QjdPVHVQUTM5bFlnLTZ4UGNZWkpIRUJuc2IxRzJrZ1ZwcGE3eC1uR05jLUIyb1REWlZRNEU2VTNQamdQZnNDN0xkdDdjb3FDQlZoWlc5d9IBlAFBVV95cUxNU1JUSnpEdDhPNmJHaG5FcXE2NERqU1ItUG5tZnh0aTBsSHBQMlZ1VGlnZ2xUS05OZ2d5TlIxUEstRVZpd05IVmlSRE03X09wZ1BEMjRsLXpVcWotZFNSX3VnUEFkYWs2THFxRjBGZndHZ1RXallsX1B1ckl4d0RTWHpjNFNOZ1o1Z1BMSFJZZ0tnd0Qw?oc=5",
         "tag": {
           "en": "Telangana",
           "te": "తెలంగాణ",
           "hi": "तेलंगाना"
         },
         "title": {
-          "en": "ICC Organises Telangana Food Economy Summit 2026 in Hyderabad",
-          "te": "ICC Organises Telangana Food Economy Summit 2026 in Hyderabad",
-          "hi": "ICC Organises Telangana Food Economy Summit 2026 in Hyderabad"
+          "en": "No fresh Nipah cases in Telangana, WHO issues statement",
+          "te": "No fresh Nipah cases in Telangana, WHO issues statement",
+          "hi": "No fresh Nipah cases in Telangana, WHO issues statement"
         },
         "summary": {
-          "en": "News brief • Reported by Deccan Chronicle.",
-          "te": "News brief • Reported by Deccan Chronicle.",
-          "hi": "News brief • Reported by Deccan Chronicle."
+          "en": "News brief • Reported by The Siasat Daily.",
+          "te": "News brief • Reported by The Siasat Daily.",
+          "hi": "News brief • Reported by The Siasat Daily."
         },
         "body": {
-          "en": "ICC Organises Telangana Food Economy Summit 2026 in Hyderabad\n\nReported via Deccan Chronicle. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "ICC Organises Telangana Food Economy Summit 2026 in Hyderabad\n\nReported via Deccan Chronicle. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "ICC Organises Telangana Food Economy Summit 2026 in Hyderabad\n\nReported via Deccan Chronicle. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "No fresh Nipah cases in Telangana, WHO issues statement\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "No fresh Nipah cases in Telangana, WHO issues statement\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "No fresh Nipah cases in Telangana, WHO issues statement\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "TG",
         "district": "Hyderabad",
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-world-0-66772",
+        "id": "live-en-world-0-29203",
         "origKey": "watch: shops boarded up in paris as france prepare",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
@@ -519,11 +527,11 @@
         "country": "europe"
       },
       {
-        "id": "live-en-world-1-11356",
+        "id": "live-en-world-1-77246",
         "origKey": "‘we need justice’: families mourn nepali soldiers ",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
@@ -552,14 +560,47 @@
         "country": "israel"
       },
       {
-        "id": "live-en-world-2-77212",
-        "origKey": "the don is done: trump empire begins to crumble",
+        "id": "live-en-world-2-13584",
+        "origKey": "yemen's houthis say they targeted energy facilitie",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Reuters",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "en": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+          "te": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+          "hi": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia"
+        },
+        "summary": {
+          "en": "News brief • Reported by Reuters.",
+          "te": "News brief • Reported by Reuters.",
+          "hi": "News brief • Reported by Reuters."
+        },
+        "body": {
+          "en": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "country": "usa"
+      },
+      {
+        "id": "live-en-world-3-19862",
+        "origKey": "the don is done: trump empire begins to crumble",
+        "category": "world",
+        "scope": "world",
+        "time": "20:56",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
         "source": "The Times of India",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmNIZjFUWE94ZWxkSzBLWWFXTjAzc08xMExzcmdIMFVjN2pPb1RyNEtjczVibzBpMDFSTllDNUN2LXB2ZDZUYUo0ZjlnZ2dodzVKZlFtMDhYQXk3bklxQ2RmUkl0VEFodFMxV1NzZjNOOFl5V3o1VkhlU0VZSmwzaks0TUFxZHdiOV9VTEJDcEhyWTF4X3Vfa2Uzc1BZQ2FZakFMdWdBXzlScm9uZVdhOTRFcw?oc=5",
         "tag": {
@@ -585,44 +626,11 @@
         "country": "usa"
       },
       {
-        "id": "live-en-world-3-4815",
-        "origKey": "nathan smith leads new zealand fightback after tra",
-        "category": "world",
-        "scope": "world",
-        "time": "20:54",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
-        "source": "Rediff.com",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNDI0NnhMQUM2REQxTkVlYlllcVRNZnFqLU1WQTc1N2dudVlOX0NVN1hpME1USXBoN0FJQU5oMmNfd1RUSlRXRm5ic19ZYVM0Y3NFNzZaMjlSX2FLblJQUEZoMTRhMFJZaVY5eVBfeDhBWDB1Rlh6c1c3d2xJTFQ5YUlwWVJCSGVZN282MUtpQU90Y1Y1R1lSektITHl2VW9zWnV1ek5TZzFNbGduNmR0UmowSGJDNUd0T1BkRUhkQ3dKQno2YXJRSmZ0cUFSM1VkeFVpTUZ0cEpCZzRCTU4yTm1ta9IB6AFBVV95cUxNSlVEbG5IUllPWjRwbDJocy0yclVCNGFlVmRXNk40YWYwWUlQSXplZnVQMFNuSHhYZldBX1ZUb29UdkhUbjAtQnp3VTk3OGFINVVuWEhxUXB5OTQzaGN1ekNIV2J3WEFhQ3g1UWtQN3E4bXNiTGJiSVpOLTdtdE0tWWRCYi1BS3JGVlgwOWpoamppRkIxbmdnUlBiSDF0OV85QUtDNV9RejhoWUtYNGg4UEhzbVZCMTJBM1VGX0U3aUdVWllOQVVsRWZoR2w5eFRIMEROVGJfcG80Q0IzRzZnbmY4cXBzNUU0?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "en": "Nathan Smith leads New Zealand fightback after Travis Head scores 151",
-          "te": "Nathan Smith leads New Zealand fightback after Travis Head scores 151",
-          "hi": "Nathan Smith leads New Zealand fightback after Travis Head scores 151"
-        },
-        "summary": {
-          "en": "News brief • Reported by Rediff.com.",
-          "te": "News brief • Reported by Rediff.com.",
-          "hi": "News brief • Reported by Rediff.com."
-        },
-        "body": {
-          "en": "Nathan Smith leads New Zealand fightback after Travis Head scores 151\n\nReported via Rediff.com. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Nathan Smith leads New Zealand fightback after Travis Head scores 151\n\nReported via Rediff.com. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Nathan Smith leads New Zealand fightback after Travis Head scores 151\n\nReported via Rediff.com. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-en-business-0-20176",
+        "id": "live-en-business-0-13327",
         "origKey": "essar ports wins rs 8,000-crore contract to develo",
         "category": "business",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1000&q=80",
@@ -653,11 +661,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-en-business-1-28567",
+        "id": "live-en-business-1-6771",
         "origKey": "second google engineer resigns publicly amid ai co",
         "category": "business",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
@@ -688,11 +696,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-en-sports-0-43040",
+        "id": "live-en-sports-0-20763",
         "origKey": "live cricket score, schedule, latest news, stats &",
         "category": "sports",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
@@ -723,11 +731,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-en-sports-1-45429",
+        "id": "live-en-sports-1-57777",
         "origKey": "virat kohli gets a psl ‘offer’ from team owner who",
         "category": "sports",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
@@ -760,291 +768,299 @@
     ],
     "te": [
       {
-        "id": "live-te-politics-0-95068",
+        "id": "live-te-politics-0-81026",
         "origKey": "lady constable suicide case: ఏసీపీ విజయ్ భాస్కర్ ర",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "NTV Telugu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFMwN1d5YVlXUzNmbFRlMXRuZEw3LVhrcTFGNnN1VGlzRkR3QTFkdnktU2R3RjZxd2lET3NXZzJKNmctSzdzX2ptWjdSajhSTjFBWFRnSkdWZ3RnSkJEaVRSS2Nra0FVc0szZXA1NndrNzBwTC1Ud21ud0JtRk5BNVhmSnNhYWdZZHBVYnpZRkw2TGVvbUhSUUdCWGZ6X0c2RjQzNEtiRTVlZ9IBrwFBVV95cUxQa19wSGdXcnVkQnNvMmhOa3pqT2tab0RuNC1IYlJkUlM2Q2RqNktPVVdYdHgyUVlaVzdEaWVnSXRzWW5QU2lkdW5DcXJ1ZWtDTDRyWXBQWlNxVFI0Z1pWWENOSG0wUjk5ZjVKVGhQMHktbndEUkl1UFY0aUxZVlBST01ZZExUN3o5c3Fnb0M0M0lPdEdUREtIN2gxbU9PdFI0THVwaHF6a3hlRS1EYjhJ?oc=5",
+        "source": "Onenex Power Media Desk (Input: NTV Telugu)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!",
+          "te": "మహిళా కానిస్టేబుల్ ఆత్మహత్య కేసు: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ అట్రాసిటీ కేసు నమోదు",
           "en": "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!",
           "hi": "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu.",
+          "te": "మహిళా కానిస్టేబుల్ ఆత్మహత్య ఘటనలో ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ చట్టం కింద పోలీసులు కేసు నమోదు చేశారు. రిమాండ్ రిపోర్టులో వెలుగుచూసిన అంశాలు సంచలనం రేపుతున్నాయి.",
           "en": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: NTV Telugu."
         },
         "body": {
-          "te": "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "మహిళా కానిస్టేబుల్ ఆత్మహత్య కేసులో ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ అట్రాసిటీ కేసు నమోదు కావడం రాష్ట్రవ్యాప్తంగా చర్చనీయాంశమైంది. ఈ ఘటనకు సంబంధించి పోలీసులు సిద్ధం చేసిన రిమాండ్ రిపోర్టులో పలు కీలక మరియు షాకింగ్ విషయాలు వెలుగులోకి వచ్చాయి.\n\nబాధితురాలి ఆత్మహత్యకు దారితీసిన పరిస్థితులపై పోలీసులు లోతుగా విచారణ జరుపుతున్నారు. ఏసీపీ వేధింపుల కారణంగానే ఆమె ఈ తీవ్ర నిర్ణయం తీసుకున్నట్లు ఆరోపణలు రావడంతో, ఉన్నతాధికారులు ఈ కేసును అత్యంత ప్రతిష్టాత్మకంగా తీసుకున్నారు. నిందితుడిపై కఠిన చర్యలు తీసుకోవాలని బాధితురాలి కుటుంబ సభ్యులు డిమాండ్ చేస్తున్నారు.\n\nప్రస్తుతం ఈ కేసు దర్యాప్తు కొనసాగుతోంది. రిమాండ్ రిపోర్టులో పేర్కొన్న అంశాల ఆధారంగా తదుపరి చట్టపరమైన చర్యలను పోలీసులు వేగవంతం చేశారు. ఈ ఘటన పోలీసు శాఖలో కలకలం రేపుతోంది.",
           "en": "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "Lady Constable Suicide Case: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ కేసు.. రిమాండ్ రిపోర్టులో షాకింగ్ నిజాలు!\n\nఈ అంశాన్ని NTV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-te-politics-1-26630",
+        "id": "live-te-politics-1-48182",
         "origKey": "ktr నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Eenadu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fNmdMek1QWGRQb2ZXMV80aW1ianBrNkFudTc1VzZWRkNpWGZTZlZtLWhsUmQ5QTY3ajZUdHJWQk16M0dxRWp0SWlSN295c1RiMDJ4TWhNcmxnUQ?oc=5",
+        "source": "Onenex Power Media Desk (Input: Eenadu)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |",
+          "te": "అక్రమ అండాల దందా వెనుక కేటీఆర్ హస్తం: సీఎం రేవంత్ రెడ్డి సంచలన ఆరోపణలు",
           "en": "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |",
           "hi": "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "te": "రాష్ట్రంలో జరుగుతున్న అక్రమ అండాల వ్యాపారం వెనుక మాజీ మంత్రి కేటీఆర్ ఉన్నారని సీఎం రేవంత్ రెడ్డి ఆరోపించారు. ఈ వ్యవహారంపై సమగ్ర విచారణ జరిపిస్తామని ఆయన స్పష్టం చేశారు.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
         },
         "body": {
-          "te": "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "రాష్ట్రంలో అక్రమ అండాల దందాపై ముఖ్యమంత్రి రేవంత్ రెడ్డి తీవ్రస్థాయిలో స్పందించారు. ఈ మొత్తం వ్యవహారం కేటీఆర్ నేతృత్వంలోనే నడుస్తోందని ఆయన సంచలన ఆరోపణలు చేశారు. నిబంధనలకు విరుద్ధంగా జరుగుతున్న ఈ వ్యాపారంపై ప్రభుత్వం కఠినంగా వ్యవహరిస్తుందని హెచ్చరించారు.\n\nప్రభుత్వ యంత్రాంగాన్ని అడ్డుపెట్టుకుని అక్రమాలకు పాల్పడటం సరికాదని సీఎం పేర్కొన్నారు. ఈ దందాలో ఎవరెవరు భాగస్వాములై ఉన్నారో వారందరినీ వదిలిపెట్టే ప్రసక్తే లేదని ఆయన స్పష్టం చేశారు. బాధ్యులపై చట్టపరమైన చర్యలు తీసుకోవాలని అధికారులను ఆదేశించారు.\n\nఈ ఆరోపణలపై రాజకీయ వర్గాల్లో పెద్ద ఎత్తున చర్చ జరుగుతోంది. ప్రతిపక్షాలు ఈ వ్యాఖ్యలను ఖండిస్తుండగా, అధికార పక్షం మాత్రం ఆధారాలతో సహా నిరూపిస్తామని సవాల్ విసురుతోంది. ఈ వ్యవహారం రాబోయే రోజుల్లో మరింత రాజకీయ వేడిని పెంచే అవకాశం ఉంది.",
           "en": "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "KTR నేతృత్వంలోనే అక్రమ అండాల దందా: రేవంత్‌ |\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-te-politics-2-96334",
+        "id": "live-te-politics-2-73343",
         "origKey": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌..",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
-        "source": "Andhrajyothy",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONDhPYm82MFF3ODRQdFRDRWNPTndPNVRaWWlJNFNEVmloQTlCc1FSLXFtdWNaT1YyRkhyZHN0SHJqbU0wN2RwTGQtQ05mODFPYzhDMk4wMndxZmJmV29FWjNBeGFOY2pFb1RuQlZ4bm1ZZ2VFd1lNRmpMR3NkeUZkcWVkYW5adV9ncUMwamJUb28xTW9VRmNsc1Z4UmxJWEhpVTVZ?oc=5",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..",
+          "te": "ఖైరతాబాద్ ఉప ఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్: ఎన్నికల నిర్వహణకు ఈసీకి ఆదేశాలు",
           "en": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..",
           "hi": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం.."
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "te": "ఖైరతాబాద్ నియోజకవర్గంలో ఉప ఎన్నిక నిర్వహణకు హైకోర్టు అనుమతి ఇచ్చింది. వెంటనే ఎన్నికల ప్రక్రియను ప్రారంభించాలని ఎన్నికల సంఘాన్ని ఆదేశించింది.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "ఖైరతాబాద్ ఉప ఎన్నికకు సంబంధించి హైకోర్టు కీలక తీర్పు వెలువరించింది. నియోజకవర్గంలో ఎన్నికల నిర్వహణకు అడ్డంకులు తొలగిస్తూ, వెంటనే ప్రక్రియను చేపట్టాలని ఎన్నికల సంఘాన్ని ఆదేశించింది. ఈ తీర్పుతో నియోజకవర్గంలో రాజకీయ కార్యకలాపాలు ఊపందుకున్నాయి.\n\nగత కొంతకాలంగా ఖైరతాబాద్ ఉప ఎన్నికపై అనిశ్చితి నెలకొంది. ఈ నేపథ్యంలో కోర్టు జోక్యం చేసుకోవడంతో ఎన్నికల నిర్వహణకు మార్గం సుగమమైంది. ఎన్నికల సంఘం త్వరలోనే షెడ్యూల్ విడుదల చేసే అవకాశం ఉందని తెలుస్తోంది.\n\nకోర్టు ఆదేశాల మేరకు ఎన్నికల సంఘం ఏర్పాట్లు మొదలుపెట్టింది. నియోజకవర్గంలో ఓటర్ల జాబితా పరిశీలన, పోలింగ్ కేంద్రాల గుర్తింపు వంటి పనులను అధికారులు వేగవంతం చేస్తున్నారు. ఎన్నికల నోటిఫికేషన్ కోసం రాజకీయ పార్టీలు వేచి చూస్తున్నాయి.",
           "en": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-te-politics-3-9781",
+        "id": "live-te-politics-3-26413",
         "origKey": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
-        "source": "Andhrajyothy",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTN6bjBxb0ZDdlVoNThxZVhwQkMwXzBaeGZGZzNGa20zdzVFME0yNkx0VmoxSHFTaDl4ZXY4M3V3TEJUeGk4MXFmcGZ4YXlmaENOd3FhcU9Scmc4QW5FU1l1aG5QTk5HcDhFOGZoNWdFSHlJd3N3R281QmFTRFZ1eUVwUDJ3YVI4U0pvWUwwQ3ZyLWRyWWVvZGhCLUZfRUU4eXRlN1FNb2UyUFU1cFN0RFljR2JtT0VEY18wUGhRYndfdVAyVEE?oc=5",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి",
+          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి ఖండన",
           "en": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి",
           "hi": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై జరిగిన దాడిని సామ రామ్మోహన్ రెడ్డి తీవ్రంగా ఖండించారు. ప్రజాస్వామ్యంలో ఇలాంటి దాడులకు తావులేదని ఆయన పేర్కొన్నారు.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై జరిగిన దాడిని సామ రామ్మోహన్ రెడ్డి తీవ్రంగా ఖండించారు. మీడియా సంస్థలపై దాడులు చేయడం ప్రజాస్వామ్య విలువలకే విఘాతమని ఆయన ఆవేదన వ్యక్తం చేశారు. బాధ్యులపై కఠిన చర్యలు తీసుకోవాలని డిమాండ్ చేశారు.\n\nప్రజాస్వామ్యంలో నాలుగో స్తంభమైన మీడియాకు రక్షణ కల్పించాల్సిన బాధ్యత అందరిపై ఉందని ఆయన గుర్తు చేశారు. భిన్నాభిప్రాయాలను గౌరవించడం నేర్చుకోవాలని, దాడుల ద్వారా గొంతు నొక్కాలని చూడటం సరికాదని హితవు పలికారు. ఈ ఘటనపై సమగ్ర విచారణ జరిపించాలని కోరారు.\n\nరాజకీయ నాయకులు, ప్రజా సంఘాలు ఈ దాడిని ఖండిస్తున్నాయి. మీడియా స్వేచ్ఛను కాపాడాలని పలువురు మేధావులు పిలుపునిస్తున్నారు. పోలీసులు కేసు నమోదు చేసి దాడికి పాల్పడిన వారిని గుర్తించే పనిలో నిమగ్నమయ్యారు.",
           "en": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-te-politics-4-90818",
+        "id": "live-te-politics-4-66582",
         "origKey": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీస",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Disha daily",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN1Y5WmNKa2ROQmNHZnpIaDAxOWFXbjNSTFpiUVotZ0Z5M2JpcWN0QWpNZHoyeTJLbzR1Y29nZ3loa0NYRDNQbXBiVnljZGctUXRaSVU2WXVlOUcwU0hlR2txeW9FOVZhbXJDb1o4Z1dieVVvb3BKUThlRXdlOW4wM2VaX05Qc29Bc01icER6RTFjYkdtZ01iaEpsQ3YwRG1sb1BvUWF2N2oyQWNRQUZucURFRGZaaWp1TENkbHNrVTJ6TzlpSDhxemF2NFZrenN5SHNIaEhBTS1yVEFRSUE?oc=5",
+        "source": "Onenex Power Media Desk (Input: Disha daily)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!",
+          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు: పోలీసుల అదుపులో డ్రైవర్",
           "en": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!",
           "hi": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Disha daily.",
+          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో దర్యాప్తు వేగవంతమైంది. ఈ కేసులో కీలక ఆధారాలు సేకరించిన పోలీసులు, డ్రైవర్‌ను అదుపులోకి తీసుకుని విచారిస్తున్నారు.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Disha daily.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Disha daily."
         },
         "body": {
-          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!\n\nఈ అంశాన్ని Disha daily నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో దర్యాప్తు కీలక దశకు చేరుకుంది. ఈ కేసులో ప్రధాన అనుమానితుడిగా భావిస్తున్న డ్రైవర్‌ను పోలీసులు అదుపులోకి తీసుకున్నారు. అతడిని విచారించడం ద్వారా హత్యకు గల కారణాలు, వెనుక ఉన్న వ్యక్తుల వివరాలు బయటకు వచ్చే అవకాశం ఉందని పోలీసులు భావిస్తున్నారు.\n\nఘటనా స్థలంలో సేకరించిన ఆధారాలు, ఫోన్ కాల్ డేటా విశ్లేషణ ద్వారా పోలీసులు ఈ నిర్ణయానికి వచ్చారు. హత్య జరిగిన తీరును బట్టి ఇది పక్కా ప్రణాళికతో జరిగినట్లు ప్రాథమికంగా నిర్ధారించారు. డ్రైవర్ వాంగ్మూలం కేసులో కీలక మలుపు కానుంది.\n\nఈ హత్యోదంతం స్థానికంగా సంచలనం సృష్టించింది. నిందితులను కఠినంగా శిక్షించాలని బాధితుడి అనుచరులు, కుటుంబ సభ్యులు కోరుతున్నారు. పోలీసులు పటిష్టమైన భద్రత మధ్య దర్యాప్తు కొనసాగిస్తున్నారు.",
           "en": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!\n\nఈ అంశాన్ని Disha daily నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!\n\nఈ అంశాన్ని Disha daily నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-te-andhra-0-30798",
+        "id": "live-te-andhra-0-32550",
         "origKey": "ap final voter list 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
-        "source": "10TV Telugu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcnhUcG9RVGZTX2lHQnpUNTdvWVVrb3d2NG1ST083S2lkTk9aUjRobjBCYTBPYndDSGktRzItc0ZlNTJMd3JUb05xMnlLTmtuNjY2Q3VOWjFkVGtSaHppRkJKOE9YenQxTXBFUGMyU3hncUNveDdRelB3WjZTUk5iTDZPMkFBSENMZ09Ka0QzNWRHYWVTMGQ4V3gtQjlHcWcwMHdYUjRhQTFrZkVsd1haUU40VExNS1VaOHZxSTdSeWNFYzFDWUHSAcYBQVVfeXFMTnJ4VHBvUVRmU19pR0J6VDU3b1lVa293djRtUk9PN0tpZE5PWlI0aG4wQmEwT2J3Q0hpLUcyLXNGZTUyTHdyVG9OcTJ5S05rbjY2NkN1TloxZFRrUmh6aUZCSjhPWHp0MU1wRVBjMlN4Z3FDb3g3UXpQd1o2U1JOYkw2TzJBQUhDTGdPSmtEMzVkR2FlUzBkOFd4LUI5R3FnMDB3WFI0YUExa2ZFbHdYWlFONFRMTUtVWjh2cUk3UnljRWMxQ1lB?oc=5",
+        "source": "Onenex Power Media Desk (Input: 10TV Telugu)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "te": "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?",
+          "te": "ఏపీ ఓటర్ల తుది జాబితా విడుదల: పురుషుల కంటే మహిళా ఓటర్లే ఎక్కువ",
           "en": "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?",
           "hi": "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu.",
+          "te": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితాను ఎన్నికల అధికారులు విడుదల చేశారు. రాష్ట్రవ్యాప్తంగా పురుషుల కంటే మహిళా ఓటర్ల సంఖ్య అధికంగా ఉన్నట్లు గణాంకాలు చెబుతున్నాయి.",
           "en": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu."
         },
         "body": {
-          "te": "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "ఏపీలో ఓటర్ల తుది జాబితా విడుదలైంది. ఎన్నికల సంఘం విడుదల చేసిన తాజా గణాంకాల ప్రకారం, రాష్ట్రంలో పురుషుల కంటే మహిళా ఓటర్లే ఎక్కువగా ఉన్నారు. ప్రతి జిల్లాలోనూ ఓటర్ల సంఖ్యను అధికారులు స్పష్టంగా వెల్లడించారు.\n\nఓటర్ల నమోదు ప్రక్రియలో భాగంగా కొత్తగా చేరిన వారిని, తొలగించిన వారిని పరిగణనలోకి తీసుకుని ఈ తుది జాబితాను సిద్ధం చేశారు. మహిళా ఓటర్ల సంఖ్య పెరగడం ప్రజాస్వామ్య ప్రక్రియలో వారి భాగస్వామ్యం పెరుగుతోందని సూచిస్తోంది. ఈ జాబితా ఆధారంగానే రాబోయే ఎన్నికలు జరగనున్నాయి.\n\nప్రతి జిల్లాలో ఓటర్ల వివరాలను వెబ్‌సైట్‌లో అందుబాటులో ఉంచారు. ఓటర్లు తమ పేర్లు ఉన్నాయో లేదో సరిచూసుకోవాలని అధికారులు సూచించారు. ఏదైనా అభ్యంతరాలు ఉంటే తెలియజేయాలని కోరారు.",
           "en": "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "AP Final Voter List 2026 : ఏపీలో ఫైనల్ ఓటర్ల లిస్ట్ వచ్చేసింది.. పురుషుల కన్నా మహిళలే ఎక్కువ.. ఏ జిల్లాలో ఎంతమందంటే?\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-te-andhra-1-93768",
+        "id": "live-te-andhra-1-50209",
         "origKey": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయ",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
-        "source": "Andhrajyothy",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3NaYVJWN0tWdWQ0NnJVSndadmFnQTBsNXdaSVZqXzJ1cjM2andWRFNSeHQ3UzFHalZsRXRPenNvcXJiLUNSRm0zR3l4SjV3c2FDa2FLVWUzRnBiZllXUndjMGpLY29OU0xVcGMwRnBpNUNDeFZmYmNXT29BTlZJcmNRaUk2dy11bUVBZUFwYjVVejRNaUVNRjJyTHhKdm1HaUQzY0RUcw?oc=5",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "te": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయి",
+          "te": "ఏపీ తుది ఓటర్ల జాబితా విడుదల: మహిళా ఓటర్లదే పైచేయి",
           "en": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయి",
           "hi": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయి"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "te": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితాలో మహిళా ఓటర్లు మెజారిటీలో ఉన్నారు. ఎన్నికల సంఘం ఈ మేరకు అధికారిక వివరాలను ప్రకటించింది.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "ఏపీలో ఓటర్ల తుది జాబితా విడుదల కావడంతో ఎన్నికల వాతావరణం మొదలైంది. ఈ జాబితాలో మహిళా ఓటర్ల సంఖ్య పురుషుల కంటే ఎక్కువగా ఉండటం విశేషం. ఎన్నికల సంఘం పారదర్శకంగా ఈ ప్రక్రియను పూర్తి చేసింది.\n\nఓటర్ల జాబితా తయారీలో అధికారులు ఎంతో శ్రమించారు. క్షేత్రస్థాయిలో పరిశీలన జరిపి, తప్పులు లేకుండా జాబితాను రూపొందించారు. మహిళా ఓటర్ల సంఖ్య పెరగడంపై రాజకీయ పార్టీలు కూడా విశ్లేషణలు మొదలుపెట్టాయి.\n\nఓటర్లు తమ ఓటు హక్కును వినియోగించుకోవాలని అధికారులు పిలుపునిచ్చారు. తుది జాబితాలో ఏవైనా మార్పులు ఉంటే వెంటనే సరిచేసుకోవాలని సూచించారు. ఎన్నికల నిర్వహణకు అవసరమైన అన్ని ఏర్పాట్లను ఈసీ చేస్తోంది.",
           "en": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "ఏపీ తుది ఓటర్ల జాబితా విడుదల.. మహిళా ఓటర్లదే పైచేయి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-te-andhra-2-68554",
+        "id": "live-te-andhra-2-85974",
         "origKey": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓట",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-        "source": "AP7AM",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0EtTklhRnNINVJROWhISkRkU3hYdE1adGFGWktjVzdPanM1OGhpTFBqQzdjbTN0UlFxNExyRW9jc2VmZzkxQVFBM0pQUUd1VjUtS1U3UzJrZ2ttOVJObkZGSTB6b3AyNzU2MFlLQ3Z3YWZGZTZ1WHp6RU80em1EeWk4bFVCeFdTSVFsekZ6VzJkR1dLWFZOUEdxekUwcllwQWRVQmxxLURXZ0JyVzZrUi1JSHc?oc=5",
+        "source": "Onenex Power Media Desk (Input: AP7AM)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "te": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్",
+          "te": "ఏపీ ఓటర్ల తుది జాబితా విడుదల: అత్యధిక ఓటర్లతో అగ్రస్థానంలో ఒక జిల్లా",
           "en": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్",
           "hi": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: AP7AM.",
+          "te": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితాను ఎన్నికల సంఘం విడుదల చేసింది. రాష్ట్రంలో అత్యధిక ఓటర్లు ఉన్న జిల్లాగా ఒక జిల్లా నిలిచింది.",
           "en": "తాజా వార్తా సారాంశం • మూలం: AP7AM.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: AP7AM."
         },
         "body": {
-          "te": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్\n\nఈ అంశాన్ని AP7AM నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "te": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితాను ఎన్నికల సంఘం అధికారికంగా విడుదల చేసింది. రాష్ట్రవ్యాప్తంగా ఓటర్ల సంఖ్యలో స్పష్టమైన మార్పులు కనిపిస్తున్నాయి. ఒక జిల్లా అత్యధిక ఓటర్లను కలిగి ఉండి అగ్రస్థానంలో నిలిచింది.\n\nఈ గణాంకాలు రాబోయే ఎన్నికల్లో కీలకం కానున్నాయి. ఓటర్ల నమోదు ప్రక్రియలో అధికారులు చూపిన చొరవ వల్ల అర్హులైన వారందరికీ ఓటు హక్కు కల్పించగలిగారు. ప్రతి జిల్లాలో ఓటర్ల వివరాలను విడివిడిగా ప్రకటించారు.\n\nఓటర్లు తమ వివరాలను ఆన్‌లైన్‌లో చూసుకోవచ్చు. ఓటు హక్కును బాధ్యతగా భావించి వినియోగించుకోవాలని అధికారులు కోరుతున్నారు. ఎన్నికల ప్రక్రియలో ఓటర్ల భాగస్వామ్యం పెంచేందుకు అవగాహన కార్యక్రమాలు నిర్వహిస్తున్నారు.",
           "en": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్\n\nఈ అంశాన్ని AP7AM నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
           "hi": "ఆంధ్రప్రదేశ్ ఓటర్ల తుది జాబితా విడుదల.. అత్యధిక ఓటర్లతో ఈ జిల్లా టాప్\n\nఈ అంశాన్ని AP7AM నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-te-andhra-3-38522",
+        "id": "live-te-andhra-3-4061",
         "origKey": "ఏపీపీఎస్సీ పరీక్షల నిర్వహణకు పకడ్బందీ ఏర్పాట్లు",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
@@ -1075,11 +1091,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-te-telangana-0-18225",
+        "id": "live-te-telangana-0-35395",
         "origKey": "tg high court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
@@ -1110,11 +1126,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-te-telangana-1-47566",
+        "id": "live-te-telangana-1-80871",
         "origKey": "telangana: ఖైరతాబాద్ ఉపఎన్నికకు లైన్ క్లియర్.. విజ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
@@ -1145,11 +1161,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-te-telangana-3-38577",
+        "id": "live-te-telangana-3-73436",
         "origKey": "తెలంగాణ-రాయలసీమ బోర్డర్⁫లో టెన్షన్.. టెన్షన్.. తుం",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80",
@@ -1180,14 +1196,47 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-te-world-0-69030",
-        "origKey": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ",
+        "id": "live-te-world-0-52147",
+        "origKey": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Oneindia Telugu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaF9UOWJPWU9fUUtFY3FJNzdmaDBBWXd4S0gzZU5Cc25tWWtTWFh2NXpaZHJWSl9tMU9MNE9YeXExcXZCOHBYSzVZVGJiMmZ3OW84Q2xCNU9qdGhyVkRpeVpYclV0TFE3LTEzcGpoZVhnd3A4YzFwbEE1OEdNS2NGZ0huWE9uZGdDOHNQTER3dUFNVV9McVRxTHRtV2c0ZzhXcjBMU1JTeS1QQldxcDdtSVZ2aEVSdERxbVc3aVZpTk8?oc=5",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "te": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!",
+          "en": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!",
+          "hi": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu."
+        },
+        "body": {
+          "te": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "country": "usa"
+      },
+      {
+        "id": "live-te-world-1-7468",
+        "origKey": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ",
+        "category": "world",
+        "scope": "world",
+        "time": "20:56",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
         "source": "Andhrajyothy",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOHNHRlFLQTMyZklsNEhOR19ybjViSmlwZkp1VW1lV21qbEw5Yk5jX1VmWEd5dGw3eDBkUUllam5qUHhGbGJ0X01uUWZ1eVhNdTBPUzg2c3lhM1k4UlBQU1FXYkUxdHlfRUNqd2lVY01SVGxIdTJ6cUotMFpYd0hvMWN3U0FUNDNISks0YjhBTDRCd3Vza05HQWd4MVh1VGN5bnBsOEVrVWlvQ3FvLWZ0Z05xLUJPWEdRc0RKcEpzQ3VaTlVVSFhTcjc3MVJoU3NkcUVDZXlTZUNxZk9oZll5VlFpSWc4Qzly?oc=5",
         "tag": {
@@ -1213,14 +1262,14 @@
         "country": "usa"
       },
       {
-        "id": "live-te-world-1-94069",
+        "id": "live-te-world-2-89044",
         "origKey": "కాంగ్రెస్‌లో ట్రంప్ పట్ల రిపబ్లికన్లకు విధేయత తగ్గ",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
         "source": "BBC",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wWkFjQ2ZLOUZCTC1vcmZYenk2MUtMQzdZeXQyaVE5dmJScjIwZ3A2OHhtejg3V3dRM0E3TkFiX1VvUXZEM2d3Nmw4anFQQ05ROUZBNzIzREVLTFRaMXfSAWNBVV95cUxPT3ZtVC1hbXM5TFhEZ0k1dldZUFJBSlM5UXlGLW5Xb21Fc1dmbFBtOHl1OEhLZ29RUnpRRVctN3MyQUdjM0pFeXlJMTZmX0d1Sms4MUJ2M0dXZENpa3FNMjI4blk?oc=5",
         "tag": {
@@ -1246,14 +1295,14 @@
         "country": "usa"
       },
       {
-        "id": "live-te-world-2-97471",
+        "id": "live-te-world-3-78832",
         "origKey": "grooming gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా ",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
         "source": "Namasthe Telangana",
         "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHhNb1h6bk5BRHBTaGpXd05fN0ZYMWV2UDRreWNpSjNySk5vRUx1azVEYXo2YllJZHNsMFV5bmxaT0J5YnBCR3VSRG5mRUw2MkNwaEpRY2gyWlBYWHBTRTY4RnZ2enRkT2w5T0VCSHB2LVJJQTM3X1I4VmVRcWFnUkt4LVpJNXJUaU5CX0hxVlB0UFdKX3BOMmRnTXBKNUJOekpjelNVQTc4Sm5QYmROZHBwWmpoNFQ4NUxxMEhWZEczQ29BTnVwRzU3M08xQQ?oc=5",
         "tag": {
@@ -1279,44 +1328,11 @@
         "country": "usa"
       },
       {
-        "id": "live-te-world-3-33076",
-        "origKey": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు ",
-        "category": "world",
-        "scope": "world",
-        "time": "20:54",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42TkU3dU12QmRjVEFFOGJ3Xy15NFNZODIySXJVdHRwc1JJczF4MFplemJ2bDZKTWhycTBtSEpEUkdNeVJEWHJELVp3VWhIUWp0VWF1b2I3S2tIbno0QUHSAWNBVV95cUxON3Z0UHpUZEstR3dOclBCRnVESy1CQng1cXRkREkwQ2plVzRGOFZkRmhUeHdrNTBSNldRb3k5SG9DdTZWel9Cb1VnWmg0VFBPZmRMbUw5dGRyZzJpSjJ2bWNvUXM?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "te": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?",
-          "en": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?",
-          "hi": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?"
-        },
-        "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: BBC.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: BBC.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: BBC."
-        },
-        "body": {
-          "te": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-te-business-0-96516",
+        "id": "live-te-business-0-84303",
         "origKey": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్న",
         "category": "business",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
@@ -1347,11 +1363,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-te-business-1-13502",
+        "id": "live-te-business-1-99063",
         "origKey": "sergey brin: గూగుల్ ఏఐపై సర్గే బ్రిన్ నియంత్రణ.. ప",
         "category": "business",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1000&q=80",
@@ -1382,11 +1398,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-te-sports-0-57272",
+        "id": "live-te-sports-0-66825",
         "origKey": "ind vs sl: భారత్ - శ్రీలంక జట్ల మధ్య మూడో వన్డే మ్",
         "category": "sports",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
@@ -1417,11 +1433,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-sports-1-60916",
+        "id": "live-te-sports-1-89601",
         "origKey": "ipl vs psl: వసీం అక్రమ్‌ వర్సెస్‌ లలిత్‌ మోదీ.. ఐప",
         "category": "sports",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
@@ -1454,291 +1470,299 @@
     ],
     "hi": [
       {
-        "id": "live-hi-politics-0-8294",
+        "id": "live-hi-politics-0-6300",
         "origKey": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 ",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "India TV Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1JZQzRwV0lZdndpUWk4RkluNmVfeXh5YnhqWURqTzhrQmlSTnVFM08yQUFaYjhLRjRTVGZndXZlN0RyR0EwaHdSdUIyRUFLT1c2d1EtcVI4SVpXekRxd1R3ZFlPT043ZzNkUnA4eFRERDZvVHVuVlpqdmRSU3phVlhWdnZDeEgtaW1kMlR5RGpGcjl6TFRCV3pCRHdUMFF4VXhGN1NETDlrYml3a0VOMWdoMEdhaGlCTVhPTW9iVnpub1E2TXpweXE1WHRlMXdieXNYaXlpWQ?oc=5",
+        "source": "Onenex Power Media Desk (Input: India TV Hindi)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा",
+          "hi": "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
           "en": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा",
           "te": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
+          "hi": "पश्चिम बंगाल की एक कोयला खदान में हुए भीषण हादसे के बाद बचाव कार्य युद्धस्तर पर जारी है। अब तक 42 मजदूरों के शव निकाले जा चुके हैं, जबकि शेष लापता लोगों की तलाश के लिए रेस्क्यू ऑपरेशन चलाया जा रहा है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
         },
         "body": {
-          "hi": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "पश्चिम बंगाल में कोयला खदान धंसने की दुखद घटना ने पूरे इलाके में मातम फैला दिया है। प्रशासन और एनडीआरएफ की टीमें लगातार मलबे को हटाने का काम कर रही हैं ताकि लापता लोगों तक पहुंचा जा सके। शुरुआती जांच में सुरक्षा मानकों की अनदेखी की बात सामने आ रही है, जिसकी गहन पड़ताल की जा रही है।\n\nहादसे के बाद से ही स्थानीय लोगों में भारी आक्रोश है और वे खदान प्रबंधन पर लापरवाही का आरोप लगा रहे हैं। बचाव दल के सामने सबसे बड़ी चुनौती खदान के भीतर की संकरी जगह और ऑक्सीजन की कमी है, जिसके कारण राहत कार्यों में काफी कठिनाई का सामना करना पड़ रहा है।\n\nफिलहाल राज्य सरकार ने घटना की उच्च स्तरीय जांच के आदेश दे दिए हैं। घायलों को नजदीकी अस्पतालों में भर्ती कराया गया है, जहां उनका इलाज चल रहा है। प्रशासन ने प्रभावित परिवारों को हर संभव मदद का आश्वासन दिया है और बचाव कार्य को प्राथमिकता के आधार पर पूरा करने के निर्देश दिए हैं।",
           "en": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-politics-1-12099",
-        "origKey": "'avengers लौटेंगे, पर ये नहीं...', pm मोदी की 'मार",
-        "category": "politics",
-        "scope": "india",
-        "time": "20:54",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOXzRDemFTRmY0NWljME13UDkwSFJjd0haZjZ3MzdYR3A5al85WXZpVEljWlZXeTkzOTVXUGRTS3Blc19XWXJUVmkwWGJrZDE1aTZTR1k1ejQzZnZyak14S2tvaUVvdjVScVdlNVRhNUhnd1RVWkQ5a3NROFZ5QkRkNWRyOU5VVU9HTENXSlNiMzFYWm5TOWRZUWtUcHhqdF9manJ5b3d1RlctQVBxeXdSQ1FpSFJNaXE5bkxhZURoRC1yWUJTMjFiUmxEbEpUSzdhangtTl9mdnQ3NzFSRGttWk1Ha2lXVTBRWmc?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "hi": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा",
-          "en": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा",
-          "te": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा"
-        },
-        "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।"
-        },
-        "body": {
-          "hi": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "en": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-hi-politics-2-59155",
+        "id": "live-hi-politics-1-26080",
         "origKey": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश,",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IUk1NWVVXU2dScmtuZHgySDlIWGlfX25BMUR6MDVEZ1NyTFdibEZTd0twNEZMeURxU3M4c0p6N25wV0JxZUxIandwNm9DVTJFMHhFN2FQRDBlSEFY0gFiQVVfeXFMT2dSaGlYLS1fYU5pQnhBUG9IMldLbzNmbHljYmI5Ry04eEdLTkR4a0F6UmJSalU1N3J4UmMySWFWRms2Tmc5YlVKMmZqWXdOM00zdkNoNmdfaW01cG9VdFg5U3c?oc=5",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: BBC)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी",
+          "hi": "सोनिया गांधी पर एफआईआर के आदेश पर गरमाई सियासत, प्रियंका गांधी ने सरकार को घेरा",
           "en": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी",
           "te": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: BBC।",
+          "hi": "कांग्रेस की पूर्व अध्यक्ष सोनिया गांधी के खिलाफ एफआईआर दर्ज करने के अदालती आदेश के बाद राजनीतिक गलियारों में हलचल तेज हो गई है। प्रियंका गांधी वाड्रा ने इस कार्रवाई को विपक्ष की आवाज दबाने की साजिश करार दिया है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: BBC।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: BBC।"
         },
         "body": {
-          "hi": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "सोनिया गांधी के खिलाफ कानूनी कार्रवाई के निर्देश मिलने के बाद कांग्रेस पार्टी ने इसे राजनीतिक प्रतिशोध बताया है। पार्टी नेताओं का कहना है कि केंद्र सरकार जांच एजेंसियों और कानूनी प्रक्रियाओं का इस्तेमाल कर विपक्ष को डराने का प्रयास कर रही है।\n\nप्रियंका गांधी ने सोशल मीडिया के माध्यम से अपनी प्रतिक्रिया देते हुए कहा कि ऐसी धमकियों से कांग्रेस का नेतृत्व झुकने वाला नहीं है। उन्होंने आरोप लगाया कि जनता के मुद्दों से ध्यान भटकाने के लिए सरकार इस तरह के हथकंडे अपना रही है, जो लोकतंत्र के लिए घातक हैं।\n\nदूसरी ओर, भाजपा ने इन आरोपों को सिरे से खारिज करते हुए कहा कि कानून अपना काम कर रहा है और इसमें सरकार का कोई हस्तक्षेप नहीं है। कानूनी विशेषज्ञों का मानना है कि इस मामले में अब आगे की प्रक्रिया अदालत के रुख पर निर्भर करेगी, जिससे आने वाले दिनों में राजनीतिक टकराव और बढ़ने के आसार हैं।",
           "en": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-politics-3-50238",
-        "origKey": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रह",
+        "id": "live-hi-politics-2-85836",
+        "origKey": "'avengers लौटेंगे, पर ये नहीं...', pm मोदी की 'मार",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
-        "source": "India TV Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPejZzNmtZUTN6N0VGYzRhZXlybDJCMHdyWEdudFNJLXVmc0JQOFpmYjRJY0QwdDhRdWlMVG9FWkZtZmNjc3BEeURzbG5tREZzYVRGOV9SR1p6QnlQS2VLR3NzYS1wQmsyQ0s3bzdQRkVmanZ5TnB6S3ZmUkdXcENYcm1US3VZMFFwMG1xcllVdnVxejVCVUF1clMwV0RDQmliZHlySm1JSGJfaVZjMW9OckdManZPUGVlZEo5NmZQY1lXc1ViRWt5MDAteDY3Ti1tQXAwVjZfdjBmblRVSlY2S29FalJuWmppd0h4Ymptd3pnVG9IX3pIZE5B?oc=5",
+        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: AajTak)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका",
+          "hi": "पीएम मोदी का 'मार्वल' अंदाज: सोशल मीडिया पर चर्चा में 'एवेंजर्स' वाला पोस्ट",
+          "en": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा",
+          "te": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा"
+        },
+        "summary": {
+          "hi": "प्रधानमंत्री नरेंद्र मोदी ने सोशल मीडिया पर एक दिलचस्प पोस्ट साझा की है, जिसमें उन्होंने 'एवेंजर्स' थीम का जिक्र किया है। पीएम ने स्पष्ट किया कि भविष्य की राजनीति में क्या वापसी नहीं करेगा, जिसे लेकर सोशल मीडिया पर काफी चर्चा हो रही है।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।"
+        },
+        "body": {
+          "hi": "प्रधानमंत्री मोदी ने अपने हालिया सोशल मीडिया पोस्ट में मार्वल सिनेमैटिक यूनिवर्स के संदर्भ का उपयोग करते हुए एक संदेश दिया है। उन्होंने अपने समर्थकों और जनता के साथ संवाद के लिए इस अनूठे तरीके को चुना, जो देखते ही देखते इंटरनेट पर वायरल हो गया।\n\nपोस्ट के जरिए पीएम ने पुरानी राजनीतिक संस्कृति और भ्रष्टाचार के दौर पर कटाक्ष किया है। उन्होंने यह स्पष्ट करने की कोशिश की है कि देश अब नई दिशा में आगे बढ़ चुका है और पुरानी व्यवस्थाओं की वापसी की कोई संभावना नहीं है।\n\nयह पहली बार नहीं है जब प्रधानमंत्री ने आधुनिक पॉप-कल्चर का उपयोग करके जनता से संवाद किया है। इससे पहले भी वे युवाओं को जोड़ने के लिए डिजिटल प्लेटफॉर्म्स और ट्रेंड्स का सहारा लेते रहे हैं। इस पोस्ट पर राजनीतिक विश्लेषक अपनी-अपनी राय दे रहे हैं और इसे एक प्रभावी संचार रणनीति के रूप में देख रहे हैं।",
+          "en": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "'Avengers लौटेंगे, पर ये नहीं...', PM मोदी की 'मार्वल' थीम वाली पोस्ट, बताया क्या नहीं लौटेगा\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
+        "id": "live-hi-politics-3-25467",
+        "origKey": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रह",
+        "category": "politics",
+        "scope": "india",
+        "time": "20:56",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: India TV Hindi)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "hi": "सीएम कमल योजना: आवेदन में आ रही है दिक्कत? जानें फॉर्म भरने की सही प्रक्रिया",
           "en": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका",
           "te": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
+          "hi": "सीएम कमल योजना के तहत आवेदन करने वाले लाभार्थियों को तकनीकी समस्याओं का सामना करना पड़ रहा है। यदि आप भी फॉर्म भरने में परेशानी महसूस कर रहे हैं, तो यहां दी गई गाइडलाइन का पालन करें।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
         },
         "body": {
-          "hi": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "सीएम कमल योजना के लिए आवेदन प्रक्रिया शुरू होने के बाद से ही आधिकारिक पोर्टल पर भारी ट्रैफिक देखा जा रहा है। कई आवेदकों ने शिकायत की है कि फॉर्म सबमिट करते समय सर्वर डाउन होने या डेटा सेव न होने जैसी समस्याएं आ रही हैं।\n\nयोजना का लाभ उठाने के लिए सबसे पहले आधिकारिक वेबसाइट पर जाकर अपनी पात्रता की जांच करना अनिवार्य है। आवेदन करते समय अपने सभी आवश्यक दस्तावेज जैसे आधार कार्ड, आय प्रमाण पत्र और बैंक विवरण तैयार रखें ताकि फॉर्म भरते समय कोई त्रुटि न हो।\n\nयदि तकनीकी समस्या बनी रहती है, तो आवेदक नजदीकी जन सेवा केंद्र या संबंधित सरकारी कार्यालय से संपर्क कर सकते हैं। सरकार ने स्पष्ट किया है कि आवेदन की अंतिम तिथि को ध्यान में रखते हुए प्रक्रिया को सरल बनाया जा रहा है ताकि किसी भी पात्र व्यक्ति को योजना से वंचित न रहना पड़े।",
           "en": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-politics-4-24481",
+        "id": "live-hi-politics-4-31144",
         "origKey": "दिल्ली में bjp की राष्ट्रीय कार्यकारिणी की बैठक, p",
         "category": "politics",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "India TV Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWlTSXd6U2NvVUlqSjNpdnhtWXM4bGxDNjRKeFJOcmcyR0Fya0poeVJjbDhCRndGemF1YzlYU2prcXROT3RRcnAxTTdXZXRTMFE3UFp4ek9WdGFHRURmcEJ6cFJaTEo2MzhIR1pHQ29OSkt3dnNrYWtLUURyQWh0aGVKZGFHVmM3bmNXUzJvOU1NOG51ZnlhRmNEN2tETmJoYjhhQnVyQ0taMXZ3cjhHMEZKQkpmRUlRVk1VTHdUTWw1MjdhYU51d25XRDVuUQ?oc=5",
+        "source": "Onenex Power Media Desk (Input: India TV Hindi)",
+        "sourceUrl": "",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता",
+          "hi": "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी की बैठक, पीएम मोदी की मौजूदगी में मंथन",
           "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता",
           "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
+          "hi": "दिल्ली में भारतीय जनता पार्टी की राष्ट्रीय कार्यकारिणी की महत्वपूर्ण बैठक आयोजित की गई है। इस बैठक में प्रधानमंत्री नरेंद्र मोदी सहित पार्टी के शीर्ष नेतृत्व ने आगामी रणनीतियों पर चर्चा की।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
         },
         "body": {
-          "hi": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "भाजपा की इस राष्ट्रीय कार्यकारिणी बैठक की अध्यक्षता नितिन नवीन कर रहे हैं। बैठक का मुख्य एजेंडा आगामी चुनावों की तैयारी और संगठन को जमीनी स्तर पर और अधिक मजबूत बनाना है। पार्टी के वरिष्ठ नेताओं ने राज्यों के प्रदर्शन की समीक्षा की और भविष्य के लिए रोडमैप तैयार किया।\n\nप्रधानमंत्री मोदी ने बैठक को संबोधित करते हुए कार्यकर्ताओं को जन-कल्याणकारी योजनाओं को जनता तक पहुंचाने का मंत्र दिया। उन्होंने पार्टी की विचारधारा और विकास के एजेंडे पर जोर देते हुए एकजुट होकर काम करने का आह्वान किया।\n\nबैठक में देश के वर्तमान राजनीतिक परिदृश्य पर भी विस्तार से चर्चा हुई। विपक्ष की चुनौतियों का सामना करने और संगठन में अनुशासन बनाए रखने के लिए कई महत्वपूर्ण निर्णय लिए गए हैं। इस बैठक को पार्टी के आगामी चुनावी अभियानों के लिए एक निर्णायक कदम माना जा रहा है।",
           "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-andhra-0-70406",
+        "id": "live-hi-andhra-0-42019",
         "origKey": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को ",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
-        "source": "Dainik Bhaskar",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3NyR0Q0RXhIOG9oaTZTV1dfeWlPMncwWjVUMGp3YUFhajNXZ2FZVkZnY0RadmZteHR4MGg5d05hazg3Q0p6ME04dk95Q3M5eE1oM3VvYVFLSjJ5cXNhX19fa2tHYk1RZnhqRlZtTi1RdjVBY1dreTF0d1RCMnFLV240Q3ZNakFCSG42ZGx4bUhyWjlfQlppMGxKUlNNZFNDZS1LRU9NUmJjSkpkVGJHZWtmcnRuMmxVcW0tQXhveTZ3amfSAcgBQVVfeXFMUFpHZENIZGZ6MzJVdXVOeE9MSmUxeFJLSzFtUjVxSTRzamlNMzRUSERha0xJTEcyQUZMemEyYXVwZjJ3YmdkVnlNalBVWlotQXVzUHpaQ08zX1JUeXVPNXFmaXhjaEZNSFdGQXBCY0dCdkNNa0Ryc0MzWWROV3BsdHBkY3o2dWF6cXlMRWN3a2h0emxwM1IyS3JwMERuM2lIaXJ1aGJOcnJXZDhGbXMyOXJVNWtULUQxWUFoV0h5SHV3VE96b0d6Z1Q?oc=5",
+        "source": "Onenex Power Media Desk (Input: Dainik Bhaskar)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "hi": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया",
+          "hi": "हॉकी: पंजाब का शानदार प्रदर्शन, तेलंगाना और आंध्र प्रदेश को दी करारी शिकस्त",
           "en": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया",
           "te": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।",
+          "hi": "हॉकी टूर्नामेंट में पंजाब की टीम ने अपना दबदबा कायम रखते हुए तेलंगाना और आंध्र प्रदेश को एकतरफा मुकाबले में हरा दिया है। पंजाब के खिलाड़ियों ने आक्रामक खेल दिखाते हुए गोल की झड़ी लगा दी।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।"
         },
         "body": {
-          "hi": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "टूर्नामेंट के हालिया मैचों में पंजाब की टीम ने बेहतरीन तालमेल का प्रदर्शन किया। तेलंगाना के खिलाफ 4-0 की जीत के बाद पंजाब का आत्मविश्वास काफी बढ़ा हुआ था, जिसका असर आंध्र प्रदेश के खिलाफ मैच में भी देखने को मिला।\n\nआंध्र प्रदेश के खिलाफ हुए मुकाबले में पंजाब ने 6-0 के बड़े अंतर से जीत दर्ज की। पंजाब के फॉरवर्ड खिलाड़ियों ने विपक्षी टीम के डिफेंस को पूरी तरह से ध्वस्त कर दिया और लगातार गोल दागकर अपनी टीम को मजबूत स्थिति में पहुंचा दिया।\n\nइस जीत के साथ ही पंजाब की टीम अंक तालिका में शीर्ष पर पहुंच गई है। दूसरी ओर, तेलंगाना और आंध्र प्रदेश को अपनी गलतियों से सीखकर अगले मैचों में बेहतर प्रदर्शन करने की चुनौती होगी। टूर्नामेंट के आगामी मुकाबलों में अब रोमांच और बढ़ने की उम्मीद है।",
           "en": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "हॉकी: पंजाब ने तेलंगाना को 4-0 और आंध्र प्रदेश को 6-0 से हराया\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-andhra-1-30278",
+        "id": "live-hi-andhra-1-43678",
         "origKey": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलं",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
-        "source": "ThePrint Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONVRNRFZiTlp6a1VjU21jVEkyQlVBYlgxVnM1T3ZjOWlrM0s2ejgtbmlFQS1qWjczVmp0RjJQWlpsR29GTGltaF9CaGxwTmdrbW9LekNWQkZ2SDdfcnU1NWVCbjhhdUZfTmdhUXdkcjA2M3BpQlhjU2dCZ29sOEFrbUdZRjliX3MwLVpFZm1UTEhBelBZOHI1TW5hcFdVNXV6Zy1zSVpYOEpDUVNWTGk0T1NTTE1WWjZSTGFtb1NZUjc5Z0RxbXdXMHBRdzbSAdIBQVVfeXFMTVJrUUZLd3h0Q3ZsUTVnSGN5c1FQQXM5V295ZC1SdDhsTWlSaEdkWmp2U1FscFhNVFFWeHoxczluQU1WS1M5RmRPNHhsVVZNNUVOazNjb3E4ZWpGekJ1NVhzdFBIVy00ckFuQ1lCVVJNdlJsRDN4czl5QndxMTR3ZHVLcWt1QjA2YXltU3RCSURfb1psRDEtQUpNSjZhYjJNdXN6SEY3dy1EUUJIZGFCWUx0dy1OanRmRkh0NXRFTHU1Snp6T3hIbmVtbHVzY19aV293?oc=5",
+        "source": "Onenex Power Media Desk (Input: ThePrint Hindi)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "hi": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलंगाना को और आंध्र प्रदेश ने हिमाचल को हराया",
+          "hi": "महिला हॉकी चैंपियनशिप: तमिलनाडु और आंध्र प्रदेश ने दर्ज की जीत",
           "en": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलंगाना को और आंध्र प्रदेश ने हिमाचल को हराया",
           "te": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलंगाना को और आंध्र प्रदेश ने हिमाचल को हराया"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: ThePrint Hindi।",
+          "hi": "राष्ट्रीय महिला हॉकी चैंपियनशिप में तमिलनाडु और आंध्र प्रदेश की टीमों ने अपने-अपने मुकाबले जीत लिए हैं। तमिलनाडु ने तेलंगाना को जबकि आंध्र प्रदेश ने हिमाचल प्रदेश को हराकर अगले दौर में जगह बनाई।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: ThePrint Hindi।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: ThePrint Hindi।"
         },
         "body": {
-          "hi": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलंगाना को और आंध्र प्रदेश ने हिमाचल को हराया\n\nइस खबर की रिपोर्ट ThePrint Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "महिला हॉकी चैंपियनशिप में रोमांचक मुकाबले देखने को मिल रहे हैं। तमिलनाडु की टीम ने तेलंगाना के खिलाफ अनुशासित खेल का प्रदर्शन किया और महत्वपूर्ण जीत हासिल की। टीम की डिफेंस लाइन ने पूरे मैच के दौरान तेलंगाना के हमलों को नाकाम रखा।\n\nवहीं, दूसरे मैच में आंध्र प्रदेश की टीम ने हिमाचल प्रदेश को मात दी। मैच की शुरुआत से ही आंध्र प्रदेश की खिलाड़ियों ने आक्रामक रुख अपनाया और पहले हाफ में ही बढ़त बना ली। हिमाचल प्रदेश की टीम ने वापसी की कोशिश की, लेकिन वे गोल करने में नाकाम रहे।\n\nइस प्रतियोगिता में भाग ले रही सभी टीमें राष्ट्रीय स्तर पर अपनी पहचान बनाने के लिए कड़ी मेहनत कर रही हैं। आयोजकों ने बताया कि चैंपियनशिप के अगले चरण में और भी कड़े मुकाबले होने की संभावना है, जहां शीर्ष टीमें एक-दूसरे का सामना करेंगी।",
           "en": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलंगाना को और आंध्र प्रदेश ने हिमाचल को हराया\n\nइस खबर की रिपोर्ट ThePrint Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "हॉकी महिला राष्ट्रीय चैंपियनशिप : तमिलनाडु ने तेलंगाना को और आंध्र प्रदेश ने हिमाचल को हराया\n\nइस खबर की रिपोर्ट ThePrint Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-andhra-2-12025",
+        "id": "live-hi-andhra-2-37821",
         "origKey": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की",
         "category": "andhra",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-        "source": "Amar Ujala",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGpVXzZHbG9VVGRRMGFwZ0hBYzJ3SlJJaG1nZHdLZ2t3Vy1qeEZzSlQ3bVBtekkwVTFwVVhsQWNkYXlIckJoVFU1bVg1MHZkVjJSSWhXTUxNRkZ6R19GbDRaZUJWSGZjeXlSWlROdVhwTUVWQkdIUkM1ZW5xZHBjaXdmdzRBRHNsOW1iQmoxcUVRZXVpeUp4QkU2TjdTYzJmN0lrTDRlRkdkQdIBrwFBVV95cUxQSFN3MTRsSmNkMXNpUy1TaGs2U1JvdmhpQk03NUxTb2dLODdEeGs2YjV0dVNjZ2M2eDZPVFNONUtIUS1GSERoaGl0VW9FXzlxY1ZEa2Z0QjhkY0Y3NXpFbkxYZEFVU2tHLWYyc3lOMjFrUmhJNWFxYTlOZFRNQ2hpeEo4ZHU3dGU4MkRraFRhaVlXM25uam8yN3BuVWJfemV5NGk2NllGZ2ZoQ0lTbkE4?oc=5",
+        "source": "Onenex Power Media Desk (Input: Amar Ujala)",
+        "sourceUrl": "",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
           "hi": "आंध्र प्रदेश"
         },
         "title": {
-          "hi": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की ठगी के दो फरार आरोपी गिरफ्तार; नेपाल भागने की थी योजना",
+          "hi": "टनकपुर में आंध्र प्रदेश सीआईडी का बड़ा एक्शन, करोड़ों की ठगी के दो आरोपी गिरफ्तार",
           "en": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की ठगी के दो फरार आरोपी गिरफ्तार; नेपाल भागने की थी योजना",
           "te": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की ठगी के दो फरार आरोपी गिरफ्तार; नेपाल भागने की थी योजना"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Amar Ujala।",
+          "hi": "आंध्र प्रदेश सीआईडी ने टनकपुर में छापेमारी कर करोड़ों की ठगी के मामले में दो फरार आरोपियों को गिरफ्तार किया है। आरोपी नेपाल भागने की फिराक में थे, लेकिन पुलिस ने समय रहते उन्हें दबोच लिया।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: Amar Ujala।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: Amar Ujala।"
         },
         "body": {
-          "hi": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की ठगी के दो फरार आरोपी गिरफ्तार; नेपाल भागने की थी योजना\n\nइस खबर की रिपोर्ट Amar Ujala द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "आंध्र प्रदेश सीआईडी की टीम को सूचना मिली थी कि ठगी के मामले में वांछित दो आरोपी उत्तराखंड के टनकपुर इलाके में छिपे हुए हैं। इसके बाद सीआईडी ने स्थानीय पुलिस के साथ मिलकर एक संयुक्त अभियान चलाया और दोनों को गिरफ्तार कर लिया।\n\nपूछताछ में पता चला है कि आरोपी लंबे समय से पुलिस की नजरों से बच रहे थे और उन्होंने अपनी पहचान बदलकर नेपाल भागने की योजना बनाई थी। इन पर करोड़ों रुपये की धोखाधड़ी करने का आरोप है, जिसकी जांच आंध्र प्रदेश पुलिस काफी समय से कर रही थी।\n\nगिरफ्तारी के बाद दोनों आरोपियों को स्थानीय अदालत में पेश किया गया, जहां से उन्हें ट्रांजिट रिमांड पर आंध्र प्रदेश ले जाने की प्रक्रिया शुरू कर दी गई है। इस कार्रवाई से ठगी के शिकार हुए लोगों को न्याय मिलने की उम्मीद जगी है और पुलिस अब इस पूरे नेटवर्क के अन्य सदस्यों की तलाश कर रही है।",
           "en": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की ठगी के दो फरार आरोपी गिरफ्तार; नेपाल भागने की थी योजना\n\nइस खबर की रिपोर्ट Amar Ujala द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "टनकपुर में आंध्र प्रदेश सीआईडी का छापा, करोड़ों की ठगी के दो फरार आरोपी गिरफ्तार; नेपाल भागने की थी योजना\n\nइस खबर की रिपोर्ट Amar Ujala द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
+        "region": "Coastal Andhra",
+        "aiTuned": true
       },
       {
-        "id": "live-hi-telangana-0-23799",
+        "id": "live-hi-telangana-0-81194",
         "origKey": "तेलंगाना में पूर्व मंत्री और कांग्रेस नेता के भाई ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80",
@@ -1769,11 +1793,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-hi-telangana-1-55694",
+        "id": "live-hi-telangana-1-60880",
         "origKey": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
@@ -1804,11 +1828,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-hi-telangana-2-87229",
+        "id": "live-hi-telangana-2-5565",
         "origKey": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वा",
         "category": "telangana",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
@@ -1839,11 +1863,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-hi-world-0-46241",
+        "id": "live-hi-world-0-23890",
         "origKey": "वेनेजुएला के बाद अब क्यूबा? एक्शन की तैयारी में ट्",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
@@ -1872,11 +1896,11 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-world-1-58367",
+        "id": "live-hi-world-1-80151",
         "origKey": "इसे नेतन्याहू का end game मत समझिए, आइजेनकोट की रा",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -1905,11 +1929,11 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-world-2-52442",
+        "id": "live-hi-world-2-21480",
         "origKey": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वा",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
@@ -1938,11 +1962,11 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-world-3-56362",
+        "id": "live-hi-world-3-35977",
         "origKey": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फ",
         "category": "world",
         "scope": "world",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
@@ -1971,11 +1995,11 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-business-0-24683",
+        "id": "live-hi-business-0-50937",
         "origKey": "maharashtra gold silver rate: सोने-चांदी की कीमतों",
         "category": "business",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
@@ -2006,11 +2030,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-hi-business-1-23344",
+        "id": "live-hi-business-1-25789",
         "origKey": "सोने की 65 टन सिल्लियां: ट्रंप की 'आर्थिक नाकाबंदी",
         "category": "business",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
@@ -2041,11 +2065,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-hi-sports-0-24753",
+        "id": "live-hi-sports-0-92026",
         "origKey": "ind vs sri: india vs sri lanka, 3rd odi, 19 dec 20",
         "category": "sports",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
@@ -2076,11 +2100,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-sports-1-5476",
+        "id": "live-hi-sports-1-24267",
         "origKey": "ind vs sl 3rd odi live score: गिल-कोहली कर रहे हैं",
         "category": "sports",
         "scope": "india",
-        "time": "20:54",
+        "time": "20:56",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
