@@ -665,7 +665,7 @@ body.dark .geo-bar-title { color: #60a5fa; }
 .carousel-slide {
   position: absolute;
   inset: 0;
-  padding: 22px 24px;
+  padding: 18px 22px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -674,6 +674,19 @@ body.dark .geo-bar-title { color: #60a5fa; }
   transform: translateX(25px);
   transition: opacity 0.45s ease, transform 0.45s ease;
   pointer-events: none;
+  background-size: cover;
+  background-position: center;
+}
+.carousel-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15,23,42,0.35) 0%, rgba(15,23,42,0.2) 40%, rgba(15,23,42,0.92) 100%);
+  z-index: 0;
+}
+.carousel-slide > * {
+  position: relative;
+  z-index: 1;
 }
 .carousel-slide.active {
   opacity: 1;
@@ -832,16 +845,29 @@ body.dark .section-bar h2 { color: #60a5fa; }
   transform: translateY(-2px);
 }
 .news-thumb {
-  width: 98px;
-  height: 76px;
+  width: 108px;
+  height: 82px;
   border-radius: 6px;
   position: relative;
-  padding: 6px;
+  padding: 5px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   color: #fff;
   overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+.news-thumb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15,23,42,0.38) 0%, rgba(15,23,42,0.12) 45%, rgba(15,23,42,0.75) 100%);
+  z-index: 0;
+}
+.news-thumb > * {
+  position: relative;
+  z-index: 1;
 }
 .thumb-badge {
   font-size: 0.62rem;
@@ -1060,44 +1086,112 @@ body.dark .news-body h3 { color: #93c5fd; }
 .soc-ig { background: linear-gradient(45deg, #f59e0b, #ec4899, #8b5cf6); }
 .soc-web { background: var(--accent); }
 
-/* ARTICLE MODAL */
+/* ARTICLE MODAL — FULL DETAILED VIEW + 9:16 STORY MODE */
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(15, 23, 42, 0.78);
   display: none;
   align-items: center;
   justify-content: center;
   z-index: 1000;
-  padding: 18px;
+  padding: 16px;
 }
 .modal-backdrop.open { display: flex; }
 .modal-card {
   background: var(--surface);
   color: var(--text);
-  border-radius: 12px;
-  max-width: 680px;
+  border-radius: 14px;
+  max-width: 780px;
   width: 100%;
-  max-height: 88vh;
+  max-height: 92vh;
   overflow-y: auto;
   border: 1px solid var(--border);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  transition: max-width 0.25s ease;
 }
-.modal-hero { padding: 20px 22px; color: #fff; position: relative; }
-.modal-close {
+.modal-card.vertical-916 {
+  max-width: 410px;
+}
+.modal-photo-wrap {
+  position: relative;
+  width: 100%;
+  height: 310px;
+  background: #0f172a;
+  overflow: hidden;
+}
+.modal-card.vertical-916 .modal-photo-wrap {
+  height: 360px;
+}
+.modal-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.modal-photo-overlay {
   position: absolute;
-  top: 14px;
-  right: 16px;
-  border: none;
-  background: rgba(0,0,0,0.35);
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15,23,42,0.45) 0%, rgba(15,23,42,0.08) 40%, rgba(15,23,42,0.94) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 20px;
   color: #fff;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  font-size: 1.1rem;
+}
+.modal-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.modal-mode-btn {
+  border: 1px solid rgba(255,255,255,0.4);
+  background: rgba(11, 61, 145, 0.85);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 5px 11px;
+  border-radius: 20px;
   cursor: pointer;
 }
-.modal-content { padding: 20px 22px; }
-.modal-content p { font-size: 0.96rem; line-height: 1.72; margin-bottom: 14px; }
+.modal-close {
+  border: none;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.modal-content {
+  padding: 20px 24px 24px;
+}
+.modal-paragraphs p {
+  font-size: 1.02rem;
+  line-height: 1.78;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+body.lang-te .modal-paragraphs p {
+  font-size: 1.08rem;
+  line-height: 1.88;
+}
+.modal-source-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 14px 0;
+  font-size: 0.84rem;
+}
 .share-row {
   display: flex;
   align-items: center;

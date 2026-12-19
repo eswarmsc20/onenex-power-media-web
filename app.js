@@ -5,6 +5,23 @@
   const BASE_ARTICLES = DATA.articles.slice();
   const LIVE_BY_LANG = { en: [], te: [], hi: [] };
 
+  const FALLBACK_PHOTOS = {
+    politics: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80",
+    andhra: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=900&q=80",
+    telangana: "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=900&q=80",
+    world: "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=900&q=80",
+    business: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80",
+    sports: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=900&q=80",
+    cinema: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80",
+    crime: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80",
+    astrology: "https://images.unsplash.com/photo-1532968961962-8a0cb3a2d4f5?auto=format&fit=crop&w=900&q=80",
+    results: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
+  };
+
+  function getArticlePhoto(art) {
+    return art.image || FALLBACK_PHOTOS[art.category] || FALLBACK_PHOTOS.politics;
+  }
+
   function getActivePool() {
     const live = LIVE_BY_LANG[state.lang] || [];
     return [...live, ...BASE_ARTICLES];
@@ -121,7 +138,8 @@
     items.forEach((art, idx) => {
       const slide = document.createElement("div");
       slide.className = `carousel-slide ${idx === state.heroIdx ? "active" : ""}`;
-      slide.style.background = `radial-gradient(circle at 80% 20%, ${art.accent} 0%, #0f172a 85%)`;
+      slide.style.backgroundImage = `url('${getArticlePhoto(art)}')`;
+      slide.style.backgroundColor = art.accent || "#0f172a";
       slide.onclick = () => openModal(art);
 
       const loc = art.scope === "world"
@@ -358,7 +376,7 @@
         : (art.district || art.tag[state.lang]);
 
       card.innerHTML = `
-        <div class="news-thumb" style="background: linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%);">
+        <div class="news-thumb" style="background-image: url('${getArticlePhoto(art)}'); background-color: ${art.accent || '#0f172a'};">
           <span class="thumb-badge">${art.tag[state.lang]}</span>
           <span class="thumb-loc">${locText}</span>
           ${art.isVideo ? '<span class="video-play">▶</span>' : ''}
@@ -410,7 +428,7 @@
     miniCounter.textContent = `${(state.miniIdx % picks.length) + 1}/${picks.length}`;
     miniCarouselBody.onclick = () => openModal(art);
     miniCarouselBody.innerHTML = `
-      <div class="mini-card-visual" style="background: linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%);">
+      <div class="mini-card-visual" style="background-image: linear-gradient(180deg, rgba(15,23,42,0.3) 0%, rgba(15,23,42,0.85) 100%), url('${getArticlePhoto(art)}'); background-size:cover; background-position:center;">
         <span class="thumb-badge">${art.tag[state.lang]}</span>
         <div style="font-size:0.78rem; font-weight:700;">🕒 ${art.time}</div>
       </div>
@@ -421,24 +439,41 @@
   function openModal(art) {
     state.currentArticle = art;
     const modal = document.getElementById("article-modal");
-    document.getElementById("modal-hero").style.background = `linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%)`;
+    const photoEl = document.getElementById("modal-photo");
+    photoEl.src = getArticlePhoto(art);
+    photoEl.onerror = () => { photoEl.src = FALLBACK_PHOTOS[art.category] || FALLBACK_PHOTOS.politics; };
+
     document.getElementById("modal-tag").textContent = art.tag[state.lang];
     document.getElementById("modal-title").textContent = art.title[state.lang];
     const metaParts = [`🕒 ${art.time}`, art.source ? `Source: ${art.source}` : "ONENEX POWER MEDIA DESK"];
     if (art.district) metaParts.push(`📍 ${art.district}${art.region ? " (" + art.region + ")" : ""}`);
     document.getElementById("modal-meta").textContent = metaParts.join("  •  ");
+
     const bodyEl = document.getElementById("modal-body");
-    bodyEl.textContent = art.body[state.lang];
-    if (art.sourceUrl) {
-      const refLink = document.createElement("a");
-      refLink.href = art.sourceUrl;
-      refLink.target = "_blank";
-      refLink.rel = "noopener";
-      refLink.textContent = "  Read original source ↗";
-      refLink.style.cssText = "display:inline-block; margin-top:8px; color:var(--primary); font-weight:700; text-decoration:underline;";
-      bodyEl.appendChild(document.createElement("br"));
-      bodyEl.appendChild(refLink);
+    bodyEl.innerHTML = "";
+    const rawBody = art.body[state.lang] || art.summary[state.lang] || "";
+    const paras = rawBody.split(/\n\n+/).filter(Boolean);
+    if (paras.length === 1) {
+      // Expand short curated stories with structured context paragraph
+      if (state.lang === "te") {
+        paras.push("ఈ వార్తకు సంబంధించిన మరిన్ని వివరాలు, అధికారుల స్పందన మరియు తాజా అప్‌డేట్స్ కోసం వనెక్స్ పవర్ మీడియా (Onenex Power Media) న్యూస్ డెస్క్ నిరంతరం పర్యవేక్షిస్తోంది.");
+      } else if (state.lang === "hi") {
+        paras.push("इस खबर से जुड़े ताज़ा अपडेट्स और विस्तृत विश्लेषण के लिए वननेक्स पावर मीडिया (Onenex Power Media) न्यूज़ डेस्क लगातार नज़र बनाए हुए है।");
+      } else {
+        paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, and Hindi.");
+      }
     }
+    paras.forEach((pText) => {
+      const p = document.createElement("p");
+      p.textContent = pText;
+      bodyEl.appendChild(p);
+    });
+
+    const sourceBar = document.getElementById("modal-source-bar");
+    const srcLabel = art.source || "Onenex Power Media News Desk";
+    sourceBar.innerHTML = `<span><strong>${state.lang === "te" ? "మూలం (Source):" : state.lang === "hi" ? "स्रोत (Source):" : "Source:"}</strong> ${srcLabel}</span>` +
+      (art.sourceUrl ? `<a href="${art.sourceUrl}" target="_blank" rel="noopener" style="color:var(--primary); font-weight:800; text-decoration:underline;">${state.lang === "te" ? "పూర్తి సోర్స్ వార్త చూడండి ↗" : state.lang === "hi" ? "मूल खबर पढ़ें ↗" : "Read Original Source ↗"}</a>` : "");
+
     modal.classList.add("open");
   }
 
@@ -603,6 +638,15 @@
     state.searchQuery = e.target.value;
     renderAll();
   });
+
+  const modalCard = document.getElementById("modal-card");
+  const modal916Btn = document.getElementById("modal-916-btn");
+  if (modal916Btn && modalCard) {
+    modal916Btn.addEventListener("click", () => {
+      const is916 = modalCard.classList.toggle("vertical-916");
+      modal916Btn.textContent = is916 ? "📰 Full View" : "📱 9:16 View";
+    });
+  }
 
   document.getElementById("modal-close").addEventListener("click", () => {
     document.getElementById("article-modal").classList.remove("open");
