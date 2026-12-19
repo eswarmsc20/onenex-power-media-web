@@ -2,6 +2,13 @@
 
 (function () {
   const DATA = window.ONENEX_DATA;
+  const BASE_ARTICLES = DATA.articles.slice();
+  const LIVE_BY_LANG = { en: [], te: [], hi: [] };
+
+  function getActivePool() {
+    const live = LIVE_BY_LANG[state.lang] || [];
+    return [...live, ...BASE_ARTICLES];
+  }
 
   const state = {
     lang: "en",
@@ -99,7 +106,7 @@
 
   // --- 10-SLIDE AUTOMATIC SCROLLING HERO CAROUSEL ---
   function getHeroItems() {
-    return DATA.articles.slice(0, HERO_COUNT);
+    return getActivePool().slice(0, HERO_COUNT);
   }
 
   function renderHeroCarousel() {
@@ -286,7 +293,7 @@
   }
 
   function getFilteredArticles() {
-    let list = DATA.articles.slice();
+    let list = getActivePool();
     const q = state.searchQuery.trim().toLowerCase();
 
     if (q) {
@@ -326,7 +333,7 @@
 
     if (items.length === 0) {
       fallbackNote = true;
-      items = DATA.articles.filter((a) => a.scope === (state.activeCategory === "world" ? "world" : "india")).slice(0, 6);
+      items = getActivePool().filter((a) => a.scope === (state.activeCategory === "world" ? "world" : "india")).slice(0, 6);
     }
 
     feedHeading.textContent = tr.nav[state.activeCategory] || tr.nav.latest;
@@ -367,7 +374,7 @@
 
   function renderMiddleUpdates() {
     middleUpdatesList.innerHTML = "";
-    DATA.articles.slice(0, 11).forEach((art, idx) => {
+    getActivePool().slice(0, 11).forEach((art, idx) => {
       const li = document.createElement("li");
       li.className = "update-item";
       li.onclick = () => openModal(art);
@@ -382,7 +389,7 @@
 
   function renderSidebarNews() {
     sidebarNewsList.innerHTML = "";
-    DATA.articles.filter((a) => a.state === "AP" || a.state === "TG").slice(0, 5).forEach((art) => {
+    getActivePool().filter((a) => a.state === "AP" || a.state === "TG").slice(0, 5).forEach((art) => {
       const row = document.createElement("div");
       row.className = "mini-item";
       row.onclick = () => openModal(art);
@@ -397,7 +404,7 @@
   }
 
   function renderMiniCarousel() {
-    const picks = DATA.articles.filter((a) => a.scope === "world" || a.isVideo).slice(0, MINI_COUNT);
+    const picks = getActivePool().filter((a) => a.scope === "world" || a.isVideo).slice(0, MINI_COUNT);
     const art = picks[state.miniIdx % picks.length];
     if (!art) return;
     miniCounter.textContent = `${(state.miniIdx % picks.length) + 1}/${picks.length}`;
@@ -604,25 +611,29 @@
     if (e.target.id === "article-modal") document.getElementById("article-modal").classList.remove("open");
   });
 
-  // Load auto-updated live RSS/AI news feed if available
+  // Load auto-updated trilingual live RSS feed if available
   async function loadLiveNewsFeed() {
     try {
       const resp = await fetch(`./news-live.json?t=${Date.now()}`);
       if (!resp.ok) return;
       const live = await resp.json();
-      if (Array.isArray(live.articles) && live.articles.length > 0) {
-        DATA.articles = [...live.articles, ...DATA.articles];
-        if (live.tickers && live.tickers.en && live.tickers.en.length > 0) {
-          DATA.tickers.en = [...live.tickers.en, ...DATA.tickers.en];
-          DATA.tickers.te = [...(live.tickers.te || live.tickers.en), ...DATA.tickers.te];
-          DATA.tickers.hi = [...(live.tickers.hi || live.tickers.en), ...DATA.tickers.hi];
-        }
-        if (live.updatedAt) {
-          const dateEl = document.getElementById("live-date");
-          if (dateEl) dateEl.textContent = `🟢 Auto-Updated: ${live.updatedAt}`;
-        }
-        renderAll();
+      if (live.articlesByLang) {
+        LIVE_BY_LANG.en = live.articlesByLang.en || [];
+        LIVE_BY_LANG.te = live.articlesByLang.te || [];
+        LIVE_BY_LANG.hi = live.articlesByLang.hi || [];
+      } else if (Array.isArray(live.articles)) {
+        LIVE_BY_LANG.en = live.articles;
       }
+      if (live.tickers) {
+        if (live.tickers.en && live.tickers.en.length) DATA.tickers.en = [...live.tickers.en, ...DATA.tickers.en];
+        if (live.tickers.te && live.tickers.te.length) DATA.tickers.te = [...live.tickers.te, ...DATA.tickers.te];
+        if (live.tickers.hi && live.tickers.hi.length) DATA.tickers.hi = [...live.tickers.hi, ...DATA.tickers.hi];
+      }
+      if (live.updatedAt) {
+        const dateEl = document.getElementById("live-date");
+        if (dateEl) dateEl.textContent = `🟢 Auto-Updated: ${live.updatedAt}`;
+      }
+      renderAll();
     } catch (e) {
       // Gracefully keep built-in curated stories when opened offline via file://
     }
