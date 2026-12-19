@@ -280,7 +280,7 @@
   }
 
   function syncNavActive(cat) {
-    document.querySelectorAll(".nav-item").forEach((b) => {
+    document.querySelectorAll(".nav-item, .more-item").forEach((b) => {
       b.classList.toggle("active", b.getAttribute("data-cat") === cat);
     });
   }
@@ -306,6 +306,12 @@
       if (state.selectedRegion !== "all") list = list.filter((a) => a.region === state.selectedRegion);
     } else if (state.activeCategory === "videos") {
       list = list.filter((a) => a.isVideo);
+    } else if (state.activeCategory === "breaking") {
+      list = list.slice(0, 10);
+    } else if (state.activeCategory === "photos" || state.activeCategory === "weekend") {
+      list = list.filter((a) => a.category === state.activeCategory || a.category === "cinema" || a.category === "exclusives");
+    } else if (state.activeCategory === "calendar") {
+      list = list.filter((a) => a.category === "astrology" || a.category === "calendar");
     } else if (!["home", "latest"].includes(state.activeCategory)) {
       list = list.filter((a) => a.category === state.activeCategory);
     }
@@ -489,6 +495,31 @@
         state.selectedDistrict = "all";
         state.selectedRegion = "all";
       }
+      syncNavActive(cat);
+      renderAll();
+    });
+  });
+
+  // More ("ఇంకా..") dropdown toggle & item clicks
+  const navMoreWrap = document.getElementById("nav-more-wrap");
+  const navMoreBtn = document.getElementById("nav-more-btn");
+  if (navMoreBtn && navMoreWrap) {
+    navMoreBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      navMoreWrap.classList.toggle("open");
+    });
+    document.addEventListener("click", (e) => {
+      if (!navMoreWrap.contains(e.target)) navMoreWrap.classList.remove("open");
+    });
+  }
+
+  document.querySelectorAll(".more-item").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cat = btn.getAttribute("data-cat");
+      state.activeCategory = cat;
+      state.searchQuery = "";
+      searchInput.value = "";
+      if (navMoreWrap) navMoreWrap.classList.remove("open");
       syncNavActive(cat);
       renderAll();
     });

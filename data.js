@@ -28,7 +28,17 @@ window.ONENEX_DATA = {
         business: "Business",
         sports: "Sports",
         cinema: "Cinema",
-        videos: "Videos"
+        more: "More",
+        crime: "Law & Order",
+        photos: "Photo Gallery",
+        videos: "Onenex TV",
+        exclusives: "Digital Exclusives",
+        breaking: "Flash Alerts",
+        weekend: "Weekend Edition",
+        diaspora: "Global Indians",
+        calendar: "Panchangam & Events",
+        astrology: "Daily Astrology",
+        results: "Exam & Job Alerts"
       },
       worldTitle: "World News Explorer — Select Any Country",
       worldSub: "Click any country on the global map or pills below to filter live international coverage.",
@@ -70,7 +80,17 @@ window.ONENEX_DATA = {
         business: "బిజినెస్",
         sports: "క్రీడలు",
         cinema: "సినిమా",
-        videos: "వీడియోలు"
+        more: "ఇంకా..",
+        crime: "నేర వార్తలు",
+        photos: "ఫోటో గ్యాలరీ",
+        videos: "వనెక్స్ టీవీ",
+        exclusives: "డిజిటల్ స్పెషల్స్",
+        breaking: "ఫ్లాష్ న్యూస్",
+        weekend: "వీకెండ్ స్పెషల్",
+        diaspora: "ప్రవాస భారతీయులు",
+        calendar: "పంచాంగం & క్యాలెండర్",
+        astrology: "దినఫలాలు",
+        results: "పరీక్షలు & ఉద్యోగాలు"
       },
       worldTitle: "ప్రపంచ వార్తలు — ఏ దేశం వార్తలైనా ఎంచుకోండి",
       worldSub: "గ్లోబల్ మ్యాప్ లేదా కింది దేశాలపై క్లిక్ చేసి ఆ దేశపు తాజా వార్తలు చూడండి.",
@@ -112,7 +132,17 @@ window.ONENEX_DATA = {
         business: "बिज़नेस",
         sports: "खेल",
         cinema: "सिनेमा",
-        videos: "वीडियो"
+        more: "और..",
+        crime: "क्राइम डेस्क",
+        photos: "फोटो गैलरी",
+        videos: "वननेक्स टीवी",
+        exclusives: "डिजिटल स्पेशल",
+        breaking: "ब्रेकिंग अलर्ट्स",
+        weekend: "वीकेंड एडिशन",
+        diaspora: "प्रवासी भारतीय",
+        calendar: "पंचांग और कैलेंडर",
+        astrology: "दैनिक राशिफल",
+        results: "परीक्षा और रिजल्ट"
       },
       worldTitle: "वर्ल्ड न्यूज़ एक्सप्लोरर — किसी भी देश की खबर चुनें",
       worldSub: "ग्लोबल मैप या नीचे दिए देशों पर क्लिक करके उस देश की ताज़ा खबरें देखें।",
@@ -876,6 +906,140 @@ window.ONENEX_DATA = {
         en: "Indian diaspora associations across Toronto, Brampton, and Vancouver have launched 24x7 guidance portals to help students navigate updated work-permit and housing regulations.",
         te: "టొరంటో, బ్రాంప్టన్, వాంకోవర్‌లోని భారతీయ సంఘాలు విద్యార్థులకు వర్క్-పర్మిట్, వసతి నిబంధనలపై 24x7 మార్గదర్శక పోర్టల్‌ను ప్రారంభించాయి.",
         hi: "टोरंटो और वैंकूवर में भारतीय समुदाय के संगठनों ने छात्रों की मदद के लिए 24x7 हेल्प पोर्टल शुरू किया है।"
+      }
+    },
+    // --- MORE ("ఇంకా..") SPECIAL SECTIONS ---
+    {
+      id: "more-crime-1",
+      category: "crime",
+      scope: "india",
+      state: "TG",
+      district: "Hyderabad",
+      region: "Greater Hyderabad",
+      time: "18:10",
+      isVideo: false,
+      accent: "#991b1b",
+      tag: { en: "Law & Order", te: "నేర వార్తలు", hi: "क्राइम डेस्क" },
+      title: {
+        en: "Cyber Crime Task Force Busts Inter-State Digital Arrest Scam Network; 14 Held",
+        te: "అంతర్రాష్ట్ర డిజిటల్ అరెస్ట్ సైబర్ ముఠా గుట్టురట్టు; 14 మంది అరెస్ట్",
+        hi: "अंतरराज्यीय डिजिटल अरेस्ट साइबर गिरोह का भंडाफोड़, 14 आरोपी गिरफ्तार"
+      },
+      summary: {
+        en: "Joint cyber police teams freeze ₹9.4 Cr across mule accounts and issue public safety alert.",
+        te: "సైబర్ పోలీసులు ₹9.4 కోట్లు ఫ్రీజ్ చేసి ప్రజలకు కీలక అప్రమత్తత సూచనలు జారీ చేశారు.",
+        hi: "साइबर पुलिस ने ₹9.4 करोड़ फ्रीज़ किए और नागरिकों के लिए सुरक्षा अलर्ट जारी किया।"
+      },
+      body: {
+        en: "In a coordinated inter-state crackdown, cyber crime police dismantled a nationwide digital-arrest fraud syndicate operating across multiple metros and recovered ₹9.4 crore.",
+        te: "అంతర్రాష్ట్ర సైబర్ పోలీసుల సంయుక్త ఆపరేషన్‌లో దేశవ్యాప్తంగా డిజిటల్ అరెస్ట్ మోసాలకు పాల్పడుతున్న ముఠాను అరెస్ట్ చేసి ₹9.4 కోట్లు స్వాధీనం చేసుకున్నారు.",
+        hi: "संयुक्त साइबर पुलिस अभियान में देशभर में डिजिटल अरेस्ट ठगी करने वाले गिरोह को पकड़कर ₹9.4 करोड़ बरामद किए गए।"
+      }
+    },
+    {
+      id: "more-excl-1",
+      category: "exclusives",
+      scope: "india",
+      state: "DL",
+      district: "New Delhi",
+      region: "Lutyens Delhi",
+      time: "17:20",
+      isVideo: true,
+      accent: "#0b3d91",
+      tag: { en: "Digital Exclusives", te: "డిజిటల్ స్పెషల్స్", hi: "डिजिटल स्पेशल" },
+      title: {
+        en: "Onenex Special: How India's AI & UPI Digital Stack Is Becoming a Global Blueprint",
+        te: "వనెక్స్ స్పెషల్: భారత AI & UPI డిజిటల్ మోడల్ ప్రపంచానికి ఎలా ఆదర్శంగా మారింది?",
+        hi: "वननेक्स स्पेशल: भारत का AI और UPI डिजिटल मॉडल कैसे बन रहा है वैश्विक मिसाल?"
+      },
+      summary: {
+        en: "An in-depth Onenex Power Media special report on digital governance across 28 states.",
+        te: "28 రాష్ట్రాల్లో డిజిటల్ పాలనపై వనెక్స్ పవర్ మీడియా ప్రత్యేక విశ్లేషణ కథనం.",
+        hi: "28 राज्यों में डिजिटल गवर्नेंस पर वननेक्स पावर मीडिया की विशेष रिपोर्ट।"
+      },
+      body: {
+        en: "From rural digital banking to real-time welfare delivery, India's Digital Public Infrastructure is being studied by over 40 nations worldwide.",
+        te: "గ్రామీణ డిజిటల్ బ్యాంకింగ్ నుండి ప్రత్యక్ష సంక్షేమ పథకాల వరకు భారత డిజిటల్ మౌలిక సదుపాయాలను 40కి పైగా దేశాలు అధ్యయనం చేస్తున్నాయి.",
+        hi: "ग्रामीण डिजिटल बैंकिंग से लेकर प्रत्यक्ष लाभ हस्तांतरण तक भारत के डिजिटल ढांचे को 40 से अधिक देश अपना रहे हैं।"
+      }
+    },
+    {
+      id: "more-diaspora-1",
+      category: "diaspora",
+      scope: "world",
+      country: "usa",
+      time: "16:45",
+      isVideo: false,
+      accent: "#0f766e",
+      tag: { en: "Global Indians", te: "ప్రవాస భారతీయులు", hi: "प्रवासी भारतीय" },
+      title: {
+        en: "Telugu & Indian Diaspora Tech Summit in Dallas Launches ₹500 Cr Startup Fund for India",
+        te: "డల్లాస్‌లో ప్రవాస భారతీయ టెక్ సదస్సు: భారత్ స్టార్టప్‌ల కోసం ₹500 కోట్ల నిధి",
+        hi: "डलास में प्रवासी भारतीय टेक समिट: भारतीय स्टार्टअप्स के लिए ₹500 करोड़ का फंड"
+      },
+      summary: {
+        en: "NRI founders pledge mentorship and seed funding for Tier-2 city innovators in AP & Telangana.",
+        te: "ఏపీ, తెలంగాణ టైర్-2 నగరాల యువ ఆవిష్కర్తలకు ఎన్‌ఆర్‌ఐ వ్యవస్థాపకుల సీడ్ ఫండింగ్.",
+        hi: "आंध्र और तेलंगाना के टियर-2 शहरों के युवा उद्यमियों को एनआरआई संस्थापकों का बड़ा सहयोग।"
+      },
+      body: {
+        en: "Indian-origin entrepreneurs in Texas announced a ₹500 crore venture fund dedicated to deep-tech, agri-tech, and healthcare startups across India.",
+        te: "టెక్సాస్‌లోని ప్రవాస భారతీయ పారిశ్రామికవేత్తలు భారత్‌లోని డీప్-టెక్, అగ్రి-టెక్ స్టార్టప్‌ల కోసం ₹500 కోట్ల ఫండ్ ప్రకటించారు.",
+        hi: "टेक्सास में भारतीय मूल के उद्यमियों ने भारत के स्टार्टअप्स के लिए ₹500 करोड़ के फंड की घोषणा की।"
+      }
+    },
+    {
+      id: "more-astro-1",
+      category: "astrology",
+      scope: "india",
+      state: "AP",
+      district: "Tirupati",
+      region: "Rayalaseema",
+      time: "07:00",
+      isVideo: false,
+      accent: "#7c3aed",
+      tag: { en: "Daily Astrology", te: "దినఫలాలు", hi: "दैनिक राशिफल" },
+      title: {
+        en: "Daily Horoscope & Panchangam: Auspicious Muhurtham & Zodiac Insights for Today",
+        te: "నేటి దినఫలాలు & పంచాంగం: 12 రాశుల వారికి శుభ సమయం, ఆర్థిక & కెరీర్ సూచనలు",
+        hi: "दैनिक राशिफल व पंचांग: आज का शुभ मुहूर्त और सभी 12 राशियों का भविष्यफल"
+      },
+      summary: {
+        en: "Check today's Tithi, Nakshatra, Rahu Kalam, and daily zodiac guidance for all 12 signs.",
+        te: "నేటి తిథి, నక్షత్రం, రాహుకాలం మరియు మేషం నుండి మీనం వరకు పూర్తి దినఫలాలు.",
+        hi: "आज की तिथि, नक्षत्र, राहुकाल और मेष से मीन तक का संपूर्ण दैनिक राशिफल देखें।"
+      },
+      body: {
+        en: "Today brings favorable planetary alignments for new ventures, career milestones, and family harmony. Auspicious Abhijit Muhurtham: 11:55 AM – 12:40 PM IST.",
+        te: "నేడు కొత్త పనులు ప్రారంభించడానికి, కెరీర్ పురోగతికి అనుకూల యోగం ఉంది. అభిజిత్ ముహూర్తం: ఉదయం 11:55 నుండి మధ్యాహ్నం 12:40 వరకు.",
+        hi: "आज नए कार्यों की शुरुआत और करियर में प्रगति के लिए शुभ योग बन रहा है। अभिजित मुहूर्त: सुबह 11:55 से दोपहर 12:40 तक।"
+      }
+    },
+    {
+      id: "more-results-1",
+      category: "results",
+      scope: "india",
+      state: "AP",
+      district: "NTR (Vijayawada)",
+      region: "Coastal Andhra",
+      time: "15:30",
+      isVideo: false,
+      accent: "#15803d",
+      tag: { en: "Exam & Job Alerts", te: "పరీక్షలు & ఉద్యోగాలు", hi: "परीक्षा और रिजल्ट" },
+      title: {
+        en: "SSC, UPSC & State Group-2 Recruitment Calendar Released; Check Important Dates",
+        te: "ఎస్ఎస్సీ, యూపీఎస్సీ & రాష్ట్ర గ్రూప్-2 ఉద్యోగ నోటిఫికేషన్ క్యాలెండర్ విడుదల",
+        hi: "एसएससी, यूपीएससी और राज्य भर्ती कैलेंडर जारी, महत्वपूर्ण तिथियां देखें"
+      },
+      summary: {
+        en: "Over 48,000 central and state government vacancies scheduled for upcoming examination cycle.",
+        te: "రాబోయే పరీక్షల షెడ్యూల్‌లో 48,000 కు పైగా కేంద్ర, రాష్ట్ర ప్రభుత్వ ఉద్యోగాల భర్తీ.",
+        hi: "आगामी परीक्षा चक्र में 48,000 से अधिक केंद्र और राज्य सरकारी पदों पर भर्ती होगी।"
+      },
+      body: {
+        en: "Candidates preparing for competitive exams can download the official recruitment schedule and syllabus updates from respective commission portals.",
+        te: "పోటీ పరీక్షలకు సిద్ధమవుతున్న అభ్యర్థులు అధికారిక కమిషన్ వెబ్‌సైట్ల నుండి పూర్తి షెడ్యూల్ మరియు సిలబస్ వివరాలను డౌన్‌లోడ్ చేసుకోవచ్చు.",
+        hi: "प्रतियोगी परीक्षाओं की तैयारी कर रहे अभ्यर्थी आधिकारिक पोर्टल से पूरा शेड्यूल और सिलेबस डाउनलोड कर सकते हैं।"
       }
     }
   ]
