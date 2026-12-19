@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONENEX POWER MEDIA WORKS — National &amp; World Digital News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- TOP BREAKING & LANGUAGE BAR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="ticker-wrap">
+        <span class="ticker-label"><span class="pulse-dot"></span> <span id="t-trending">BREAKING &amp; TRENDING</span></span>
+        <div class="ticker-text" id="ticker-text">Loading breaking updates...</div>
+      </div>
+      <div class="top-controls">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="te">తెలుగు</button>
+          <button class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+        <button class="icon-btn" id="theme-toggle" title="Toggle Dark Mode">🌙</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BRAND HEADER -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand-box" id="brand-home">
+        <img src="assets/onenex-logo.png" alt="Onenex Power Media Logo" class="brand-logo">
+        <div>
+          <div class="brand-name"><span class="green">ONENEX</span> <span class="blue">POWER</span></div>
+          <div class="brand-sub" id="t-brand-sub">NATIONAL DIGITAL NEWS NETWORK</div>
+          <div class="brand-date" id="live-date">Saturday, December 19, 2026</div>
+        </div>
+      </div>
+
+      <!-- TOP LEADERBOARD AD SLOT (728x90) -->
+      <div class="top-ad-slot">
+        <div>
+          <span class="ad-label">Advertisement &bull; 728 &times; 90 Top Banner</span>
+          <div class="side-ad-title" style="margin:3px 0 0; font-size:0.95rem;">Promote Your Brand Across English, తెలుగు &amp; हिन्दी</div>
+          <div class="side-ad-sub">Prime Header Leaderboard &bull; Google AdSense / Direct Sponsor Ready</div>
+        </div>
+        <a href="https://onenexpowermedia.com/category/world/" target="_blank" rel="noopener" class="ad-cta" style="margin-top:0; white-space:nowrap;">Book Ad Space</a>
+      </div>
+
+      <div class="header-actions">
+        <button class="action-tile" data-quick="latest"><span class="tile-icon">📰</span><span id="t-act-latest">Latest</span></button>
+        <button class="action-tile" data-quick="politics"><span class="tile-icon">🔔</span><span id="t-act-breaking">Breaking</span></button>
+        <a class="action-tile live-tile" href="https://www.youtube.com/@OnenexPowerMedia" target="_blank" rel="noopener"><span class="tile-icon">📺</span><span id="t-act-live">LIVE TV</span></a>
+        <a class="action-tile" href="https://onenexpowermedia.com/category/world/" target="_blank" rel="noopener"><span class="tile-icon">🗞️</span><span id="t-act-epaper">E-Paper</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <div class="nav-links" id="nav-links">
+        <button class="nav-item active" data-cat="home">🏠 <span data-nav="home">Home</span></button>
+        <button class="nav-item" data-cat="latest"><span data-nav="latest">Latest News</span></button>
+        <button class="nav-item" data-cat="andhra"><span data-nav="andhra">Andhra Pradesh</span></button>
+        <button class="nav-item" data-cat="telangana"><span data-nav="telangana">Telangana</span></button>
+        <button class="nav-item" data-cat="india">🇮🇳 <span data-nav="india">India (States)</span></button>
+        <button class="nav-item" data-cat="world">🌍 <span data-nav="world">World</span></button>
+        <button class="nav-item" data-cat="politics"><span data-nav="politics">National Politics</span></button>
+        <button class="nav-item" data-cat="business"><span data-nav="business">Business</span></button>
+        <button class="nav-item" data-cat="sports"><span data-nav="sports">Sports</span></button>
+        <button class="nav-item" data-cat="cinema"><span data-nav="cinema">Cinema</span></button>
+        <button class="nav-item" data-cat="videos">▶ <span data-nav="videos">Videos</span></button>
+      </div>
+      <div class="nav-search">
+        <input type="text" id="search-input" placeholder="Search news, state, district, country...">
+        <span>🔍</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-shell">
+
+    <!-- LEFT SKYSCRAPER AD (160x600) -->
+    <aside class="side-ad" aria-label="Left Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <div>
+        <div style="font-size:1.6rem;">📢</div>
+        <div class="side-ad-title">Left Banner Ad Space</div>
+        <div class="side-ad-sub">Sticky 160&times;600 Skyscraper<br>High Visibility on Desktop<br><br>Google AdSense &amp; Direct Regional / National Sponsors</div>
+        <a href="https://onenexpowermedia.com/category/world/" target="_blank" rel="noopener" class="ad-cta">Advertise Here</a>
+      </div>
+      <span class="ad-size-tag">160 &times; 600 px</span>
+    </aside>
+
+    <main>
+
+    <!-- COMPACT INDIA STATE/DISTRICT/REGIONAL FILTER BAR (NO MAP — SHOWN ON INDIA / AP / TG TABS) -->
+    <section class="geo-filter-bar" id="india-filter-bar" style="display:none;">
+      <div class="geo-bar-top">
+        <div class="geo-bar-title" id="india-bar-title">🇮🇳 India News Filter — State → District → Regional → All</div>
+        <div id="india-breadcrumb" style="font-size:0.82rem; font-weight:700; color:var(--text-muted);">All India</div>
+      </div>
+      <div class="cascade-bar">
+        <div class="filter-group">
+          <label id="lbl-state">State</label>
+          <select id="select-state"></select>
+        </div>
+        <div class="filter-group">
+          <label id="lbl-district">District</label>
+          <select id="select-district"></select>
+        </div>
+        <div class="filter-group">
+          <label id="lbl-region">Regional</label>
+          <select id="select-region"></select>
+        </div>
+        <button class="reset-btn" id="reset-india-btn">Reset to All</button>
+      </div>
+      <div class="pill-list" id="state-quick-pills"></div>
+    </section>
+
+    <!-- COMPACT WORLD COUNTRY FILTER BAR (NO MAP — SHOWN ON WORLD TAB) -->
+    <section class="geo-filter-bar" id="world-filter-bar" style="display:none;">
+      <div class="geo-bar-top">
+        <div class="geo-bar-title" id="world-bar-title">🌍 World News — Select Any Country</div>
+        <button class="reset-btn" id="reset-world-btn">All World</button>
+      </div>
+      <div class="pill-list" id="country-quick-pills"></div>
+    </section>
+
+    <!-- 3-COLUMN HOMEPAGE LAYOUT (HERO 10-SLIDE CAROUSEL + LATEST UPDATES + RIGHT SIDEBAR) -->
+    <div class="portal-3col">
+
+      <!-- LEFT COLUMN: 10-SLIDE AUTO-SCROLLING UPDATES + 2-COL NEWS CARDS -->
+      <section>
+        <div class="hero-carousel" id="hero-carousel">
+          <div class="carousel-stage" id="carousel-stage">
+            <button class="carousel-arrow prev" id="car-prev" aria-label="Previous">&#8249;</button>
+            <div id="carousel-slides"></div>
+            <button class="carousel-arrow next" id="car-next" aria-label="Next">&#8250;</button>
+          </div>
+          <div class="carousel-footer">
+            <div class="carousel-caption" id="carousel-caption"></div>
+            <div class="carousel-dots" id="carousel-dots"></div>
+          </div>
+        </div>
+
+        <div class="section-bar">
+          <h2><span id="feed-heading">Latest News</span> <span class="count-badge" id="feed-count">0</span></h2>
+          <span id="active-filter-label" style="font-size:0.78rem; color:var(--text-muted); font-weight:700;"></span>
+        </div>
+        <div class="news-grid" id="news-grid"></div>
+      </section>
+
+      <!-- MIDDLE COLUMN: LATEST UPDATES HEADLINE FEED -->
+      <aside class="updates-panel">
+        <div class="updates-title" id="t-middle-title">Latest Updates</div>
+        <ul class="updates-list" id="middle-updates-list"></ul>
+      </aside>
+
+      <!-- RIGHT COLUMN: DISTRICTS QUICK ACCESS + DON'T MISS 1/5 CAROUSEL + SOCIALS -->
+      <aside class="sidebar">
+        <!-- DISTRICTS & WORLD QUICK SWITCHER -->
+        <div class="widget">
+          <div class="widget-head">
+            <span id="t-district-widget">Districts &amp; Regions</span>
+            <span>📍</span>
+          </div>
+          <div class="state-quick-bar">
+            <button class="sq-btn ap-btn" id="btn-quick-ap">ఆంధ్రప్రదేశ్ / AP</button>
+            <button class="sq-btn tg-btn" id="btn-quick-tg">తెలంగాణ / TS</button>
+            <button class="sq-btn world-btn" id="btn-quick-world">🌍 World News (By Country)</button>
+          </div>
+          <div class="widget-list" id="sidebar-news-list"></div>
+        </div>
+
+        <!-- SIDEBAR MEDIUM RECTANGLE AD (300x250) -->
+        <div class="sidebar-ad-box" aria-label="Sidebar Advertisement">
+          <span class="ad-label">Advertisement &bull; 300 &times; 250</span>
+          <div class="side-ad-title">Prime Sidebar Sponsor Slot</div>
+          <div class="side-ad-sub">Ideal for Real Estate, Education, Political Campaigns &amp; National Brands</div>
+          <a href="https://onenexpowermedia.com/category/world/" target="_blank" rel="noopener" class="ad-cta">Book This Slot</a>
+        </div>
+
+        <!-- DON'T MISS AUTO CAROUSEL (1/5) -->
+        <div class="widget">
+          <div class="widget-head">
+            <span id="t-dont-miss">Don't Miss</span>
+            <div class="mini-carousel-controls">
+              <button id="mini-prev">&#8249;</button>
+              <span id="mini-counter">1/5</span>
+              <button id="mini-next">&#8250;</button>
+            </div>
+          </div>
+          <div class="mini-carousel-body" id="mini-carousel-body"></div>
+        </div>
+
+        <!-- SOCIAL CHANNELS WIDGET -->
+        <div class="widget">
+          <div class="widget-head">
+            <span id="t-follow-widget">Connect With Onenex</span>
+            <span>🌐</span>
+          </div>
+          <div class="social-grid">
+            <a class="social-btn soc-yt" href="https://www.youtube.com/@OnenexPowerMedia" target="_blank" rel="noopener">▶ YouTube</a>
+            <a class="social-btn soc-fb" href="https://www.facebook.com/p/Onenex-Power-Media-61593207995070/" target="_blank" rel="noopener">📘 Facebook</a>
+            <a class="social-btn soc-ig" href="https://www.instagram.com/onenexpowermedia/" target="_blank" rel="noopener">📸 Instagram</a>
+            <a class="social-btn soc-web" href="https://onenexpowermedia.com/category/world/" target="_blank" rel="noopener">🌐 Website</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+
+  </main>
+
+    <!-- RIGHT SKYSCRAPER AD (160x600) -->
+    <aside class="side-ad" aria-label="Right Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <div>
+        <div style="font-size:1.6rem;">🏢</div>
+        <div class="side-ad-title">Right Banner Ad Space</div>
+        <div class="side-ad-sub">Sticky 160&times;600 Skyscraper<br>Visible While Reading<br><br>Real Estate, Hospitals, Colleges &amp; Brand Campaigns</div>
+        <a href="https://onenexpowermedia.com/category/world/" target="_blank" rel="noopener" class="ad-cta">Advertise Here</a>
+      </div>
+      <span class="ad-size-tag">160 &times; 600 px</span>
+    </aside>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ONENEX POWER MEDIA WORKS</strong> &bull; National Multilingual Digital News (English &bull; తెలుగు &bull; हिन्दी)
+      </div>
+      <div>
+        IT Rules 2021 Compliant Digital Newsroom &bull; &copy; 2026 Onenex Power Media
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARTICLE READER MODAL -->
+  <div class="modal-backdrop" id="article-modal">
+    <div class="modal-card">
+      <div class="modal-hero" id="modal-hero">
+        <button class="modal-close" id="modal-close">&times;</button>
+        <div id="modal-tag" style="font-size:0.75rem; font-weight:800; text-transform:uppercase; opacity:0.9; margin-bottom:6px;"></div>
+        <h2 id="modal-title" style="font-size:1.25rem; line-height:1.3;"></h2>
+        <div id="modal-meta" style="font-size:0.78rem; margin-top:8px; opacity:0.9;"></div>
+      </div>
+      <div class="modal-content">
+        <p id="modal-body"></p>
+        <div class="share-row">
+          <span id="t-share">Share this story:</span>
+          <button class="share-chip" style="background:#16a34a;" onclick="shareArticle('whatsapp')">WhatsApp</button>
+          <button class="share-chip" style="background:#1877f2;" onclick="shareArticle('facebook')">Facebook</button>
+          <button class="share-chip" style="background:#0f172a;" onclick="shareArticle('x')">X (Twitter)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

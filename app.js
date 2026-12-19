@@ -1,0 +1,549 @@
+// ONENEX POWER MEDIA WORKS — 10-Slide Auto-Scrolling Portal Engine (No Maps on Home)
+
+(function () {
+  const DATA = window.ONENEX_DATA;
+
+  const state = {
+    lang: "en",
+    activeCategory: "home",
+    selectedCountry: "all",
+    selectedState: "all",
+    selectedDistrict: "all",
+    selectedRegion: "all",
+    searchQuery: "",
+    tickerIdx: 0,
+    heroIdx: 0,
+    heroPaused: false,
+    miniIdx: 0,
+    currentArticle: null
+  };
+
+  // DOM refs
+  const tickerEl = document.getElementById("ticker-text");
+  const newsGrid = document.getElementById("news-grid");
+  const feedHeading = document.getElementById("feed-heading");
+  const feedCount = document.getElementById("feed-count");
+  const activeFilterLabel = document.getElementById("active-filter-label");
+  const indiaFilterBar = document.getElementById("india-filter-bar");
+  const worldFilterBar = document.getElementById("world-filter-bar");
+  const selectState = document.getElementById("select-state");
+  const selectDistrict = document.getElementById("select-district");
+  const selectRegion = document.getElementById("select-region");
+  const indiaBreadcrumb = document.getElementById("india-breadcrumb");
+  const stateQuickPills = document.getElementById("state-quick-pills");
+  const countryQuickPills = document.getElementById("country-quick-pills");
+  const heroCarouselBox = document.getElementById("hero-carousel");
+  const carouselSlidesEl = document.getElementById("carousel-slides");
+  const carouselDotsEl = document.getElementById("carousel-dots");
+  const carouselCaptionEl = document.getElementById("carousel-caption");
+  const middleUpdatesList = document.getElementById("middle-updates-list");
+  const sidebarNewsList = document.getElementById("sidebar-news-list");
+  const miniCarouselBody = document.getElementById("mini-carousel-body");
+  const miniCounter = document.getElementById("mini-counter");
+  const searchInput = document.getElementById("search-input");
+
+  const HERO_COUNT = 10;
+  const MINI_COUNT = 5;
+
+  function t() {
+    return DATA.i18n[state.lang];
+  }
+
+  function updateTranslations() {
+    document.body.classList.toggle("lang-te", state.lang === "te");
+    document.body.classList.toggle("lang-hi", state.lang === "hi");
+    document.documentElement.lang = state.lang;
+    const tr = t();
+    document.getElementById("t-trending").textContent = tr.trending;
+    document.getElementById("t-brand-sub").textContent = tr.brandSub;
+    document.getElementById("t-act-latest").textContent = tr.latest;
+    document.getElementById("t-act-breaking").textContent = tr.breaking;
+    document.getElementById("t-act-live").textContent = tr.liveTv;
+    document.getElementById("t-act-epaper").textContent = tr.ePaper;
+    searchInput.placeholder = tr.searchPlaceholder;
+    document.getElementById("lbl-state").textContent = tr.stateLabel;
+    document.getElementById("lbl-district").textContent = tr.districtLabel;
+    document.getElementById("lbl-region").textContent = tr.regionLabel;
+    document.getElementById("reset-india-btn").textContent = tr.resetFilter;
+    document.getElementById("reset-world-btn").textContent = tr.allCountries;
+    document.getElementById("t-middle-title").textContent = tr.latest;
+    document.getElementById("t-district-widget").textContent = tr.districtWidgetTitle;
+    document.getElementById("t-follow-widget").textContent = tr.followTitle;
+    document.getElementById("t-share").textContent = tr.shareText;
+    document.getElementById("t-dont-miss").textContent =
+      state.lang === "te" ? "ఇవి చదివారా" : state.lang === "hi" ? "इन्हें भी पढ़ें" : "Don't Miss";
+
+    const dates = {
+      en: "Saturday, December 19, 2026",
+      te: "శనివారం, డిసెంబర్ 19, 2026",
+      hi: "शनिवार, 19 दिसंबर 2026"
+    };
+    document.getElementById("live-date").textContent = dates[state.lang];
+
+    document.querySelectorAll("[data-nav]").forEach((el) => {
+      const key = el.getAttribute("data-nav");
+      if (key === "india") {
+        el.textContent = state.lang === "te" ? "జాతీయం (రాష్ట్రాలు)" : state.lang === "hi" ? "भारत (राज्य)" : "India (States)";
+      } else if (tr.nav[key]) {
+        el.textContent = tr.nav[key];
+      }
+    });
+
+    updateTicker();
+  }
+
+  function updateTicker() {
+    const list = DATA.tickers[state.lang];
+    tickerEl.textContent = list[state.tickerIdx % list.length];
+  }
+
+  // --- 10-SLIDE AUTOMATIC SCROLLING HERO CAROUSEL ---
+  function getHeroItems() {
+    return DATA.articles.slice(0, HERO_COUNT);
+  }
+
+  function renderHeroCarousel() {
+    const showHero = state.activeCategory === "home" && !state.searchQuery.trim();
+    heroCarouselBox.style.display = showHero ? "block" : "none";
+    if (!showHero) return;
+
+    const items = getHeroItems();
+    carouselSlidesEl.innerHTML = "";
+    carouselDotsEl.innerHTML = "";
+
+    items.forEach((art, idx) => {
+      const slide = document.createElement("div");
+      slide.className = `carousel-slide ${idx === state.heroIdx ? "active" : ""}`;
+      slide.style.background = `radial-gradient(circle at 80% 20%, ${art.accent} 0%, #0f172a 85%)`;
+      slide.onclick = () => openModal(art);
+
+      const loc = art.scope === "world"
+        ? (DATA.worldCountries.find((c) => c.id === art.country)?.name[state.lang] || "World")
+        : [art.district, art.region].filter(Boolean).join(" • ");
+
+      slide.innerHTML = `
+        <div class="slide-top">
+          <span class="slide-badge">${art.tag[state.lang]}${loc ? " • " + loc : ""}</span>
+          <span class="slide-counter">${idx + 1}/${items.length}</span>
+        </div>
+        <div class="slide-bottom">
+          <div class="slide-headline">${art.title[state.lang]}</div>
+          <div class="slide-summary">${art.summary[state.lang]}</div>
+        </div>
+      `;
+      carouselSlidesEl.appendChild(slide);
+
+      const dot = document.createElement("button");
+      dot.className = `c-dot ${idx === state.heroIdx ? "active" : ""}`;
+      dot.setAttribute("aria-label", `Slide ${idx + 1}`);
+      dot.onclick = (e) => {
+        e.stopPropagation();
+        state.heroIdx = idx;
+        updateHeroActive();
+      };
+      carouselDotsEl.appendChild(dot);
+    });
+
+    carouselCaptionEl.textContent = items[state.heroIdx].title[state.lang];
+  }
+
+  function updateHeroActive() {
+    const items = getHeroItems();
+    const slides = carouselSlidesEl.querySelectorAll(".carousel-slide");
+    const dots = carouselDotsEl.querySelectorAll(".c-dot");
+    slides.forEach((s, i) => s.classList.toggle("active", i === state.heroIdx));
+    dots.forEach((d, i) => d.classList.toggle("active", i === state.heroIdx));
+    if (items[state.heroIdx]) {
+      carouselCaptionEl.textContent = items[state.heroIdx].title[state.lang];
+    }
+  }
+
+  // Auto-scroll 10 hero updates every 4 seconds
+  setInterval(() => {
+    state.tickerIdx = (state.tickerIdx + 1) % DATA.tickers[state.lang].length;
+    updateTicker();
+
+    if (!state.heroPaused && state.activeCategory === "home" && !state.searchQuery.trim()) {
+      state.heroIdx = (state.heroIdx + 1) % HERO_COUNT;
+      updateHeroActive();
+    }
+  }, 4000);
+
+  // Auto-scroll right-side "Don't Miss" (1/5) every 6 seconds
+  setInterval(() => {
+    state.miniIdx = (state.miniIdx + 1) % MINI_COUNT;
+    renderMiniCarousel();
+  }, 6000);
+
+  // --- COMPACT GEO FILTER BARS (NO MAPS) ---
+  function renderGeoBars() {
+    const tr = t();
+    const showIndia = ["india", "andhra", "telangana"].includes(state.activeCategory);
+    const showWorld = state.activeCategory === "world";
+
+    indiaFilterBar.style.display = showIndia ? "block" : "none";
+    worldFilterBar.style.display = showWorld ? "block" : "none";
+
+    if (showIndia) {
+      selectState.innerHTML = `<option value="all">${tr.allIndia} (${tr.allStates})</option>`;
+      DATA.indiaStates.forEach((st) => {
+        const opt = document.createElement("option");
+        opt.value = st.id;
+        opt.textContent = st.name[state.lang];
+        if (state.selectedState === st.id) opt.selected = true;
+        selectState.appendChild(opt);
+      });
+
+      const activeStObj = DATA.indiaStates.find((s) => s.id === state.selectedState);
+      selectDistrict.innerHTML = `<option value="all">${tr.allDistricts}</option>`;
+      if (activeStObj) {
+        activeStObj.districts.forEach((d) => {
+          const opt = document.createElement("option");
+          opt.value = d;
+          opt.textContent = d;
+          if (state.selectedDistrict === d) opt.selected = true;
+          selectDistrict.appendChild(opt);
+        });
+        selectDistrict.disabled = false;
+      } else {
+        selectDistrict.disabled = true;
+      }
+
+      selectRegion.innerHTML = `<option value="all">${tr.allRegions}</option>`;
+      if (activeStObj) {
+        activeStObj.regions.forEach((r) => {
+          const opt = document.createElement("option");
+          opt.value = r;
+          opt.textContent = r;
+          if (state.selectedRegion === r) opt.selected = true;
+          selectRegion.appendChild(opt);
+        });
+        selectRegion.disabled = false;
+      } else {
+        selectRegion.disabled = true;
+      }
+
+      const parts = [tr.allIndia];
+      if (activeStObj) parts.push(activeStObj.name[state.lang]);
+      if (state.selectedDistrict !== "all") parts.push(state.selectedDistrict);
+      if (state.selectedRegion !== "all") parts.push(state.selectedRegion);
+      indiaBreadcrumb.textContent = parts.join(" → ");
+
+      stateQuickPills.innerHTML = "";
+      const allPill = document.createElement("button");
+      allPill.className = `geo-pill ${state.selectedState === "all" ? "active" : ""}`;
+      allPill.textContent = `🇮🇳 ${tr.allIndia}`;
+      allPill.onclick = () => selectIndiaState("all");
+      stateQuickPills.appendChild(allPill);
+
+      DATA.indiaStates.forEach((st) => {
+        const btn = document.createElement("button");
+        btn.className = `geo-pill ${state.selectedState === st.id ? "active" : ""}`;
+        btn.textContent = st.name[state.lang];
+        btn.onclick = () => selectIndiaState(st.id);
+        stateQuickPills.appendChild(btn);
+      });
+    }
+
+    if (showWorld) {
+      countryQuickPills.innerHTML = "";
+      const allBtn = document.createElement("button");
+      allBtn.className = `geo-pill ${state.selectedCountry === "all" ? "active" : ""}`;
+      allBtn.textContent = `🌍 ${tr.allCountries}`;
+      allBtn.onclick = () => selectWorldCountry("all");
+      countryQuickPills.appendChild(allBtn);
+
+      DATA.worldCountries.forEach((c) => {
+        const btn = document.createElement("button");
+        btn.className = `geo-pill ${state.selectedCountry === c.id ? "active" : ""}`;
+        btn.textContent = `${c.flag} ${c.name[state.lang]}`;
+        btn.onclick = () => selectWorldCountry(c.id);
+        countryQuickPills.appendChild(btn);
+      });
+    }
+  }
+
+  function selectIndiaState(stId) {
+    state.activeCategory = "india";
+    state.selectedState = stId;
+    state.selectedDistrict = "all";
+    state.selectedRegion = "all";
+    syncNavActive("india");
+    renderAll();
+  }
+
+  function selectWorldCountry(countryId) {
+    state.activeCategory = "world";
+    state.selectedCountry = countryId;
+    syncNavActive("world");
+    renderAll();
+  }
+
+  function syncNavActive(cat) {
+    document.querySelectorAll(".nav-item").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-cat") === cat);
+    });
+  }
+
+  function getFilteredArticles() {
+    let list = DATA.articles.slice();
+    const q = state.searchQuery.trim().toLowerCase();
+
+    if (q) {
+      return list.filter((a) => {
+        const hay = `${a.title.en} ${a.title.te} ${a.title.hi} ${a.summary.en} ${a.district || ""} ${a.region || ""} ${a.state || ""} ${a.country || ""}`.toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    if (state.activeCategory === "world") {
+      list = list.filter((a) => a.scope === "world");
+      if (state.selectedCountry !== "all") list = list.filter((a) => a.country === state.selectedCountry);
+    } else if (["india", "andhra", "telangana"].includes(state.activeCategory)) {
+      list = list.filter((a) => a.scope === "india");
+      if (state.selectedState !== "all") list = list.filter((a) => a.state === state.selectedState);
+      if (state.selectedDistrict !== "all") list = list.filter((a) => a.district === state.selectedDistrict);
+      if (state.selectedRegion !== "all") list = list.filter((a) => a.region === state.selectedRegion);
+    } else if (state.activeCategory === "videos") {
+      list = list.filter((a) => a.isVideo);
+    } else if (!["home", "latest"].includes(state.activeCategory)) {
+      list = list.filter((a) => a.category === state.activeCategory);
+    }
+
+    return list;
+  }
+
+  function renderNewsFeed() {
+    const tr = t();
+    let items = getFilteredArticles();
+    let fallbackNote = false;
+
+    if (items.length === 0) {
+      fallbackNote = true;
+      items = DATA.articles.filter((a) => a.scope === (state.activeCategory === "world" ? "world" : "india")).slice(0, 6);
+    }
+
+    feedHeading.textContent = tr.nav[state.activeCategory] || tr.nav.latest;
+    feedCount.textContent = items.length;
+    activeFilterLabel.textContent = state.searchQuery.trim() ? `🔍 "${state.searchQuery.trim()}"` : "";
+
+    newsGrid.innerHTML = "";
+    if (fallbackNote) {
+      const notice = document.createElement("div");
+      notice.style.cssText = "grid-column: 1 / -1; background:#fff7ed; color:#9a3412; border:1px solid #fed7aa; padding:8px 12px; border-radius:7px; font-size:0.8rem; font-weight:600;";
+      notice.textContent = tr.noStories;
+      newsGrid.appendChild(notice);
+    }
+
+    items.forEach((art) => {
+      const card = document.createElement("article");
+      card.className = "news-card";
+      card.onclick = () => openModal(art);
+
+      const locText = art.scope === "world"
+        ? (DATA.worldCountries.find((c) => c.id === art.country)?.name[state.lang] || "World")
+        : (art.district || art.tag[state.lang]);
+
+      card.innerHTML = `
+        <div class="news-thumb" style="background: linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%);">
+          <span class="thumb-badge">${art.tag[state.lang]}</span>
+          <span class="thumb-loc">${locText}</span>
+          ${art.isVideo ? '<span class="video-play">▶</span>' : ''}
+        </div>
+        <div class="news-body">
+          <h3>${art.title[state.lang]} <span class="news-time">[${art.time}]</span></h3>
+          <p class="news-summary">${art.summary[state.lang]}</p>
+        </div>
+      `;
+      newsGrid.appendChild(card);
+    });
+  }
+
+  function renderMiddleUpdates() {
+    middleUpdatesList.innerHTML = "";
+    DATA.articles.slice(0, 11).forEach((art, idx) => {
+      const li = document.createElement("li");
+      li.className = "update-item";
+      li.onclick = () => openModal(art);
+      const isLive = idx === 0 || idx === 4;
+      li.innerHTML = `
+        <span class="sq-bullet"></span>
+        <h4>${isLive ? '<span class="live-tag">● LIVE:</span>' : ""}${art.title[state.lang]}</h4>
+      `;
+      middleUpdatesList.appendChild(li);
+    });
+  }
+
+  function renderSidebarNews() {
+    sidebarNewsList.innerHTML = "";
+    DATA.articles.filter((a) => a.state === "AP" || a.state === "TG").slice(0, 5).forEach((art) => {
+      const row = document.createElement("div");
+      row.className = "mini-item";
+      row.onclick = () => openModal(art);
+      row.innerHTML = `
+        <div>
+          <h4>${art.title[state.lang]}</h4>
+          <div class="mini-sub">${art.district || art.tag[state.lang]} &bull; ${art.time}</div>
+        </div>
+      `;
+      sidebarNewsList.appendChild(row);
+    });
+  }
+
+  function renderMiniCarousel() {
+    const picks = DATA.articles.filter((a) => a.scope === "world" || a.isVideo).slice(0, MINI_COUNT);
+    const art = picks[state.miniIdx % picks.length];
+    if (!art) return;
+    miniCounter.textContent = `${(state.miniIdx % picks.length) + 1}/${picks.length}`;
+    miniCarouselBody.onclick = () => openModal(art);
+    miniCarouselBody.innerHTML = `
+      <div class="mini-card-visual" style="background: linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%);">
+        <span class="thumb-badge">${art.tag[state.lang]}</span>
+        <div style="font-size:0.78rem; font-weight:700;">🕒 ${art.time}</div>
+      </div>
+      <div style="font-size:0.86rem; font-weight:800; color:var(--primary); line-height:1.34;">${art.title[state.lang]}</div>
+    `;
+  }
+
+  function openModal(art) {
+    state.currentArticle = art;
+    const modal = document.getElementById("article-modal");
+    document.getElementById("modal-hero").style.background = `linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%)`;
+    document.getElementById("modal-tag").textContent = art.tag[state.lang];
+    document.getElementById("modal-title").textContent = art.title[state.lang];
+    const metaParts = [`🕒 ${art.time}`, "ONENEX POWER MEDIA DESK"];
+    if (art.district) metaParts.push(`📍 ${art.district}${art.region ? " (" + art.region + ")" : ""}`);
+    document.getElementById("modal-meta").textContent = metaParts.join("  •  ");
+    document.getElementById("modal-body").textContent = art.body[state.lang];
+    modal.classList.add("open");
+  }
+
+  window.shareArticle = function (platform) {
+    if (!state.currentArticle) return;
+    const text = encodeURIComponent(`${state.currentArticle.title[state.lang]} — ONENEX POWER MEDIA`);
+    const url = encodeURIComponent(DATA.social.website);
+    if (platform === "whatsapp") window.open(`https://wa.me/?text=${text}%20${url}`, "_blank");
+    if (platform === "facebook") window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, "_blank");
+    if (platform === "x") window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, "_blank");
+  };
+
+  function renderAll() {
+    updateTranslations();
+    renderGeoBars();
+    renderHeroCarousel();
+    renderNewsFeed();
+    renderMiddleUpdates();
+    renderSidebarNews();
+    renderMiniCarousel();
+  }
+
+  // Event Listeners
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.lang = btn.getAttribute("data-lang");
+      document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      renderAll();
+    });
+  });
+
+  document.getElementById("theme-toggle").addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    document.getElementById("theme-toggle").textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+  });
+
+  document.getElementById("brand-home").addEventListener("click", () => {
+    state.activeCategory = "home";
+    state.searchQuery = "";
+    searchInput.value = "";
+    syncNavActive("home");
+    renderAll();
+  });
+
+  document.querySelectorAll(".nav-item").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cat = btn.getAttribute("data-cat");
+      state.activeCategory = cat;
+      state.searchQuery = "";
+      searchInput.value = "";
+      if (cat === "andhra") {
+        state.selectedState = "AP";
+        state.selectedDistrict = "all";
+        state.selectedRegion = "all";
+      } else if (cat === "telangana") {
+        state.selectedState = "TG";
+        state.selectedDistrict = "all";
+        state.selectedRegion = "all";
+      } else if (cat === "india") {
+        state.selectedState = "all";
+        state.selectedDistrict = "all";
+        state.selectedRegion = "all";
+      }
+      syncNavActive(cat);
+      renderAll();
+    });
+  });
+
+  document.querySelectorAll("[data-quick]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cat = btn.getAttribute("data-quick");
+      state.activeCategory = cat;
+      syncNavActive(cat);
+      renderAll();
+    });
+  });
+
+  // Hero Carousel controls
+  document.getElementById("car-prev").addEventListener("click", (e) => {
+    e.stopPropagation();
+    state.heroIdx = (state.heroIdx - 1 + HERO_COUNT) % HERO_COUNT;
+    updateHeroActive();
+  });
+  document.getElementById("car-next").addEventListener("click", (e) => {
+    e.stopPropagation();
+    state.heroIdx = (state.heroIdx + 1) % HERO_COUNT;
+    updateHeroActive();
+  });
+  heroCarouselBox.addEventListener("mouseenter", () => { state.heroPaused = true; });
+  heroCarouselBox.addEventListener("mouseleave", () => { state.heroPaused = false; });
+
+  // Mini carousel controls
+  document.getElementById("mini-prev").addEventListener("click", () => {
+    state.miniIdx = (state.miniIdx - 1 + MINI_COUNT) % MINI_COUNT;
+    renderMiniCarousel();
+  });
+  document.getElementById("mini-next").addEventListener("click", () => {
+    state.miniIdx = (state.miniIdx + 1) % MINI_COUNT;
+    renderMiniCarousel();
+  });
+
+  // Quick sidebar buttons
+  document.getElementById("btn-quick-ap").addEventListener("click", () => selectIndiaState("AP"));
+  document.getElementById("btn-quick-tg").addEventListener("click", () => selectIndiaState("TG"));
+  document.getElementById("btn-quick-world").addEventListener("click", () => selectWorldCountry("all"));
+
+  selectState.addEventListener("change", (e) => selectIndiaState(e.target.value));
+  selectDistrict.addEventListener("change", (e) => {
+    state.selectedDistrict = e.target.value;
+    renderAll();
+  });
+  selectRegion.addEventListener("change", (e) => {
+    state.selectedRegion = e.target.value;
+    renderAll();
+  });
+  document.getElementById("reset-india-btn").addEventListener("click", () => selectIndiaState("all"));
+  document.getElementById("reset-world-btn").addEventListener("click", () => selectWorldCountry("all"));
+
+  searchInput.addEventListener("input", (e) => {
+    state.searchQuery = e.target.value;
+    renderAll();
+  });
+
+  document.getElementById("modal-close").addEventListener("click", () => {
+    document.getElementById("article-modal").classList.remove("open");
+  });
+  document.getElementById("article-modal").addEventListener("click", (e) => {
+    if (e.target.id === "article-modal") document.getElementById("article-modal").classList.remove("open");
+  });
+
+  renderAll();
+})();
