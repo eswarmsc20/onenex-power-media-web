@@ -1,71 +1,35 @@
 {
-  "updatedAt": "19 Dec 2026, 08:57 PM IST",
+  "updatedAt": "19 Dec 2026, 09:40 PM IST",
   "copyrightSafe": true,
-  "aiEnabled": true,
+  "aiEnabled": false,
   "tickers": {
     "en": [
-      "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
       "West Bengal Mine Tragedy: Rescue Operations Near Completion as Families Await Closure",
+      "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
       "NCPCR Proposes New Draft Guidelines for Children’s Social Media Usage",
       "Azam Khan Predicts Historic Victory for SP in Upcoming Uttar Pradesh Elections",
-      "Kharge and Gandhi Urge PM Modi to Prioritize Tribal Rights and Parliamentary Debate",
+      "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered",
       "Silver Market Update: Current Rates in Andhra Pradesh for December 19, 2026"
     ],
     "te": [
       "మహిళా కానిస్టేబుల్ ఆత్మహత్య కేసు: ఏసీపీ విజయ్ భాస్కర్ రెడ్డిపై ఎస్సీ, ఎస్టీ అట్రాసిటీ కేసు నమోదు",
       "అక్రమ అండాల దందా వెనుక కేటీఆర్ హస్తం: సీఎం రేవంత్ రెడ్డి సంచలన ఆరోపణలు",
-      "ఖైరతాబాద్ ఉప ఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్: ఎన్నికల నిర్వహణకు ఈసీకి ఆదేశాలు",
-      "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి ఖండన",
-      "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు: పోలీసుల అదుపులో డ్రైవర్",
+      "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం",
+      "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి",
+      "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు",
       "ఏపీ ఓటర్ల తుది జాబితా విడుదల: పురుషుల కంటే మహిళా ఓటర్లే ఎక్కువ"
     ],
     "hi": [
-      "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
-      "सोनिया गांधी पर एफआईआर के आदेश पर गरमाई सियासत, प्रियंका गांधी ने सरकार को घेरा",
       "पीएम मोदी का 'मार्वल' अंदाज: सोशल मीडिया पर चर्चा में 'एवेंजर्स' वाला पोस्ट",
+      "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व...",
+      "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
       "सीएम कमल योजना: आवेदन में आ रही है दिक्कत? जानें फॉर्म भरने की सही प्रक्रिया",
-      "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी की बैठक, पीएम मोदी की मौजूदगी में मंथन",
+      "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्",
       "हॉकी: पंजाब का शानदार प्रदर्शन, तेलंगाना और आंध्र प्रदेश को दी करारी शिकस्त"
     ]
   },
   "articlesByLang": {
     "en": [
-      {
-        "id": "live-en-politics-0-12522",
-        "origKey": "delhi court orders fir against sonia gandhi over a",
-        "category": "politics",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Live Law)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "en": "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
-          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship"
-        },
-        "summary": {
-          "en": "A Delhi court has mandated the registration of an FIR against Sonia Gandhi concerning claims about her voter registration status prior to acquiring citizenship. The judicial order follows a petition challenging the legality of her electoral enrollment.",
-          "te": "News brief • Reported by Live Law.",
-          "hi": "News brief • Reported by Live Law."
-        },
-        "body": {
-          "en": "A local court in Delhi has issued a formal directive to law enforcement authorities to register an FIR against senior Congress leader Sonia Gandhi. The legal action stems from allegations regarding her voter registration status during a period preceding her formal acquisition of Indian citizenship.\n\nThe petitioner in the case has argued that the inclusion of her name in the electoral rolls during the period in question violated established legal protocols. The court’s intervention marks a significant development in a long-standing controversy surrounding the political figure's documentation and eligibility.\n\nAuthorities are now expected to initiate a preliminary investigation into the claims presented before the court. The legal proceedings are being closely monitored as they touch upon sensitive questions regarding constitutional requirements for electoral participation in India.",
-          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
       {
         "id": "live-en-politics-1-44142",
         "origKey": "west bengal mine explosion live: cm adhikari says ",
@@ -74,7 +38,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: The Hindu)",
         "sourceUrl": "",
         "tag": {
@@ -103,6 +67,42 @@
         "aiTuned": true
       },
       {
+        "id": "live-en-politics-0-12522",
+        "origKey": "delhi court orders fir against sonia gandhi over a",
+        "category": "politics",
+        "scope": "india",
+        "time": "20:56",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Live Law)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "en": "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
+          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
+          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship"
+        },
+        "summary": {
+          "en": "A Delhi court has mandated the registration of an FIR against Sonia Gandhi concerning claims about her voter registration status prior to acquiring citizenship. The judicial order follows a petition challenging the legality of her electoral enrollment.",
+          "te": "News brief • Reported by Live Law.",
+          "hi": "News brief • Reported by Live Law."
+        },
+        "body": {
+          "en": "A local court in Delhi has issued a formal directive to law enforcement authorities to register an FIR against senior Congress leader Sonia Gandhi. The legal action stems from allegations regarding her voter registration status during a period preceding her formal acquisition of Indian citizenship.\n\nThe petitioner in the case has argued that the inclusion of her name in the electoral rolls during the period in question violated established legal protocols. The court’s intervention marks a significant development in a long-standing controversy surrounding the political figure's documentation and eligibility.\n\nAuthorities are now expected to initiate a preliminary investigation into the claims presented before the court. The legal proceedings are being closely monitored as they touch upon sensitive questions regarding constitutional requirements for electoral participation in India.",
+          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
         "id": "live-en-politics-2-69701",
         "origKey": "ncpcr releases draft guidelines on social media us",
         "category": "politics",
@@ -110,7 +110,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: The Hindu)",
         "sourceUrl": "",
         "tag": {
@@ -146,7 +146,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: ANI News)",
         "sourceUrl": "",
         "tag": {
@@ -175,40 +175,39 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-politics-4-73828",
-        "origKey": "mallikarjun kharge, rahul gandhi write to pm modi,",
+        "id": "live-en-politics-4-99472",
+        "origKey": "'we will hunt you': 4 jem associates arrested in p",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Deccan Herald)",
-        "sourceUrl": "",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
+        "source": "The Times of India",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXQ5ZDgyT2lFZ1ZodFdkYXEzN0w3Z1FrRlRsdUVOcmRLeFJTNUNTZ28xaF83N1lKRTUxbWtKZXdxWjdXZjRnWlR6NW9LdUQ0Zjd6R1JQRGk4R3BMMHpTT1hLSXZGUTVpM2ZidzhvOE5ROFdpSzllMHhqVlR1MndTWktDODA4ZEVxdjlHN0kyR2xja2lIN3hIbk5XcGxORUtXVFVOS3NRb2VuRVByNmlENmNpNG4wb3prb0NKYkZtS2Z1bHZMck1xMUNKVlQ4OEFkcTY1dHFEM1U4QWlZdmc?oc=5",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "Kharge and Gandhi Urge PM Modi to Prioritize Tribal Rights and Parliamentary Debate",
-          "te": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament",
-          "hi": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament"
+          "en": "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered",
+          "te": "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered",
+          "hi": "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered"
         },
         "summary": {
-          "en": "Congress leaders Mallikarjun Kharge and Rahul Gandhi have formally requested Prime Minister Modi to facilitate a parliamentary debate on tribal rights. The leaders are pushing for legislative action to address the concerns of indigenous communities.",
-          "te": "News brief • Reported by Deccan Herald.",
-          "hi": "News brief • Reported by Deccan Herald."
+          "en": "News brief • Reported by The Times of India.",
+          "te": "News brief • Reported by The Times of India.",
+          "hi": "News brief • Reported by The Times of India."
         },
         "body": {
-          "en": "Mallikarjun Kharge and Rahul Gandhi have jointly written to Prime Minister Narendra Modi, calling for an urgent discussion on tribal rights within the Parliament. The leaders highlighted the need for a dedicated debate to address the systemic challenges faced by tribal populations across the country.\n\nThe correspondence underscores the opposition's demand for greater legislative focus on the implementation of tribal welfare policies and land rights. By bringing these issues to the floor of the House, the leaders aim to force a government response on the protection of indigenous interests.\n\nThe request comes amid ongoing discussions regarding the legislative agenda for the upcoming session. Whether the government will accommodate this push for a debate remains a point of interest for political observers tracking the relationship between the ruling party and the opposition.",
-          "te": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament\n\nReported via Deccan Herald. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Mallikarjun Kharge, Rahul Gandhi write to PM Modi, push for tribal rights & SIR debate in Parliament\n\nReported via Deccan Herald. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
+        "region": "Lutyens Delhi"
       },
       {
         "id": "live-en-andhra-0-35314",
@@ -218,7 +217,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: Kotak Neo)",
         "sourceUrl": "",
         "tag": {
@@ -254,7 +253,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: The Hindu)",
         "sourceUrl": "",
         "tag": {
@@ -290,7 +289,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: The South First)",
         "sourceUrl": "",
         "tag": {
@@ -319,14 +318,14 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-andhra-3-3684",
+        "id": "live-en-andhra-3-92060",
         "origKey": "andhra pradesh seeks 81900 crore in union budget 2",
         "category": "andhra",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
         "source": "LawStreet Journal",
         "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXhFVnA0d1VMczJKeVItU1RzeFBGdGRqZlFvcUhxcy1lV2Z0dDF0eDcxUlY3MjN1Ulh0cjNVRUFSaDZ4bEx1cFB1WUJGc1dKSTdLb0JGNkUtdTZwRmdSaHB2Rl9hcmg2RWxhSGk1TXhQV3pJcDB5ZG9zUlFoX3lHNjIyWUJqOGJtak9NT3FYemt1UFY5TV94MzhDRE5QbzBLTHY5cEZSVmJyX2NfMmFNTjVjNUQ1cWo0cEx3bGpMYnpTTWRaX3c?oc=5",
         "tag": {
@@ -354,14 +353,14 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-en-telangana-0-8575",
+        "id": "live-en-telangana-0-57250",
         "origKey": "telangana open data & ai summit in hyderabad on ja",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80",
         "source": "The Hindu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYkE4eEJXNGtTN3FPd2VHWEgtV2lINk5CWkh5LWlzaEhkNTgtY1BmWkI2cXhFRXoySzdNcDl1Y1E4ZlF1Z2dhMmhhVE5UTkVrNy1aMzRiMmNsS3hPd2xKQVhQc2tlX3NqZC1kRWVpSTlxdzFVMjE5UERaNUswTjBYNEZlRFV2bTFWQnhtbGFJYmxXUXlhQ040UkRRd3Q4UzVqb1MxU1gxcHNQNXNvVzhSaTQwWW91VmNMaFFUVE1B0gHEAUFVX3lxTFBJYWNnR2dKOEdyTGlDemlqd2FlclBDN3htLUd0Vi1BRXR1bDZfbzlUbFEyYWdHNlItblloS1ZndHdPSThRZEtDWjM3UFMtckp5dkc5WkZZLUI3MXUwb1JSS2ljdTNlRzlBWG8zdmhmUWQzR2R4Wi1pWmk4STFvcnBlcFVVODl2enVMSUFBaDhMU1BONHM5Q2laZjhjNF9NNzJqWHJSc2VhUGpIZmVYRXNoY284ZEhOSE1tV3FMUGxXWGVJZWc?oc=5",
         "tag": {
@@ -389,25 +388,25 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-1-21226",
-        "origKey": "president murmu arrives in hyderabad for winter so",
+        "id": "live-en-telangana-1-25189",
+        "origKey": "sailing makes historic debut at khelo india youth ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Telangana Today",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5La0N6ZnNQZmZSaXdENnozOFY5cFlCNXdKSHVfTy1tbmh2Y0syUDdXVGVjWmVOV19naFJnd2RRaDJMT1FJVWhYdGZXdjZIVi1BUGdUMGo2aTI3VGU0SEY0amJVdHJ1bEUtbjU4R2VB?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOGFFS21tcWM3NXg5Z2xXNVpTQWFIVUZFN2VCOVF0WV8wdHdrTGtaMVlNdjdIMmF3ZmtWTG12WkN5SHM4elY1Vng0T2Z2Uzd3V1FGUzByQXZoSmpmc3o1NlczLWlJTGdxc1d3THBPU0IxTjJkZWJMam5NcWZmbGctdjExbHlYazc5WTZTMkh1Sm51NnRjTmx2VEZWSQ?oc=5",
         "tag": {
           "en": "Telangana",
           "te": "తెలంగాణ",
           "hi": "तेलंगाना"
         },
         "title": {
-          "en": "President Murmu arrives in Hyderabad for winter Southern Sojourn",
-          "te": "President Murmu arrives in Hyderabad for winter Southern Sojourn",
-          "hi": "President Murmu arrives in Hyderabad for winter Southern Sojourn"
+          "en": "Sailing makes historic debut at Khelo India Youth Games in Hyderabad",
+          "te": "Sailing makes historic debut at Khelo India Youth Games in Hyderabad",
+          "hi": "Sailing makes historic debut at Khelo India Youth Games in Hyderabad"
         },
         "summary": {
           "en": "News brief • Reported by Telangana Today.",
@@ -415,23 +414,58 @@
           "hi": "News brief • Reported by Telangana Today."
         },
         "body": {
-          "en": "President Murmu arrives in Hyderabad for winter Southern Sojourn\n\nReported via Telangana Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "President Murmu arrives in Hyderabad for winter Southern Sojourn\n\nReported via Telangana Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "President Murmu arrives in Hyderabad for winter Southern Sojourn\n\nReported via Telangana Today. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "Sailing makes historic debut at Khelo India Youth Games in Hyderabad\n\nReported via Telangana Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Sailing makes historic debut at Khelo India Youth Games in Hyderabad\n\nReported via Telangana Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Sailing makes historic debut at Khelo India Youth Games in Hyderabad\n\nReported via Telangana Today. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "TG",
         "district": "Hyderabad",
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-2-48188",
+        "id": "live-en-telangana-2-11847",
+        "origKey": "telangana hc gives green signal for khairatabad as",
+        "category": "telangana",
+        "scope": "india",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "assets/onair-banner.jpg",
+        "source": "The Siasat Daily",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVHpsb1VqdkgxcFB1Q0FBSnhNYTNlWEZjNmFSTi1vR1plNTJDUDRMSk4xVFhkdEZPNXBTcTR1TXdjUG1VWjQ0Y1VFYnhRMDVSdW9JdWVNMXR4eEdQYldIUHFzYUltMW9ZeXFOemNUM1plVG44UkdSc19Vc2EtRHRMd1lwVllxU0tVREZQemlpTnRCQ24zQmVDdDJHT0ZST01zaFHSAacBQVVfeXFMTWdUYjQzTmlJdlpQWEtMeVNJVnE2Mk1xRXpxMmkzdU10ckNwLVROM0FWajBrN2EzLUZ0cDZrQUF3em8zUmVMcUN1V3JqaTJxXzA2NEV3RnFUaVMyNndLNzlZdFRvRllKM2hIQ05Obk1MOGh5dVBvTGtWeDlnN05rMi0xdGI2MVdQVHVqY0RMQmZOZWdYOTFhaHBkTk9NYVFNZ19MNnpRbDA?oc=5",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "en": "Telangana HC gives green signal for Khairatabad Assembly by-election",
+          "te": "Telangana HC gives green signal for Khairatabad Assembly by-election",
+          "hi": "Telangana HC gives green signal for Khairatabad Assembly by-election"
+        },
+        "summary": {
+          "en": "News brief • Reported by The Siasat Daily.",
+          "te": "News brief • Reported by The Siasat Daily.",
+          "hi": "News brief • Reported by The Siasat Daily."
+        },
+        "body": {
+          "en": "Telangana HC gives green signal for Khairatabad Assembly by-election\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Telangana HC gives green signal for Khairatabad Assembly by-election\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Telangana HC gives green signal for Khairatabad Assembly by-election\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad"
+      },
+      {
+        "id": "live-en-telangana-3-72595",
         "origKey": "hyderabad oocyte case: health min says ktr must ex",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "The News Minute",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmNUN3Q1VHFXTm1VaG1DNi1lYUh5eFd4eWxkUXk4cmo3dnVhbEN2Z0s1OXdEbTVxUXZPWGpydjJBRmt4S3BveUZ0NktnX1NOTEYtZU1DdVR1VldFMkFRd3VTMG05X3J1Q055Nm9hejh4ZGZJaDdJN2dVdnMtXy16NDhIVU1fcEVNeDRVdFdzR3V6QVhuYXJJZFJZdXFub3BSZU1FM1QwT0hNUlJfX1NjUmE1VnkxcEZFb0xF?oc=5",
         "tag": {
@@ -459,82 +493,14 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-3-77079",
-        "origKey": "no fresh nipah cases in telangana, who issues stat",
-        "category": "telangana",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Siasat Daily",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWRWQTV2cS03VWVkYTJkc2RtTDA0eW5sWWdQaG1QSkphRVFkeFpiaWl5N25VSkNYOURGTUtqd2Q0QjdPVHVQUTM5bFlnLTZ4UGNZWkpIRUJuc2IxRzJrZ1ZwcGE3eC1uR05jLUIyb1REWlZRNEU2VTNQamdQZnNDN0xkdDdjb3FDQlZoWlc5d9IBlAFBVV95cUxNU1JUSnpEdDhPNmJHaG5FcXE2NERqU1ItUG5tZnh0aTBsSHBQMlZ1VGlnZ2xUS05OZ2d5TlIxUEstRVZpd05IVmlSRE03X09wZ1BEMjRsLXpVcWotZFNSX3VnUEFkYWs2THFxRjBGZndHZ1RXallsX1B1ckl4d0RTWHpjNFNOZ1o1Z1BMSFJZZ0tnd0Qw?oc=5",
-        "tag": {
-          "en": "Telangana",
-          "te": "తెలంగాణ",
-          "hi": "तेलंगाना"
-        },
-        "title": {
-          "en": "No fresh Nipah cases in Telangana, WHO issues statement",
-          "te": "No fresh Nipah cases in Telangana, WHO issues statement",
-          "hi": "No fresh Nipah cases in Telangana, WHO issues statement"
-        },
-        "summary": {
-          "en": "News brief • Reported by The Siasat Daily.",
-          "te": "News brief • Reported by The Siasat Daily.",
-          "hi": "News brief • Reported by The Siasat Daily."
-        },
-        "body": {
-          "en": "No fresh Nipah cases in Telangana, WHO issues statement\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "No fresh Nipah cases in Telangana, WHO issues statement\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "No fresh Nipah cases in Telangana, WHO issues statement\n\nReported via The Siasat Daily. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad"
-      },
-      {
-        "id": "live-en-world-0-29203",
-        "origKey": "watch: shops boarded up in paris as france prepare",
-        "category": "world",
-        "scope": "world",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Times of India",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTjJSNWtwX2duOHlnSnJ4LVZ5VlljRWE2MFhHNTdUWDhlOXhxdlUzekNtbW5kVzZQSjhZc2ViY21SYU9KNzJDNzQyc2VReURTUjlwTHJKTFJiTjVpQVdib1JBQUF1dFVRM0lkQkVZeHktM2NGbUJUNXIyS0dNeUV5UXRkOEZyUkFQSU5GY3ZGNTlpbUl4ZWZDeDJVM3NOTWZzM0hWYVhxbUlCWW5STHMtMWlDbGtOYV9EdmdCUGZvYlBENVotbVNnRlRGV3cwT3FZdFlvN19JR2J0cGp1dDRqLXlIUkh5RnRIa0N3RXBrdDV3bUZVU0FKaDEtdHRIRTU1eUVGZEdiWlcxbTE2Z2hjMA?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "en": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
-          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
-          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d"
-        },
-        "summary": {
-          "en": "News brief • Reported by The Times of India.",
-          "te": "News brief • Reported by The Times of India.",
-          "hi": "News brief • Reported by The Times of India."
-        },
-        "body": {
-          "en": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "country": "europe"
-      },
-      {
-        "id": "live-en-world-1-77246",
+        "id": "live-en-world-0-58589",
         "origKey": "‘we need justice’: families mourn nepali soldiers ",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
         "source": "Al Jazeera",
         "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUR2S08wOFp2SjF1WllUdTlqbHdsMU9zYndyYlR5SEFreXlTZUZydU1GNXhRQXNzclhGZDRPSHdna0l4TUpuUFk1TW1GdnVXUHhVeTBBbktZLVo3SDUzaUNfYjF6RktnbnQxQjNrY0otZG12T3dGN2QyeURvQlhCTGxUNXhFczVyZDJiT2hNbmQ2VU5zeXlwdlpXZTk3NGhXSFFIVEwtTGpnV3dJeXktYWJlXzVGd2vSAbwBQVVfeXFMTlRoQ3NoTXNQYnBLaGFsYThEelYwUmJsZDl1c1J4elZPdHlnRUhFM3RsVHdXdTllTTg3RnNkZ2NlUWdGOUZqLVMyMXkyY2xlUkxxYjB0c3NWdWt6aWVueXc1c3ZERFVKRWNab1NGY3p4YVVTOEozQnRDSmJsTnUzS3ZHMm9yWnhQUUtDdGhHNmJqSV9kSkhhbDZxaURfX3JqUXJrd1Z3WE5CMEhIaU1jSzR4YnhRMTVGcm4yNlo?oc=5",
         "tag": {
@@ -560,11 +526,44 @@
         "country": "israel"
       },
       {
-        "id": "live-en-world-2-13584",
+        "id": "live-en-world-1-65403",
+        "origKey": "watch: shops boarded up in paris as france prepare",
+        "category": "world",
+        "scope": "world",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
+        "source": "The Times of India",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTjJSNWtwX2duOHlnSnJ4LVZ5VlljRWE2MFhHNTdUWDhlOXhxdlUzekNtbW5kVzZQSjhZc2ViY21SYU9KNzJDNzQyc2VReURTUjlwTHJKTFJiTjVpQVdib1JBQUF1dFVRM0lkQkVZeHktM2NGbUJUNXIyS0dNeUV5UXRkOEZyUkFQSU5GY3ZGNTlpbUl4ZWZDeDJVM3NOTWZzM0hWYVhxbUlCWW5STHMtMWlDbGtOYV9EdmdCUGZvYlBENVotbVNnRlRGV3cwT3FZdFlvN19JR2J0cGp1dDRqLXlIUkh5RnRIa0N3RXBrdDV3bUZVU0FKaDEtdHRIRTU1eUVGZEdiWlcxbTE2Z2hjMA?oc=5",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "en": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
+          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
+          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d"
+        },
+        "summary": {
+          "en": "News brief • Reported by The Times of India.",
+          "te": "News brief • Reported by The Times of India.",
+          "hi": "News brief • Reported by The Times of India."
+        },
+        "body": {
+          "en": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "country": "europe"
+      },
+      {
+        "id": "live-en-world-2-78303",
         "origKey": "yemen's houthis say they targeted energy facilitie",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -593,47 +592,82 @@
         "country": "usa"
       },
       {
-        "id": "live-en-world-3-19862",
-        "origKey": "the don is done: trump empire begins to crumble",
+        "id": "live-en-world-3-17627",
+        "origKey": "live cricket score, schedule, latest news, stats &",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Times of India",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmNIZjFUWE94ZWxkSzBLWWFXTjAzc08xMExzcmdIMFVjN2pPb1RyNEtjczVibzBpMDFSTllDNUN2LXB2ZDZUYUo0ZjlnZ2dodzVKZlFtMDhYQXk3bklxQ2RmUkl0VEFodFMxV1NzZjNOOFl5V3o1VkhlU0VZSmwzaks0TUFxZHdiOV9VTEJDcEhyWTF4X3Vfa2Uzc1BZQ2FZakFMdWdBXzlScm9uZVdhOTRFcw?oc=5",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "source": "Cricbuzz",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOai10X1NiRWpEeFFaY1V5akZFOHYtOTZZSGI0R1FxZC0ycTUtUmpPckdpOEk0SEZFOS1Sc1ZzQWtNcDVyV0Z4c3JCUDlmZGpackhKVzZoU2xhRG9rSG9wR3ZxNGFOZk0zdzRMck5uaG0wOElaV3RpTkhCS2x2TkQ0Z3lyT0pzZHdpR0lZ?oc=5",
         "tag": {
           "en": "World Desk",
           "te": "ప్రపంచ వార్తలు",
           "hi": "दुनिया"
         },
         "title": {
-          "en": "The Don is done: Trump empire begins to crumble",
-          "te": "The Don is done: Trump empire begins to crumble",
-          "hi": "The Don is done: Trump empire begins to crumble"
+          "en": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos"
         },
         "summary": {
-          "en": "News brief • Reported by The Times of India.",
-          "te": "News brief • Reported by The Times of India.",
-          "hi": "News brief • Reported by The Times of India."
+          "en": "News brief • Reported by Cricbuzz.",
+          "te": "News brief • Reported by Cricbuzz.",
+          "hi": "News brief • Reported by Cricbuzz."
         },
         "body": {
-          "en": "The Don is done: Trump empire begins to crumble\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "The Don is done: Trump empire begins to crumble\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "The Don is done: Trump empire begins to crumble\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "country": "usa"
       },
       {
-        "id": "live-en-business-0-13327",
+        "id": "live-en-business-0-77034",
+        "origKey": "rbi governor calls for ‘firm and forceful’ respons",
+        "category": "business",
+        "scope": "india",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#0369a1",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
+        "source": "The Hindu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSWh2c2E1U3N5ZXpfc3VIUVhyNkxZRC0za1RXSGw3YnBIZWpwbTllTndac3NWN0FiQ1g4X2lUc2RhVG56RGZHR0owaksxLVZlaF9GYkw1ejl6YUtlVXN4ak5PSUlyd3pmN0RGZUNmYWJzblFxZllSX3AzcUU5SDc4SUhWUW5jV29JLV9UbnJwODYzY0tFRUhjZ19sNUp2c1BnZ211WXZtU0tmenNVbXF4WTlkdVAtNkpwZXFKM29VeUlEb2lUUlVwTGVTeVRTSW9adFRiY2Jtdmk3UjBCLUdrcWdsVG1yYU9HSndZUzQ3eXdfZjdlaEpxOGJtVW3SAYMCQVVfeXFMUHFBcUE5ZWdUbFpzY2pCRjVfQjhPUm1iaGRTVWU2MG5TWFFOYXhFVFdSa0djTGxyTkx1TmUyNE0wN1Jwb3dnXzBOSTZHWW5MMmJ1N0llSkN4LUx6TjdWYXlEZ243UnBxeHhUNk1TRzZFcFQ3X2pfY0FFdDQzbFBoQ3B4UGJmUkpaOW9jVTNTb3d0Vy1id1VGZ2tmWHktcXFzbnBYV05UZ3doX1QxYk1nd0swVWZETVp6ZkJQQ1QwLW9nd1RvMkJNSi1ZZmVrT1h3dHp4Tjg1QTItTGttdEJCYkwyUVJiY2hwQWVtR25PdEU2R2FuQ25TYVNGdjRFZ181M19fNA?oc=5",
+        "tag": {
+          "en": "Business",
+          "te": "బిజినెస్",
+          "hi": "बिज़नेस"
+        },
+        "title": {
+          "en": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+          "te": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+          "hi": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike"
+        },
+        "summary": {
+          "en": "News brief • Reported by The Hindu.",
+          "te": "News brief • Reported by The Hindu.",
+          "hi": "News brief • Reported by The Hindu."
+        },
+        "body": {
+          "en": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "MH",
+        "district": "Mumbai",
+        "region": "Konkan"
+      },
+      {
+        "id": "live-en-business-1-59858",
         "origKey": "essar ports wins rs 8,000-crore contract to develo",
         "category": "business",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
         "source": "Moneycontrol.com",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN2wzdUduaVZxVlNMQzJRaDRwVm95YjZfNWpoQklwWUdYTlRwcW11TzV6UC1ybDVFeXd6WWN3M0JlbmY0VkpDV2ZzRlFpcVRqdWhpOTRaa0FwdVBETU10dXltS0lOV0plOVVHY2t0YjRiZ29MS0xNUEVkMXZtdUtQVkwzS2k5SEt0Z0IzZDZsUnNocmlIcEdTUF9RNGhZZDByOGlBaTJxb2l3eWh1SlNRWXdSSlRjOS1YdThFWHZrRzVTbVVVMzhvMzZFM2pwaHhyUG5NaC14SlZSQVZxUW1tR1VBVldCZ9IB6wFBVV95cUxOZF9MWmF5UzkweXZNZFFTMmVwU1dEMWdoTGtFN19WS0xrcmlZRHp6ekpxZ1JPOWdHT2VhZUNFRFZqRTZDUHM1TWhIWU9FUHdGdFJCc0lzQ05Vd1EwOW9mZ1NsNlUwcW9ldWNwSEYyeEx3dUM3V2t6Z3hCSFFXaExoU0p2Q0VveFNQUEMtckJvUEUybURjVHo3bUJZQkFHUWNkLXF6eDRrVEx1WnYtUWNrMDhmNDNBcVdQMFRicDExUnQzTmJ3eVVwX2VrLW5lZHR2T3BMUkZPcHRtOFhzWGVzSHVneTJyYm85a2E0?oc=5",
         "tag": {
@@ -661,105 +695,35 @@
         "region": "Konkan"
       },
       {
-        "id": "live-en-business-1-6771",
-        "origKey": "second google engineer resigns publicly amid ai co",
-        "category": "business",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Hindu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHBxc253Wmh6bEt5NjJTa0psVG54aGI1TTlfczV3MFVjMGxqMElKVmJSS2VSeEVQU2E0d2hTT2FRdU9Kd1BVazFNNjJJUUtqdjlmMFJSb3lidExVZV9jS2JialFic2FfSWRVTVdlU2MtUkt5WXVJWVJEZGRnN05JVHdvZUpIVzlwX2VfV212ODlQcU1BaGJTYko3V1dJWWgtSFZHMnR6c09GM0dFQ2pVdi1VQzBFa3JqMmUyTkNR0gHEAUFVX3lxTE9jUG9YZ09kdkJTaTEyUzBMNHZTUUhKbW8yY0ppMzJJZWNuTFlUaHZORmR5Z29jTXZLbXhGTWU4bXRnQkhoU0E1MWtqTUpUVzUxUHg1T3R3MGRYa3ZqQ2NVRno3QTljaGZ4clV2SFdaZ3UwbUZaN0JweU4yYm9ia2w4WTN0YWs5dDNxN3F6d29ubjY4cjBwNTJUb2pDV0NWelM5Rm1NTWhQWC1ZN3lpVEFTZDBBTmFoWUZ0c0hQSFYzdWNNTUk?oc=5",
-        "tag": {
-          "en": "Business",
-          "te": "బిజినెస్",
-          "hi": "बिज़नेस"
-        },
-        "title": {
-          "en": "Second Google engineer resigns publicly amid AI concerns",
-          "te": "Second Google engineer resigns publicly amid AI concerns",
-          "hi": "Second Google engineer resigns publicly amid AI concerns"
-        },
-        "summary": {
-          "en": "News brief • Reported by The Hindu.",
-          "te": "News brief • Reported by The Hindu.",
-          "hi": "News brief • Reported by The Hindu."
-        },
-        "body": {
-          "en": "Second Google engineer resigns publicly amid AI concerns\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Second Google engineer resigns publicly amid AI concerns\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Second Google engineer resigns publicly amid AI concerns\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "MH",
-        "district": "Mumbai",
-        "region": "Konkan"
-      },
-      {
-        "id": "live-en-sports-0-20763",
-        "origKey": "live cricket score, schedule, latest news, stats &",
+        "id": "live-en-sports-1-15370",
+        "origKey": "shubman gill scripts history, matches quinton de k",
         "category": "sports",
         "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
-        "source": "Cricbuzz",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGFpZGlwSDA0OXN3MEVNbGkwMkd4TGEtZVlpY2ZVeXF3MDEtRUtsYkVVdWhlcVJybm5kQVVtVzA0cWdRMkRma09HUGZ6RzVzeVNWNTJMdU8zOTFfaFZ5bE5ueWt6blgxWjFUamhJdkdhQmZfQUZLTFZrN0ozeWdoaU9YWk1PZ05JN1E?oc=5",
-        "tag": {
-          "en": "Sports",
-          "te": "క్రీడలు",
-          "hi": "खेल"
-        },
-        "title": {
-          "en": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos"
-        },
-        "summary": {
-          "en": "News brief • Reported by Cricbuzz.",
-          "te": "News brief • Reported by Cricbuzz.",
-          "hi": "News brief • Reported by Cricbuzz."
-        },
-        "body": {
-          "en": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-en-sports-1-57777",
-        "origKey": "virat kohli gets a psl ‘offer’ from team owner who",
-        "category": "sports",
-        "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Indian Express",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2I5VkFmQmt6MDRjSmNubklWQ0J5MlVqMjBiV3J1TngyaUlQY2pkUk0xb0hEYWdVM0ZBa1pjVnBYMkQxSF9FekFCLXlhQngxaUtIRnNkdjlYeU5Td21hSTlldW5taGE0LXNveC0wd3RJMWFZR3d1eGN1TVRWa25ZdVNFamNGMHh4NV9HMlVveTFuREl5czlZS1o4b2U0WkFRUG9FYkdUczAwSEJKQVhiS0FGUmNSWUo5Ny1OaXVUUFpwQ0RVZjd6NlYtUlNlcFJrRzFMWtIB2wFBVV95cUxQdmVOODZ4VHp0dGNoZ3hGZzlrRlRKSU1VODNvVktzZDVjY1RkcW1BWU9UMzJVVTk4VzdQR3VyYU1ZRWZ6dC1CZjZLWHp2Z2dRYjVvcjlfbjhFWnZlbXdsajBydVl5R1ExYTRqYzBQbmExVE93eWRlaHVfWXhVa0ZTUGhCMWs4bXAzMThXeUxENTZFOU5YUE1PSXRiNjBTUlh1cGpoU3hIV3lIT19CU0pNa3R4d2tGemZBM0NTYi13MHZmaDNaZ19HV255R0F2WmVHTmxYUlF4YVRFSnc?oc=5",
+        "source": "The Times of India",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU2RiUnZVWEZtTDF5a2pRM29aSkdiNVBhTlhTNWFKM3JnM0xiYWs0SDhDRktzSnAxRXZXcUJqUHlicUtwVmtPakQ1RDkwcDJvQnlJXzVEdW0xWXVfdmJKbGpoRE9GNXhVcmtYTmVnbFp5T0JtN0R6TG5sNjZkbDlzWUtNZncwT3gtOHQyR0JuV29TdERBZ1VoX3FSSjBwdlN1Q0RHVUJOWk9iMmxuOHM0SHZzWkpLNFNLWHJuMHhvZjZEdXR2b1Z1OFBoWWM2d3NGeWxYUmJ5MVVXc3VUTmh4YWJlQXY2bWZRSzZGNU50aXZTR2g1MXQ2MFNjc1FJSXIyVlNKRVFyQjRHZw?oc=5",
         "tag": {
           "en": "Sports",
           "te": "క్రీడలు",
           "hi": "खेल"
         },
         "title": {
-          "en": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh",
-          "te": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh",
-          "hi": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh"
+          "en": "Shubman Gill scripts history, matches Quinton de Kock as fastest to 12 ODI hundreds",
+          "te": "Shubman Gill scripts history, matches Quinton de Kock as fastest to 12 ODI hundreds",
+          "hi": "Shubman Gill scripts history, matches Quinton de Kock as fastest to 12 ODI hundreds"
         },
         "summary": {
-          "en": "News brief • Reported by The Indian Express.",
-          "te": "News brief • Reported by The Indian Express.",
-          "hi": "News brief • Reported by The Indian Express."
+          "en": "News brief • Reported by The Times of India.",
+          "te": "News brief • Reported by The Times of India.",
+          "hi": "News brief • Reported by The Times of India."
         },
         "body": {
-          "en": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh\n\nReported via The Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh\n\nReported via The Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh\n\nReported via The Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "Shubman Gill scripts history, matches Quinton de Kock as fastest to 12 ODI hundreds\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Shubman Gill scripts history, matches Quinton de Kock as fastest to 12 ODI hundreds\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Shubman Gill scripts history, matches Quinton de Kock as fastest to 12 ODI hundreds\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
         "state": "DL",
         "district": "New Delhi",
@@ -775,7 +739,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: NTV Telugu)",
         "sourceUrl": "",
         "tag": {
@@ -811,7 +775,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: Eenadu)",
         "sourceUrl": "",
         "tag": {
@@ -840,112 +804,109 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-politics-2-73343",
-        "origKey": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌..",
+        "id": "live-te-politics-2-59697",
+        "origKey": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
+        "source": "V6 Velugu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZkRCbXJZRGpFclRJdEhGWDJyM1ZoejNWUnlIbGNkWUsxRTcwaXV3X3N5TzFnajVuSGdSZWdPMTdRZWlzQ2R4azl5djMyR0w1WjlwRW9IWkhnSmFOXzNYSEtJYVJrTUMxWndwOUdycW9ybVZLX3NZaV9aRnNZZ2VYb2U2RGVaVzFENTl2eVM3XzhQN0JqMlRPaDBldlJNel9fWkFQbWdjVHVwYWc2MmFGMGwwYW92MzhSWUVQOXZmQlRhMFNNN3l1aA?oc=5",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "ఖైరతాబాద్ ఉప ఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్: ఎన్నికల నిర్వహణకు ఈసీకి ఆదేశాలు",
-          "en": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..",
-          "hi": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం.."
+          "te": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం",
+          "en": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం",
+          "hi": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం"
         },
         "summary": {
-          "te": "ఖైరతాబాద్ నియోజకవర్గంలో ఉప ఎన్నిక నిర్వహణకు హైకోర్టు అనుమతి ఇచ్చింది. వెంటనే ఎన్నికల ప్రక్రియను ప్రారంభించాలని ఎన్నికల సంఘాన్ని ఆదేశించింది.",
+          "te": "తాజా వార్తా సారాంశం • మూలం: V6 Velugu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: V6 Velugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: V6 Velugu."
+        },
+        "body": {
+          "te": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం\n\nఈ అంశాన్ని V6 Velugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం\n\nఈ అంశాన్ని V6 Velugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం\n\nఈ అంశాన్ని V6 Velugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi"
+      },
+      {
+        "id": "live-te-politics-3-9622",
+        "origKey": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంప",
+        "category": "politics",
+        "scope": "india",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
+        "source": "Andhrajyothy",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmdWOGtmeThNbVBXY1lOZGNUM1RTczdCa0ZHcHpQNXRJc1VCOFMtWE5lYjAwSEZnRG1YaGZuRWxEV3VsX2hjVG00SWZ3RUdydEkzVEZTOEdGbG4tM0dtNzlURlk5cXdkNC1QMkNGNW5rWG9fYVV1Q2lPeVcyWmY4d2J4QjdmTVR1dEwweHp1T2VGaDFydndPQ213VVJKamdQc2loN1NnSUszWUVuRzN2Y2UyQzFXeEVua1htWUxiZEwydGJncHFtdHF4bmRyZFYzVUZn?oc=5",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "te": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి",
+          "en": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి",
+          "hi": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "ఖైరతాబాద్ ఉప ఎన్నికకు సంబంధించి హైకోర్టు కీలక తీర్పు వెలువరించింది. నియోజకవర్గంలో ఎన్నికల నిర్వహణకు అడ్డంకులు తొలగిస్తూ, వెంటనే ప్రక్రియను చేపట్టాలని ఎన్నికల సంఘాన్ని ఆదేశించింది. ఈ తీర్పుతో నియోజకవర్గంలో రాజకీయ కార్యకలాపాలు ఊపందుకున్నాయి.\n\nగత కొంతకాలంగా ఖైరతాబాద్ ఉప ఎన్నికపై అనిశ్చితి నెలకొంది. ఈ నేపథ్యంలో కోర్టు జోక్యం చేసుకోవడంతో ఎన్నికల నిర్వహణకు మార్గం సుగమమైంది. ఎన్నికల సంఘం త్వరలోనే షెడ్యూల్ విడుదల చేసే అవకాశం ఉందని తెలుస్తోంది.\n\nకోర్టు ఆదేశాల మేరకు ఎన్నికల సంఘం ఏర్పాట్లు మొదలుపెట్టింది. నియోజకవర్గంలో ఓటర్ల జాబితా పరిశీలన, పోలింగ్ కేంద్రాల గుర్తింపు వంటి పనులను అధికారులు వేగవంతం చేస్తున్నారు. ఎన్నికల నోటిఫికేషన్ కోసం రాజకీయ పార్టీలు వేచి చూస్తున్నాయి.",
-          "en": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ఖైరతాబాద్‌ ఉప ఎన్నికకు హైకోర్టు గ్రీన్‌ సిగ్నల్‌.. ఎన్నిక నిర్వహించాలని ఈసీకి ఆదేశం..\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ప్రశ్నిస్తే దాడులా.. ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై బీఆర్ఎస్ మూకల దాడి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
+        "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-politics-3-26413",
-        "origKey": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్",
+        "id": "live-te-politics-4-95874",
+        "origKey": "asansol coal mine blast: అసన్‌సోల్ బొగ్గు గనిలో ఘో",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
+        "image": "assets/onair-banner.jpg",
+        "source": "10TV Telugu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTVHOV9FdmZYaHZpa0RMWmVhQUM1OWVpNVNFbzdmYmNUcjJ2cm1CSVZYb0F5VnktVlN5NEtyaXVTMl9kbURSUUpmNGFPSkhhcXYzUnYyYW9RWWhCTzNwMUN0T1RsLUl5eHF3ZGJLd1FTbWUxeEJsQ3hITDhNRXFldHZGdDViYTc5eTZoV1hacXdjNF9aRGlHTWRGVUw4Z0Rtd1FZUXdwWllYVUVoRDl4YS1wSHhxY05ManFfanVHc005Zw?oc=5",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి ఖండన",
-          "en": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి",
-          "hi": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి"
+          "te": "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు",
+          "en": "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు",
+          "hi": "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు"
         },
         "summary": {
-          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై జరిగిన దాడిని సామ రామ్మోహన్ రెడ్డి తీవ్రంగా ఖండించారు. ప్రజాస్వామ్యంలో ఇలాంటి దాడులకు తావులేదని ఆయన పేర్కొన్నారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
+          "te": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: 10TV Telugu."
         },
         "body": {
-          "te": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై జరిగిన దాడిని సామ రామ్మోహన్ రెడ్డి తీవ్రంగా ఖండించారు. మీడియా సంస్థలపై దాడులు చేయడం ప్రజాస్వామ్య విలువలకే విఘాతమని ఆయన ఆవేదన వ్యక్తం చేశారు. బాధ్యులపై కఠిన చర్యలు తీసుకోవాలని డిమాండ్ చేశారు.\n\nప్రజాస్వామ్యంలో నాలుగో స్తంభమైన మీడియాకు రక్షణ కల్పించాల్సిన బాధ్యత అందరిపై ఉందని ఆయన గుర్తు చేశారు. భిన్నాభిప్రాయాలను గౌరవించడం నేర్చుకోవాలని, దాడుల ద్వారా గొంతు నొక్కాలని చూడటం సరికాదని హితవు పలికారు. ఈ ఘటనపై సమగ్ర విచారణ జరిపించాలని కోరారు.\n\nరాజకీయ నాయకులు, ప్రజా సంఘాలు ఈ దాడిని ఖండిస్తున్నాయి. మీడియా స్వేచ్ఛను కాపాడాలని పలువురు మేధావులు పిలుపునిస్తున్నారు. పోలీసులు కేసు నమోదు చేసి దాడికి పాల్పడిన వారిని గుర్తించే పనిలో నిమగ్నమయ్యారు.",
-          "en": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ఏబీఎన్ ఆంధ్రజ్యోతి కార్యాలయంపై దాడి హేయం: సామ రామ్మోహన్ రెడ్డి\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "Asansol Coal Mine Blast: అసన్‌సోల్ బొగ్గు గనిలో ఘోర ప్రమాదం.. 42కు చేరిన మృతుల సంఖ్య.. మరో 20 మంది కోసం గాలింపు\n\nఈ అంశాన్ని 10TV Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-politics-4-66582",
-        "origKey": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీస",
-        "category": "politics",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Disha daily)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు: పోలీసుల అదుపులో డ్రైవర్",
-          "en": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!",
-          "hi": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!"
-        },
-        "summary": {
-          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో దర్యాప్తు వేగవంతమైంది. ఈ కేసులో కీలక ఆధారాలు సేకరించిన పోలీసులు, డ్రైవర్‌ను అదుపులోకి తీసుకుని విచారిస్తున్నారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Disha daily.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Disha daily."
-        },
-        "body": {
-          "te": "మాజీ మంత్రి సోదరుడి హత్య కేసులో దర్యాప్తు కీలక దశకు చేరుకుంది. ఈ కేసులో ప్రధాన అనుమానితుడిగా భావిస్తున్న డ్రైవర్‌ను పోలీసులు అదుపులోకి తీసుకున్నారు. అతడిని విచారించడం ద్వారా హత్యకు గల కారణాలు, వెనుక ఉన్న వ్యక్తుల వివరాలు బయటకు వచ్చే అవకాశం ఉందని పోలీసులు భావిస్తున్నారు.\n\nఘటనా స్థలంలో సేకరించిన ఆధారాలు, ఫోన్ కాల్ డేటా విశ్లేషణ ద్వారా పోలీసులు ఈ నిర్ణయానికి వచ్చారు. హత్య జరిగిన తీరును బట్టి ఇది పక్కా ప్రణాళికతో జరిగినట్లు ప్రాథమికంగా నిర్ధారించారు. డ్రైవర్ వాంగ్మూలం కేసులో కీలక మలుపు కానుంది.\n\nఈ హత్యోదంతం స్థానికంగా సంచలనం సృష్టించింది. నిందితులను కఠినంగా శిక్షించాలని బాధితుడి అనుచరులు, కుటుంబ సభ్యులు కోరుతున్నారు. పోలీసులు పటిష్టమైన భద్రత మధ్య దర్యాప్తు కొనసాగిస్తున్నారు.",
-          "en": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!\n\nఈ అంశాన్ని Disha daily నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "మాజీ మంత్రి సోదరుడి హత్య కేసులో కీలక మలుపు.. పోలీసుల అదుపులో డ్రైవర్!\n\nఈ అంశాన్ని Disha daily నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
+        "region": "Lutyens Delhi"
       },
       {
         "id": "live-te-andhra-0-32550",
@@ -955,7 +916,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: 10TV Telugu)",
         "sourceUrl": "",
         "tag": {
@@ -991,7 +952,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
         "sourceUrl": "",
         "tag": {
@@ -1027,7 +988,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: AP7AM)",
         "sourceUrl": "",
         "tag": {
@@ -1056,14 +1017,14 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-andhra-3-4061",
+        "id": "live-te-andhra-3-70964",
         "origKey": "ఏపీపీఎస్సీ పరీక్షల నిర్వహణకు పకడ్బందీ ఏర్పాట్లు",
         "category": "andhra",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80",
         "source": "Prajasakti",
         "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPanYxbXlSWlVncDhqNEk4X0RPdGxvOEN1Q0FTRVEzaFNncHI4UFhSQnhYVGtVVmFjblFoYzl5RldSQnJqT19DNWMwUnM5MjFlVDM4VFNicmlpdHVpMldDZmdhOF83LWNtcmpxVFVNNjNXY3ExbjFFamRWZXRBT1FzUzJfdURIR05TNTk3aEszejUxSm1xUWUzaE1GN0d5eURROFptci1RLWNON1ZxLW9YUjRhMUwxdw?oc=5",
         "tag": {
@@ -1091,49 +1052,14 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-te-telangana-0-35395",
-        "origKey": "tg high court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీ",
-        "category": "telangana",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
-        "source": "Eenadu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjlrLV9pTjZPQ0l0d0dMZmJMakJFZXFzMlhhUnQ5NkJxbXEtcy13NjNhbGpVTTczVTlXUVhGTnVMWlR3S0dRYzMyek9zODdWd1F6OTdFMXlnQm9hcUs1U3JhOXFYMXhJVy1yWV9wdkRRalRIMGtnM0doMDJWR1pITzBDSlRyQWozNnREV2M2S3ZEUGNrOFoxR3VBLUdFckVENFl5LWQ4NW1QTWhqN0VPanhWZ00zVXpy0gG4AUFVX3lxTE9COWstX2lONk9DSXR3R0xmYkxqQkVlcXMyWGFSdDk2QnFtcS1zLXc2M2FsalVNNzNVOVdRWEZOdUxaVHdLR1FjMzJ6T3M4N1Z3UXo5N0UxeWdCb2FxSzVTcmE5cVgxeElXLXJZX3B2RFFqVEgwa2czR2gwMlZHWkhPMENKVHJBajM2dERXYzZLdkRQY2s4WjFHdUEtR0VyRUQ0WXktZDg1bVBNaGo3RU9qeFZnTTNVenI?oc=5",
-        "tag": {
-          "en": "Telangana",
-          "te": "తెలంగాణ",
-          "hi": "तेलंगाना"
-        },
-        "title": {
-          "te": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌",
-          "en": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌",
-          "hi": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌"
-        },
-        "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
-        },
-        "body": {
-          "te": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad"
-      },
-      {
-        "id": "live-te-telangana-1-80871",
+        "id": "live-te-telangana-0-22229",
         "origKey": "telangana: ఖైరతాబాద్ ఉపఎన్నికకు లైన్ క్లియర్.. విజ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "TV9 Telugu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbU52ZU8zUWk5VmZ0U0VQZHpqYjV5UGpmejViWGhab1pQOWJVem9iVkU5WkZSRzdFMlNybjdxQm1CTzZ3TlZnYWItLUxpX3A1LWxZX19peHAzeXYzenRfbWVmNzdLNk9QSF82RHVWc3FJdTBFQXFBOTAwOWVESElEZExOeF9uelBqOV9wVFZrVFdQamZaU0ZiZlg1M1loNjNPRW1kRHhYN1BocEUxc0pRekozVG1qWExxQzNfZlZYX0E1OWFEXzFOTmZXWnE2Zk9NWF9mUHpPRGMzWV9oX3hCQ2VrTy1NUEduNlV1aVJSeFp1UdIB9wFBVV95cUxPSl9maU1vNUhqbnc4NlRFVkR4LUVna1Jab0c1LW9fTW9LenNtUTRmTUI5dEN3SnVGZ28yVE1XV2hQZEZTZ1Q2UzRkVUlnN3FWNk0tYTFDMWV2WUFVV2RBeTNoS3k5aGpqdGVkeW1MYkpYRE1YbkN2REdfcTJHZUFCR2hxTE5KVnFDSGh0MEliWUdtczc5LVk3enpvVXRyU1VvLW1FX2pCYnpScTdkN0VQNEZ5Vm9EcW5xdU5lcG5DbldEMDVXQ1pVaG16NHZqb0ExWWlSLTZWQ2RpaE0xbGwwZ3ZVUndNV0lTcnhlcDZnenlha3lBNlJZ?oc=5",
         "tag": {
@@ -1161,14 +1087,84 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-te-telangana-3-73436",
+        "id": "live-te-telangana-1-51652",
+        "origKey": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?",
+        "category": "telangana",
+        "scope": "india",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "assets/onair-banner.jpg",
+        "source": "Andhrajyothy",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbnlUM21Tb3MzTUZ2UEN4U3dQZmJBY3BIVU1zdURtZ2Zqb0duTGNCU2dxdlJQZ1hLalV3Zzh5Tk5fVG9PX2ZHaDFlbDY4UlZ6TnpXV1hKcXh0anRSOHg2X3FmRTFWV243Um90bEhjY3dWQ3JoajNRS2VrdThSZmswb0xfWVltclExN2hMRWI2aHVRT05tR1l1azdVQ0JJc21LUDE5VEVMZEdmSnNRZkVuNkczSXAzZWlnVW1IVHRrd0dJZ2lCNTRjOHhHbEIxcUFPMzZZamZ5NXZueGRR?oc=5",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "te": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?",
+          "en": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?",
+          "hi": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
+        },
+        "body": {
+          "te": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ముఖ్య కార్యదర్శులకు నిర్ణయాధికారం ఉందా?\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad"
+      },
+      {
+        "id": "live-te-telangana-2-28767",
+        "origKey": "tg high court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీ",
+        "category": "telangana",
+        "scope": "india",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
+        "source": "Eenadu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjlrLV9pTjZPQ0l0d0dMZmJMakJFZXFzMlhhUnQ5NkJxbXEtcy13NjNhbGpVTTczVTlXUVhGTnVMWlR3S0dRYzMyek9zODdWd1F6OTdFMXlnQm9hcUs1U3JhOXFYMXhJVy1yWV9wdkRRalRIMGtnM0doMDJWR1pITzBDSlRyQWozNnREV2M2S3ZEUGNrOFoxR3VBLUdFckVENFl5LWQ4NW1QTWhqN0VPanhWZ00zVXpy0gG4AUFVX3lxTE9COWstX2lONk9DSXR3R0xmYkxqQkVlcXMyWGFSdDk2QnFtcS1zLXc2M2FsalVNNzNVOVdRWEZOdUxaVHdLR1FjMzJ6T3M4N1Z3UXo5N0UxeWdCb2FxSzVTcmE5cVgxeElXLXJZX3B2RFFqVEgwa2czR2gwMlZHWkhPMENKVHJBajM2dERXYzZLdkRQY2s4WjFHdUEtR0VyRUQ0WXktZDg1bVBNaGo3RU9qeFZnTTNVenI?oc=5",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "te": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌",
+          "en": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌",
+          "hi": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "TG High Court: ఖైరతాబాద్‌ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad"
+      },
+      {
+        "id": "live-te-telangana-3-8131",
         "origKey": "తెలంగాణ-రాయలసీమ బోర్డర్⁫లో టెన్షన్.. టెన్షన్.. తుం",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "V6 Velugu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQck41Ynd6XzZnVjlORVl0TFZ5MFlWNVAzNTlQSjIwRHVINUIwdUd4WUl0c096ZjRGOTVaRkV2WG1aQlRxbzd3dkRwQWdBYk03MVJpNlVQR1FnbDJvS0hqejcwY09CTVBURDFpU3MzUXlFN054RE83ZzFHS3pZLVBQY0dkVlhNREpHWkNfZ3h5RVM2S09FOW1OTWlPYUkxcjBCUzEtQw?oc=5",
         "tag": {
@@ -1196,80 +1192,47 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-te-world-0-52147",
-        "origKey": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్",
+        "id": "live-te-world-0-83347",
+        "origKey": "donald trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Oneindia Telugu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaF9UOWJPWU9fUUtFY3FJNzdmaDBBWXd4S0gzZU5Cc25tWWtTWFh2NXpaZHJWSl9tMU9MNE9YeXExcXZCOHBYSzVZVGJiMmZ3OW84Q2xCNU9qdGhyVkRpeVpYclV0TFE3LTEzcGpoZVhnd3A4YzFwbEE1OEdNS2NGZ0huWE9uZGdDOHNQTER3dUFNVV9McVRxTHRtV2c0ZzhXcjBMU1JTeS1QQldxcDdtSVZ2aEVSdERxbVc3aVZpTk8?oc=5",
+        "source": "Namasthe Telangana",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOFd5cnZuNTlHUThiZGJjRFljdG56N0ZqTENPSnNPbmpYXzdMV3l3WTBhNUt6SE10NjlvdFhLcE9PWHpOV3RlOENwMjA1eDFxQVIwTEdmWW5KQTRDb0dPZ2kzNlFPYnFrTEo3UlB0TVFoWEVmWWFHbkt5eWo4VENWUXNfYWpZN3JYXzhLWHFvOFc5N1RxbzBxNmhlRVk5a3NMOFhTN0ZqUlI5TG9IUHBnOThXUThJVEVEbFpGN3VfY3BDWnRiRDJXQWllR2YxZVg3bVhhT01yRUd3Y1VYUUI1NFY4dEJ5amRKSFRFQWZUeTQ2RFVm?oc=5",
         "tag": {
           "en": "World Desk",
           "te": "ప్రపంచ వార్తలు",
           "hi": "दुनिया"
         },
         "title": {
-          "te": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!",
-          "en": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!",
-          "hi": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!"
+          "te": "Donald Trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు కూడా మిగ‌ల్చం : డొనాల్డ్ ట్రంప్‌",
+          "en": "Donald Trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు కూడా మిగ‌ల్చం : డొనాల్డ్ ట్రంప్‌",
+          "hi": "Donald Trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు కూడా మిగ‌ల్చం : డొనాల్డ్ ట్రంప్‌"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu."
+          "te": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana."
         },
         "body": {
-          "te": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "పిల్లల కోసం కేంద్రం సోషల్ మీడియా రూల్స్- 13-18 ఏళ్ల మధ్య వారికి వేర్వేరుగా..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "Donald Trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు కూడా మిగ‌ల్చం : డొనాల్డ్ ట్రంప్‌\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "Donald Trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు కూడా మిగ‌ల్చం : డొనాల్డ్ ట్రంప్‌\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "Donald Trump | ఇంకో రెండు వారాల్లో ఇరాన్‌కు చ‌మురు కూడా మిగ‌ల్చం : డొనాల్డ్ ట్రంప్‌\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "country": "usa"
       },
       {
-        "id": "live-te-world-1-7468",
-        "origKey": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ",
-        "category": "world",
-        "scope": "world",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
-        "source": "Andhrajyothy",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOHNHRlFLQTMyZklsNEhOR19ybjViSmlwZkp1VW1lV21qbEw5Yk5jX1VmWEd5dGw3eDBkUUllam5qUHhGbGJ0X01uUWZ1eVhNdTBPUzg2c3lhM1k4UlBQU1FXYkUxdHlfRUNqd2lVY01SVGxIdTJ6cUotMFpYd0hvMWN3U0FUNDNISks0YjhBTDRCd3Vza05HQWd4MVh1VGN5bnBsOEVrVWlvQ3FvLWZ0Z05xLUJPWEdRc0RKcEpzQ3VaTlVVSFhTcjc3MVJoU3NkcUVDZXlTZUNxZk9oZll5VlFpSWc4Qzly?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "te": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ఆంక్షలు",
-          "en": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ఆంక్షలు",
-          "hi": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ఆంక్షలు"
-        },
-        "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
-        },
-        "body": {
-          "te": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ఆంక్షలు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ఆంక్షలు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ఇరాన్ చమురు కొనుగోలు.. 2 భారతీయ కంపెనీలపై అమెరికా ఆంక్షలు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-te-world-2-89044",
+        "id": "live-te-world-1-31993",
         "origKey": "కాంగ్రెస్‌లో ట్రంప్ పట్ల రిపబ్లికన్లకు విధేయత తగ్గ",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
         "source": "BBC",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wWkFjQ2ZLOUZCTC1vcmZYenk2MUtMQzdZeXQyaVE5dmJScjIwZ3A2OHhtejg3V3dRM0E3TkFiX1VvUXZEM2d3Nmw4anFQQ05ROUZBNzIzREVLTFRaMXfSAWNBVV95cUxPT3ZtVC1hbXM5TFhEZ0k1dldZUFJBSlM5UXlGLW5Xb21Fc1dmbFBtOHl1OEhLZ29RUnpRRVctN3MyQUdjM0pFeXlJMTZmX0d1Sms4MUJ2M0dXZENpa3FNMjI4blk?oc=5",
         "tag": {
@@ -1295,47 +1258,80 @@
         "country": "usa"
       },
       {
-        "id": "live-te-world-3-78832",
-        "origKey": "grooming gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా ",
+        "id": "live-te-world-2-58566",
+        "origKey": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు..",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Namasthe Telangana",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHhNb1h6bk5BRHBTaGpXd05fN0ZYMWV2UDRreWNpSjNySk5vRUx1azVEYXo2YllJZHNsMFV5bmxaT0J5YnBCR3VSRG5mRUw2MkNwaEpRY2gyWlBYWHBTRTY4RnZ2enRkT2w5T0VCSHB2LVJJQTM3X1I4VmVRcWFnUkt4LVpJNXJUaU5CX0hxVlB0UFdKX3BOMmRnTXBKNUJOekpjelNVQTc4Sm5QYmROZHBwWmpoNFQ4NUxxMEhWZEczQ29BTnVwRzU3M08xQQ?oc=5",
+        "source": "Andhrajyothy",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGY1d21YdWhKNFJZM3hXZjBlcEJWX0dRSUJRRHN1ZS1YRFdGTlhsUGtqNnJEMUQ4RHBKejkzeWp5MzZubXUwRkRlOE5UUm1TTmVab0F1VnlYY1dVb2E5ZHpLN1VaRGdyVUVvYzI4S29lenVWV2lSWl9rbFhuczlGQlJPZFpRZE9NeEdVaXEzU1VRREFNTzgyTWxUU3ViNnZEM2w3MUtwNzdOZUN0NWd6dmV4TGdGU241cHU3V2JRS2Nhc3U3RTBXQjdOdGFVV3lrTlV2Mi1lczFNc2Nr?oc=5",
         "tag": {
           "en": "World Desk",
           "te": "ప్రపంచ వార్తలు",
           "hi": "दुनिया"
         },
         "title": {
-          "te": "Grooming Gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా పాకిస్థానీయుల లైంగిక దాడి",
-          "en": "Grooming Gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా పాకిస్థానీయుల లైంగిక దాడి",
-          "hi": "Grooming Gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా పాకిస్థానీయుల లైంగిక దాడి"
+          "te": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు.. బ్రిటన్‌లో బాధితురాలి సంచలన వాంగ్మూలం",
+          "en": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు.. బ్రిటన్‌లో బాధితురాలి సంచలన వాంగ్మూలం",
+          "hi": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు.. బ్రిటన్‌లో బాధితురాలి సంచలన వాంగ్మూలం"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana."
+          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
         },
         "body": {
-          "te": "Grooming Gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా పాకిస్థానీయుల లైంగిక దాడి\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "Grooming Gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా పాకిస్థానీయుల లైంగిక దాడి\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "Grooming Gangs | 16 ఏండ్ల బాలికపై 100 మందికి పైగా పాకిస్థానీయుల లైంగిక దాడి\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు.. బ్రిటన్‌లో బాధితురాలి సంచలన వాంగ్మూలం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు.. బ్రిటన్‌లో బాధితురాలి సంచలన వాంగ్మూలం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "100 మందికి పైగా పాక్‌ జాతీయులు నన్ను రేప్ చేశారు.. బ్రిటన్‌లో బాధితురాలి సంచలన వాంగ్మూలం\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "country": "uk"
+      },
+      {
+        "id": "live-te-world-3-48225",
+        "origKey": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు ",
+        "category": "world",
+        "scope": "world",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42TkU3dU12QmRjVEFFOGJ3Xy15NFNZODIySXJVdHRwc1JJczF4MFplemJ2bDZKTWhycTBtSEpEUkdNeVJEWHJELVp3VWhIUWp0VWF1b2I3S2tIbno0QUHSAWNBVV95cUxON3Z0UHpUZEstR3dOclBCRnVESy1CQng1cXRkREkwQ2plVzRGOFZkRmhUeHdrNTBSNldRb3k5SG9DdTZWel9Cb1VnWmg0VFBPZmRMbUw5dGRyZzJpSjJ2bWNvUXM?oc=5",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "te": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?",
+          "en": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?",
+          "hi": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: BBC.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: BBC.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: BBC."
+        },
+        "body": {
+          "te": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ప్రపంచవ్యాప్తంగా నిరసనలు తగ్గినా, భారత్‌లో ఎందుకు పెరిగాయి? 'నిరసనల రాజధాని'గా ఎలా మారింది?\n\nఈ అంశాన్ని BBC నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "country": "usa"
       },
       {
-        "id": "live-te-business-0-84303",
+        "id": "live-te-business-0-48204",
         "origKey": "స్వల్పంగా పెరిగిన బంగారం ధరలు.. ప్రస్తుతం ఎలా ఉన్న",
         "category": "business",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
         "source": "Andhrajyothy",
         "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOHlSMUhhMFpwaDVHSTFEX2NmcnhYUHdRdnVYVlkwNVdKemVqVnJwd2JGUEhvNUR2bnNsNEt0clJQTmdwSng2QWw4cDdOSUZKNUZlVWFZT196ZnJFLUpERzJtOXdGenN1Z3BaMVR2ZlppcXE2T2dGTzZqLXBQSkR1dzFhRzdNelJIZ1dLTUdLVGs4VkR5S2FDXzdQWDNwallnMFctMDlnTTlDNVJ2cWp5R2RUOGpEcHdFT240VEplNE5mMHVLTHlaQl84Q0ZPQQ?oc=5",
         "tag": {
@@ -1363,14 +1359,14 @@
         "region": "Konkan"
       },
       {
-        "id": "live-te-business-1-99063",
+        "id": "live-te-business-1-97792",
         "origKey": "sergey brin: గూగుల్ ఏఐపై సర్గే బ్రిన్ నియంత్రణ.. ప",
         "category": "business",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80",
         "source": "Eenadu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPazZiMmJoRUk4UVg5SV9KV0MtTXRfeFVjYmxUYWJSc2RiS0lFTm00eHhtV0VscTViSFNnOTBXS1M3a1REZ1Y4ZW90NEh3bG9hS1hWbktrOE9VUDBVY2pKYVBoS2VWR0w3azd2SHVhV05FM0ZZUFkxSkZQNGhVdkpyZDVTYjRWWGg0ajFSeHRMVGYweVBoWWd0c2xUZXBUV2lnQUFUN2NfVk5LS3JNSTEtdEdBaUhIeXR6STktU1FOUHRZOGo4cG5KdGIzUDNlZ9IBzgFBVV95cUxPazZiMmJoRUk4UVg5SV9KV0MtTXRfeFVjYmxUYWJSc2RiS0lFTm00eHhtV0VscTViSFNnOTBXS1M3a1REZ1Y4ZW90NEh3bG9hS1hWbktrOE9VUDBVY2pKYVBoS2VWR0w3azd2SHVhV05FM0ZZUFkxSkZQNGhVdkpyZDVTYjRWWGg0ajFSeHRMVGYweVBoWWd0c2xUZXBUV2lnQUFUN2NfVk5LS3JNSTEtdEdBaUhIeXR6STktU1FOUHRZOGo4cG5KdGIzUDNlZw?oc=5",
         "tag": {
@@ -1398,11 +1394,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-te-sports-0-66825",
+        "id": "live-te-sports-0-13426",
         "origKey": "ind vs sl: భారత్ - శ్రీలంక జట్ల మధ్య మూడో వన్డే మ్",
         "category": "sports",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
@@ -1433,14 +1429,14 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-sports-1-89601",
+        "id": "live-te-sports-1-14800",
         "origKey": "ipl vs psl: వసీం అక్రమ్‌ వర్సెస్‌ లలిత్‌ మోదీ.. ఐప",
         "category": "sports",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
         "source": "TV9 Telugu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWZ5dkV0SmtNcUdYWVRKVW1CclRkc1pYaURJanhSZG5ydXhMNVV1SmxCdjQ5QmpoNkI0TUZyc2pLQXdSYjdVMmE5X3drSDZkZW1RZV94bmNDSjM5T09HUDlFYnZlNG1TaXZXak5wWGlHaTE5eXBpR1d6ZmN6c1pHMGE3cDliV2RyZU5ibVJmalZrUEEzdGpZWlBsNjB1NFpYc05NNGl1QV96NENnd0lBYkJTYkYyeXo2YnhXdFRscjFfSjMwWE10VDNkb19wbU3SAdQBQVVfeXFMUEJmRkdOcC1rZVNFX09mNkRHcU1iNm1uRTVPNUFCUENsLTdySTc1WmZaQ2wwbHpiS2RIcXItQ3EzaTdlaGpFR0tBeXNGZEhobUFzYXI4TS1XU1BQQ3V1d3pSalVvTmpqbXY2UTZ0bG9CalJCM21wVkhNNmg3QmVWUFFYTTRRYkZHSE16b0h4T0tISDljcXlhN3RfWUpNd0dQem8tWWJFS1NDMnpaS29tdHg5SmZGTXFRRXRWYnZCWExfZHVLUEYxSEpXOXo3VVJhTkFUNEY?oc=5",
         "tag": {
@@ -1470,78 +1466,6 @@
     ],
     "hi": [
       {
-        "id": "live-hi-politics-0-6300",
-        "origKey": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 ",
-        "category": "politics",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: India TV Hindi)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "hi": "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
-          "en": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा",
-          "te": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा"
-        },
-        "summary": {
-          "hi": "पश्चिम बंगाल की एक कोयला खदान में हुए भीषण हादसे के बाद बचाव कार्य युद्धस्तर पर जारी है। अब तक 42 मजदूरों के शव निकाले जा चुके हैं, जबकि शेष लापता लोगों की तलाश के लिए रेस्क्यू ऑपरेशन चलाया जा रहा है।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
-        },
-        "body": {
-          "hi": "पश्चिम बंगाल में कोयला खदान धंसने की दुखद घटना ने पूरे इलाके में मातम फैला दिया है। प्रशासन और एनडीआरएफ की टीमें लगातार मलबे को हटाने का काम कर रही हैं ताकि लापता लोगों तक पहुंचा जा सके। शुरुआती जांच में सुरक्षा मानकों की अनदेखी की बात सामने आ रही है, जिसकी गहन पड़ताल की जा रही है।\n\nहादसे के बाद से ही स्थानीय लोगों में भारी आक्रोश है और वे खदान प्रबंधन पर लापरवाही का आरोप लगा रहे हैं। बचाव दल के सामने सबसे बड़ी चुनौती खदान के भीतर की संकरी जगह और ऑक्सीजन की कमी है, जिसके कारण राहत कार्यों में काफी कठिनाई का सामना करना पड़ रहा है।\n\nफिलहाल राज्य सरकार ने घटना की उच्च स्तरीय जांच के आदेश दे दिए हैं। घायलों को नजदीकी अस्पतालों में भर्ती कराया गया है, जहां उनका इलाज चल रहा है। प्रशासन ने प्रभावित परिवारों को हर संभव मदद का आश्वासन दिया है और बचाव कार्य को प्राथमिकता के आधार पर पूरा करने के निर्देश दिए हैं।",
-          "en": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
-      {
-        "id": "live-hi-politics-1-26080",
-        "origKey": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश,",
-        "category": "politics",
-        "scope": "india",
-        "time": "20:56",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: BBC)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "hi": "सोनिया गांधी पर एफआईआर के आदेश पर गरमाई सियासत, प्रियंका गांधी ने सरकार को घेरा",
-          "en": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी",
-          "te": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी"
-        },
-        "summary": {
-          "hi": "कांग्रेस की पूर्व अध्यक्ष सोनिया गांधी के खिलाफ एफआईआर दर्ज करने के अदालती आदेश के बाद राजनीतिक गलियारों में हलचल तेज हो गई है। प्रियंका गांधी वाड्रा ने इस कार्रवाई को विपक्ष की आवाज दबाने की साजिश करार दिया है।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: BBC।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: BBC।"
-        },
-        "body": {
-          "hi": "सोनिया गांधी के खिलाफ कानूनी कार्रवाई के निर्देश मिलने के बाद कांग्रेस पार्टी ने इसे राजनीतिक प्रतिशोध बताया है। पार्टी नेताओं का कहना है कि केंद्र सरकार जांच एजेंसियों और कानूनी प्रक्रियाओं का इस्तेमाल कर विपक्ष को डराने का प्रयास कर रही है।\n\nप्रियंका गांधी ने सोशल मीडिया के माध्यम से अपनी प्रतिक्रिया देते हुए कहा कि ऐसी धमकियों से कांग्रेस का नेतृत्व झुकने वाला नहीं है। उन्होंने आरोप लगाया कि जनता के मुद्दों से ध्यान भटकाने के लिए सरकार इस तरह के हथकंडे अपना रही है, जो लोकतंत्र के लिए घातक हैं।\n\nदूसरी ओर, भाजपा ने इन आरोपों को सिरे से खारिज करते हुए कहा कि कानून अपना काम कर रहा है और इसमें सरकार का कोई हस्तक्षेप नहीं है। कानूनी विशेषज्ञों का मानना है कि इस मामले में अब आगे की प्रक्रिया अदालत के रुख पर निर्भर करेगी, जिससे आने वाले दिनों में राजनीतिक टकराव और बढ़ने के आसार हैं।",
-          "en": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, प्रियंका बोलीं- चुप कराने की साज़िश कामयाब नहीं होगी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
-      },
-      {
         "id": "live-hi-politics-2-85836",
         "origKey": "'avengers लौटेंगे, पर ये नहीं...', pm मोदी की 'मार",
         "category": "politics",
@@ -1549,7 +1473,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: AajTak)",
         "sourceUrl": "",
         "tag": {
@@ -1578,6 +1502,77 @@
         "aiTuned": true
       },
       {
+        "id": "live-hi-politics-1-12272",
+        "origKey": "हिमाचल में तापमान -15.4°c पहुंचा, 52 सड़कें बंद: य",
+        "category": "politics",
+        "scope": "india",
+        "time": "21:40",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "assets/onair-banner.jpg",
+        "source": "Dainik Bhaskar",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmljbXpQNUtYZHNVOXZodFhCRnBtRm03M0lCdnlOOGJTRm54YWNwN0J2OGlMTERLNExQalFkT3BSdGxKQzBIY3VQbWtUM1lSVzVOYjAtQ04tUEJZQVJrYmx6aGhXTGlUSEtBaEQyNzVNel81QUtfbVl5MnZzQ2p3R3BQdDZucTZCd1BEOGtfWHhMSWZTY3RSUV82RG90Wnp1NGlaV29EaC1xU0c5UE56OHJadEtPSVNKdU8w?oc=5",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "hi": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व...",
+          "en": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व...",
+          "te": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व..."
+        },
+        "summary": {
+          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: Dainik Bhaskar।"
+        },
+        "body": {
+          "hi": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व...\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "en": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व...\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद: यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8व...\n\nइस खबर की रिपोर्ट Dainik Bhaskar द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi"
+      },
+      {
+        "id": "live-hi-politics-0-6300",
+        "origKey": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 ",
+        "category": "politics",
+        "scope": "india",
+        "time": "20:56",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "assets/onair-banner.jpg",
+        "source": "Onenex Power Media Desk (Input: India TV Hindi)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय"
+        },
+        "title": {
+          "hi": "बंगाल कोयला खदान हादसा: 42 शव बरामद, मलबे में दबे अन्य लोगों की तलाश तेज",
+          "en": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा",
+          "te": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा"
+        },
+        "summary": {
+          "hi": "पश्चिम बंगाल की एक कोयला खदान में हुए भीषण हादसे के बाद बचाव कार्य युद्धस्तर पर जारी है। अब तक 42 मजदूरों के शव निकाले जा चुके हैं, जबकि शेष लापता लोगों की तलाश के लिए रेस्क्यू ऑपरेशन चलाया जा रहा है।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
+        },
+        "body": {
+          "hi": "पश्चिम बंगाल में कोयला खदान धंसने की दुखद घटना ने पूरे इलाके में मातम फैला दिया है। प्रशासन और एनडीआरएफ की टीमें लगातार मलबे को हटाने का काम कर रही हैं ताकि लापता लोगों तक पहुंचा जा सके। शुरुआती जांच में सुरक्षा मानकों की अनदेखी की बात सामने आ रही है, जिसकी गहन पड़ताल की जा रही है।\n\nहादसे के बाद से ही स्थानीय लोगों में भारी आक्रोश है और वे खदान प्रबंधन पर लापरवाही का आरोप लगा रहे हैं। बचाव दल के सामने सबसे बड़ी चुनौती खदान के भीतर की संकरी जगह और ऑक्सीजन की कमी है, जिसके कारण राहत कार्यों में काफी कठिनाई का सामना करना पड़ रहा है।\n\nफिलहाल राज्य सरकार ने घटना की उच्च स्तरीय जांच के आदेश दे दिए हैं। घायलों को नजदीकी अस्पतालों में भर्ती कराया गया है, जहां उनका इलाज चल रहा है। प्रशासन ने प्रभावित परिवारों को हर संभव मदद का आश्वासन दिया है और बचाव कार्य को प्राथमिकता के आधार पर पूरा करने के निर्देश दिए हैं।",
+          "en": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "बंगाल कोयला खदान हादसा: 42 मजदूरों के शव मिले, 20 की तलाश जारी, किसी चमत्कार का ही है भरोसा\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi",
+        "aiTuned": true
+      },
+      {
         "id": "live-hi-politics-3-25467",
         "origKey": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रह",
         "category": "politics",
@@ -1585,7 +1580,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: India TV Hindi)",
         "sourceUrl": "",
         "tag": {
@@ -1614,40 +1609,39 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-politics-4-31144",
-        "origKey": "दिल्ली में bjp की राष्ट्रीय कार्यकारिणी की बैठक, p",
+        "id": "live-hi-politics-4-35272",
+        "origKey": "दिल्ली में bjp की राष्ट्रीय कार्यकारिणी की बैठक मे",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: India TV Hindi)",
-        "sourceUrl": "",
+        "image": "assets/onair-banner.jpg",
+        "source": "India TV Hindi",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWlTSXd6U2NvVUlqSjNpdnhtWXM4bGxDNjRKeFJOcmcyR0Fya0poeVJjbDhCRndGemF1YzlYU2prcXROT3RRcnAxTTdXZXRTMFE3UFp4ek9WdGFHRURmcEJ6cFJaTEo2MzhIR1pHQ29OSkt3dnNrYWtLUURyQWh0aGVKZGFHVmM3bmNXUzJvOU1NOG51ZnlhRmNEN2tETmJoYjhhQnVyQ0taMXZ3cjhHMEZKQkpmRUlRVk1VTHdUTWw1MjdhYU51d25XRDVuUQ?oc=5",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "hi": "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी की बैठक, पीएम मोदी की मौजूदगी में मंथन",
-          "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता",
-          "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता"
+          "hi": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्",
+          "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्",
+          "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्"
         },
         "summary": {
-          "hi": "दिल्ली में भारतीय जनता पार्टी की राष्ट्रीय कार्यकारिणी की महत्वपूर्ण बैठक आयोजित की गई है। इस बैठक में प्रधानमंत्री नरेंद्र मोदी सहित पार्टी के शीर्ष नेतृत्व ने आगामी रणनीतियों पर चर्चा की।",
+          "hi": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
         },
         "body": {
-          "hi": "भाजपा की इस राष्ट्रीय कार्यकारिणी बैठक की अध्यक्षता नितिन नवीन कर रहे हैं। बैठक का मुख्य एजेंडा आगामी चुनावों की तैयारी और संगठन को जमीनी स्तर पर और अधिक मजबूत बनाना है। पार्टी के वरिष्ठ नेताओं ने राज्यों के प्रदर्शन की समीक्षा की और भविष्य के लिए रोडमैप तैयार किया।\n\nप्रधानमंत्री मोदी ने बैठक को संबोधित करते हुए कार्यकर्ताओं को जन-कल्याणकारी योजनाओं को जनता तक पहुंचाने का मंत्र दिया। उन्होंने पार्टी की विचारधारा और विकास के एजेंडे पर जोर देते हुए एकजुट होकर काम करने का आह्वान किया।\n\nबैठक में देश के वर्तमान राजनीतिक परिदृश्य पर भी विस्तार से चर्चा हुई। विपक्ष की चुनौतियों का सामना करने और संगठन में अनुशासन बनाए रखने के लिए कई महत्वपूर्ण निर्णय लिए गए हैं। इस बैठक को पार्टी के आगामी चुनावी अभियानों के लिए एक निर्णायक कदम माना जा रहा है।",
-          "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक, PM मोदी भी शामिल, नितिन नवीन कर रहे अध्यक्षता\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "en": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "दिल्ली में BJP की राष्ट्रीय कार्यकारिणी की बैठक में स्वीकार किए गए 10 लक्ष्य, नितिन नवीन ने दिया 4D का मंत्\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
+        "region": "Lutyens Delhi"
       },
       {
         "id": "live-hi-andhra-0-42019",
@@ -1657,7 +1651,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: Dainik Bhaskar)",
         "sourceUrl": "",
         "tag": {
@@ -1693,7 +1687,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+        "image": "assets/onair-banner.jpg",
         "source": "Onenex Power Media Desk (Input: ThePrint Hindi)",
         "sourceUrl": "",
         "tag": {
@@ -1729,7 +1723,7 @@
         "time": "20:56",
         "isVideo": false,
         "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "Onenex Power Media Desk (Input: Amar Ujala)",
         "sourceUrl": "",
         "tag": {
@@ -1758,14 +1752,14 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-telangana-0-81194",
+        "id": "live-hi-telangana-0-68987",
         "origKey": "तेलंगाना में पूर्व मंत्री और कांग्रेस नेता के भाई ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "Jansatta",
         "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2JIa3RHS09mblVQM1AwRjFiVkFoazhOMzEtVEJ3N19iMWNTTEdxNlNCdGdhMHU2X0VxdnlMeXhyMExHUDdsd2o0SEI4MHU3b1Jfck1NVTc2UWp6VTlwQy1sR1VheUdBdHNmaXNmOVFMYUltSUE0ak9RNlFNVmdLdlAxVnlOM3Y2dDZlNWV4UjZWaWdfT0ZEM1Nka0pScFIxeXgxMXVpY2phMHRadmdmNTkxcHY2Z9IBvAFBVV95cUxOTnk4cGMyV0Voa2xFSlZ2djF6TXpzVG9vbVI5WGJsSFpHMy1CR3RGNkxady1vYjU0amE1cW1rOVB2Qm4tbDRhQVUzeUpHMGF2YUxVblRVUkNsbVNCSk9tVzhPelJkcmx0VXdna3I2ekYxb3phZ1g0MnpaWDhLdjFwc2hRemhOY2UyLUVFYkJSWW1JUm1sRTV6VndGWGZpS1J5RldMV3FUa1FVOVNDTU14VEJRVE9JYmxRTXVmWA?oc=5",
         "tag": {
@@ -1793,14 +1787,14 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-hi-telangana-1-60880",
+        "id": "live-hi-telangana-1-73465",
         "origKey": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घ",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "Navbharat Live",
         "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUGxnWFY0V20zd1pXZmVDX0tEWGhKMEdMLXdfODJ6dEFFbm9oQllVZXI5NkdoTTNzTjJlT3BOdWhhSHMtbEQ3MEJaLTJTbDZuZEZGNU8tcjN5emtKa213WTFZUjI2X1dySDZ3WEhSSWhNbXFJRUFtS1lYWnUyanBlX21UeTAtQmNTdGFZMWZDVDBkMHZvdk9HRm12T2xhN1dXemY3bGcwXzVfQ3FsUkVN0gG8AUFVX3lxTE1PR3RLRXNpMFNpaG4wVF9MVHJaVGVld0R3TzQ2Ylk3SHRJZy1Yal9hM2VXWFZSU3k4WEhobWFEdHlpT1F3WjV0TUFsN0xKcWlzRTc0a1Y2WG9lLXZFbmpocjQ4cDZDVjdsbUp4eVFzWWdjOVF6bWdRRThob0Zlai15SHpDZjlTZU54bFhIeXFtS3o3UDlHeGxsRHdBUEFlNjhJSVZnYXo4dm5sVmZacURGN0NCclpwQ0lSWm9u?oc=5",
         "tag": {
@@ -1828,14 +1822,14 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-hi-telangana-2-5565",
+        "id": "live-hi-telangana-2-15752",
         "origKey": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वा",
         "category": "telangana",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "Jagran",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEhvWU9qUk5EZnF3bHhLV2lhQ2xQSEgwOV9FemNBMjdWM2stLWtJZDZHcjRRZjQ0VVAyUWZUMXMyOGNDRTZRVG1QNWp5bXB4aXNSc2VTWTN2dXhyZlNGVjdHY2o5Y3BCQTZBR2NwREktU3VuUlBXLTdkaXdqWXdhOEYzSVZrVU80akd6Z2c5OGZqdVY0REM3eUJTdEdGdXQyLUpSeXJabDBuVVZ5UTEwUUxaYzRidTktdXo1OWFpcEZXWkdrTUF3aV9faDNUcnZwQ3pjYTNn?oc=5",
         "tag": {
@@ -1863,14 +1857,14 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-hi-world-0-23890",
+        "id": "live-hi-world-0-72792",
         "origKey": "वेनेजुएला के बाद अब क्यूबा? एक्शन की तैयारी में ट्",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1000&q=80",
         "source": "AajTak",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeTFiRTB2WElKdGJicFJfR1pNTXVkZVNCTG5jVDVpMDA3UTl2QjZrNHlUMjJwVFVIa3k5SXphVFVkeHNyVFA3SGtfRV80QnBIV01zUTUyUkx6aUxCLVdwYnAydXl5enh1NndZcGdMZ19VeXhRVWxnZVZMQm1RUm5XcUJxeUtIblF2MlUxTUgxSWRKc25Ia19JNGVKbWNfQUc1dUdEMjhuSHFmSzEtLWo2ZFJmV1MwNVFWYS1uSXB0Q0VidHlOX2VzbHkwTU45cl9UYXZXMVp0ZnRZcF9KQ1E1Y3hQM1ppNTZxN1RYd2MwbFB6eGlq0gH6AUFVX3lxTFBqcjBLV2lrUndJU0ZCcUI2cnBFUE1CeXEwb29JOUxoclZnUjYzTzVpeFZkUE5TZjZBYVphQXF2RFAzRG5RVFZwMXNXM2NsejdjN1NVcmRrRmRXUGhkamN5Z0RRcmVzdV81ZjdXYkZ2eUl4RlowTHNnVEIwaVNxRC1pTjZrT1l5Ui10U1ZJY2lUSXNFUTVpeGdVQW54TnBESXJqdHB3X2NOYmVPeTRIOWxxb1V5QXF5ZzBaVkhGZTdNdk9LYWpYX3hGMkpLQzJJclFzSmktWHhqWmNRYzZpZHFud19tSWNySDVFQVJZT01UUmpFQnVtZlBDdUE?oc=5",
         "tag": {
@@ -1896,25 +1890,25 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-world-1-80151",
-        "origKey": "इसे नेतन्याहू का end game मत समझिए, आइजेनकोट की रा",
+        "id": "live-hi-world-1-88963",
+        "origKey": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमे",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
         "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmNXVGN2U0g3OFBfaWVNLUhBQ1NiVUFmem1zSjdETUNWVFFFb0huc0ZtZG1NVWY2YTB4RFpVUTJScG4tRWxXemJNTm5EMWVlSlpPZGJiTGZEZEZBQjB0QUFsTW1HNjk2dWxKcVFWNTZUdl9VRkpzazY1OTdCM1d1WEc3cDF2WFc5ZWJDUU5KR1ZKZkhETm9NU3Z6cDJvbllFT3hqa09VZGljQVBEdnRKdGRxdVFxU05OQW1Nc2pJUmZFZWtONmlEbUtuX3hnYlE?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1ZMTFgxcDVKUmdwY21jUFpONzlSRFFqbXJQMHJOdklBTzVMSVNkUnRvVVRBdXFaM3A2TTZiM19STmZvOGQxWlhrdzUwTFVTdUlMbHVLU0lrb1B3b0R4eGNpUi15LV9NRE1vc21lXzhQaWwtTkNKWEdqUGR5c05QWkxMYUNaaE1jbU52amxLOVdMa01sLUxOSERMR0xFTWQ5M3ktV1RrcE1EUkVLbTNxM05aWHAzVW5zb2o5QXd0X1hLdzFnSHdFSktfY9IB0AFBVV95cUxON2E5UUhLWFRxWEUyeHJESjRYYmN5U1NFSEgybllYc1ZsUURWN3pHcHdqNE8tU3pTZ0N5TjZVbFZqUWpvX0J4aDF4WE9zSzJtMGJMTF9acUV5N0s1LTIyekZnTkJWdGVyZkZpUnk4XzZFbjM2cDkyVlhMWVk4bXVJdEJGQ3k1SzVLakYyWDFNSUloNllhZDc3TUU2bDlhVnZZN0NhWWs0Vml6b2t0R2k4VlNBalZONG5SN0pmRkd5XzdrdF84WllRZU5MSGtnV0dz?oc=5",
         "tag": {
           "en": "World Desk",
           "te": "ప్రపంచ వార్తలు",
           "hi": "दुनिया"
         },
         "title": {
-          "hi": "इसे नेतन्याहू का End Game मत समझिए, आइजेनकोट की राह इतनी भी आसान नहीं",
-          "en": "इसे नेतन्याहू का End Game मत समझिए, आइजेनकोट की राह इतनी भी आसान नहीं",
-          "te": "इसे नेतन्याहू का End Game मत समझिए, आइजेनकोट की राह इतनी भी आसान नहीं"
+          "hi": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल",
+          "en": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल",
+          "te": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल"
         },
         "summary": {
           "hi": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।",
@@ -1922,54 +1916,54 @@
           "te": "ताज़ा समाचार संक्षेप • स्रोत: AajTak।"
         },
         "body": {
-          "hi": "इसे नेतन्याहू का End Game मत समझिए, आइजेनकोट की राह इतनी भी आसान नहीं\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "en": "इसे नेतन्याहू का End Game मत समझिए, आइजेनकोट की राह इतनी भी आसान नहीं\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "इसे नेतन्याहू का End Game मत समझिए, आइजेनकोट की राह इतनी भी आसान नहीं\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "en": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल\n\nइस खबर की रिपोर्ट AajTak द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "country": "usa"
       },
       {
-        "id": "live-hi-world-2-21480",
-        "origKey": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वा",
+        "id": "live-hi-world-2-38879",
+        "origKey": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनको",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZaWpUQjFQOFA4Q0l2WGt6eVV6bTZOSDluRjBEbDhjblhFZUhTNGM2dVlldzVFT2RYdzhDa0VLS0VpakZQS1ctTjkyLUVyRUdZS3RPakw1aw?oc=5",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Jagran",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYkxvTDlRTVJYZ09Edm43ZHFKdW5XNTBScEVLbER0eGhfdWRqZlo4RVY2VlNVeWhpLXhNRjB6MThXQmdjalM0NW5uSWNWWDZSQ3ZtXzhYaW1FUlp6RU9kbnZ6VEtaMlh2ek1EcDBPY3RPY09rMHlNSGNmbDQ5Y1V1ajhWNjQyMUlUZEFGd05UbXJrVjQ2NE9GV19PZUFUNnprTU5kM0JORWNQX0Z6akpfSTEzRkdNOVVCUHpiUjFybjZ6cXpPbGc?oc=5",
         "tag": {
           "en": "World Desk",
           "te": "ప్రపంచ వార్తలు",
           "hi": "दुनिया"
         },
         "title": {
-          "hi": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वां शतक, कोहली की भी हाफ़ सेंचुरी",
-          "en": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वां शतक, कोहली की भी हाफ़ सेंचुरी",
-          "te": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वां शतक, कोहली की भी हाफ़ सेंचुरी"
+          "hi": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध",
+          "en": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध",
+          "te": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: BBC।",
-          "en": "ताज़ा समाचार संक्षेप • स्रोत: BBC।",
-          "te": "ताज़ा समाचार संक्षेप • स्रोत: BBC।"
+          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।",
+          "en": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।",
+          "te": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।"
         },
         "body": {
-          "hi": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वां शतक, कोहली की भी हाफ़ सेंचुरी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "en": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वां शतक, कोहली की भी हाफ़ सेंचुरी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "श्रीलंका के ख़िलाफ़ गिल ने जड़ा वनडे करियर का 12वां शतक, कोहली की भी हाफ़ सेंचुरी\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "en": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "country": "usa"
       },
       {
-        "id": "live-hi-world-3-35977",
+        "id": "live-hi-world-3-95544",
         "origKey": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फ",
         "category": "world",
         "scope": "world",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
         "source": "BBC",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BS04yZ0pOY2lOVllrb0RKRlU1b1A2U2lGTU9SYWlFV3lGbi1KVjRzejVranpVbzZITEp3c2lfbU9iMG5mVmticldpLVBobjRVa0ZmWGt3ZHd3Z19Z0gFiQVVfeXFMT3I5elhmZWU1TGZyeXZvU2hkOU4zMHlwRm5LOV9lU2NPWWJOVWZfcDRuOHFzWVlZTzdJVFAzcjNYM2FLSHJqRkp2amlEd01UVU1DSHVUUnJPM3NDUFV3VVlXZEE?oc=5",
         "tag": {
@@ -1995,14 +1989,14 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-business-0-50937",
+        "id": "live-hi-business-0-41614",
         "origKey": "maharashtra gold silver rate: सोने-चांदी की कीमतों",
         "category": "business",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
         "source": "Navbharat Live",
         "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGZETkV5Qm8ydm5UYXdtOHI4eklwZjZ1NEg4NndnNXAxYkZoZFZJdGRBMUZlQmI2ZTNaX0hiVGF6QkhpV2xqYTBQa2NPWFVZMTk2VENraVphT1dzdW5ka01KMzEwV0dScDAzbFVlb1gwTlNEUl9lUXJQWU1NQWJiTTRZcV91eE02V3VhVHZsQVYzRkZadWQya04wOFpfYUFJSWpRS2ZZUUJoWkNZOEt5RkNn0gG_AUFVX3lxTE5ZWDFZdlJZMjY0NmltazlZYnNqampPWUZTemZsdFNpbGNRVVptd0ZCVUw3d0xmNFJNN0hzQUxTNmVxaldkdW5SaThBYXVWT085TmEySXdNb2ZDbi1hZGFNNzJkQ056NEhwN1hvdl96cy1xVndJSnZCQ0tQbVBmOU9HS09nWWswQ2hwRlRZWm5Va1dVbU5PMlhjMHRSNUtoWk9fakk2NmRvdklKM3RWSHZKMWRJN2oza0Rva1E1Wi04?oc=5",
         "tag": {
@@ -2030,14 +2024,14 @@
         "region": "Konkan"
       },
       {
-        "id": "live-hi-business-1-25789",
+        "id": "live-hi-business-1-56586",
         "origKey": "सोने की 65 टन सिल्लियां: ट्रंप की 'आर्थिक नाकाबंदी",
         "category": "business",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
         "source": "BBC",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZR1NGeTU1SU15cmtEZ2tWWnJBNmxDWl9JQW9QSFdrYmc5UHpZaHBiR2hVV1B2bG1TVU12enFmOG9YUU90enRzZTdJc0cwTFRaTnN0Z3kydWx6THJq0gFiQVVfeXFMTjFOOVF5XzYxdl9vOGJQVl9QWjVZN04yWWZaVFRWQ29jQVJ6azRmQ1BnUTZKTFNYZ3ItcXRiejd4UlZsUFlVWHBTZ3hzMnFoNXd5NFRJUFVqQzlDRWRpOUVKd0E?oc=5",
         "tag": {
@@ -2065,14 +2059,14 @@
         "region": "Konkan"
       },
       {
-        "id": "live-hi-sports-0-92026",
+        "id": "live-hi-sports-0-38116",
         "origKey": "ind vs sri: india vs sri lanka, 3rd odi, 19 dec 20",
         "category": "sports",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
         "source": "BCCI",
         "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelZ0QnpDeDFRT1hFWF9PNXphRHFiQzVaUGg2S0N0SnBMNGs3LUdVTVY4Q09DZGszQVBmMmxhUDBPUmo3ZU5aSkxKeVV1T2t5RW9ZbE8tUFZWcGo4ak5FRXRFWGxQMHZ5bURTNkw2UnJXNjlxMjFKZUFLd1hQd09UZEladE1jdw?oc=5",
         "tag": {
@@ -2100,11 +2094,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-sports-1-24267",
-        "origKey": "ind vs sl 3rd odi live score: गिल-कोहली कर रहे हैं",
+        "id": "live-hi-sports-1-44294",
+        "origKey": "ind vs sl 3rd odi highlights: कोहली-गिल ने खेली शत",
         "category": "sports",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:40",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
@@ -2116,9 +2110,9 @@
           "hi": "खेल"
         },
         "title": {
-          "hi": "IND vs SL 3rd ODI Live Score: गिल-कोहली कर रहे हैं आक्रामक बल्लेबाजी, टीम इंडिया ने सीरीज जीत की तरफ बढ़ाए",
-          "en": "IND vs SL 3rd ODI Live Score: गिल-कोहली कर रहे हैं आक्रामक बल्लेबाजी, टीम इंडिया ने सीरीज जीत की तरफ बढ़ाए",
-          "te": "IND vs SL 3rd ODI Live Score: गिल-कोहली कर रहे हैं आक्रामक बल्लेबाजी, टीम इंडिया ने सीरीज जीत की तरफ बढ़ाए"
+          "hi": "IND vs SL 3rd ODI Highlights: कोहली-गिल ने खेली शतकीय पारी, टीम इंडिया ने सीरीज को 2-1 से किया अपने नाम",
+          "en": "IND vs SL 3rd ODI Highlights: कोहली-गिल ने खेली शतकीय पारी, टीम इंडिया ने सीरीज को 2-1 से किया अपने नाम",
+          "te": "IND vs SL 3rd ODI Highlights: कोहली-गिल ने खेली शतकीय पारी, टीम इंडिया ने सीरीज को 2-1 से किया अपने नाम"
         },
         "summary": {
           "hi": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।",
@@ -2126,9 +2120,9 @@
           "te": "ताज़ा समाचार संक्षेप • स्रोत: India TV Hindi।"
         },
         "body": {
-          "hi": "IND vs SL 3rd ODI Live Score: गिल-कोहली कर रहे हैं आक्रामक बल्लेबाजी, टीम इंडिया ने सीरीज जीत की तरफ बढ़ाए\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "en": "IND vs SL 3rd ODI Live Score: गिल-कोहली कर रहे हैं आक्रामक बल्लेबाजी, टीम इंडिया ने सीरीज जीत की तरफ बढ़ाए\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
-          "te": "IND vs SL 3rd ODI Live Score: गिल-कोहली कर रहे हैं आक्रामक बल्लेबाजी, टीम इंडिया ने सीरीज जीत की तरफ बढ़ाए\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+          "hi": "IND vs SL 3rd ODI Highlights: कोहली-गिल ने खेली शतकीय पारी, टीम इंडिया ने सीरीज को 2-1 से किया अपने नाम\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "en": "IND vs SL 3rd ODI Highlights: कोहली-गिल ने खेली शतकीय पारी, टीम इंडिया ने सीरीज को 2-1 से किया अपने नाम\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "te": "IND vs SL 3rd ODI Highlights: कोहली-गिल ने खेली शतकीय पारी, टीम इंडिया ने सीरीज को 2-1 से किया अपने नाम\n\nइस खबर की रिपोर्ट India TV Hindi द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "DL",
         "district": "New Delhi",

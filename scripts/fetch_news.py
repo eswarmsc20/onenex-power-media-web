@@ -21,16 +21,16 @@ IST = timezone(timedelta(hours=5, minutes=30))
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_FILE = os.path.join(ROOT_DIR, "news-live.json")
 
-# 100% Royalty-Free Topic-Matched Editorial Photo Library (Unsplash Commercial-Safe License)
+# 100% Royalty-Free Topic-Matched Editorial Photos (NO random tourist monuments!)
+# When no specific topic matches, falls back to Onenex's own studio visual (assets/onair-banner.jpg)
 TOPIC_PHOTOS = {
     "court": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
-    "parliament": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+    "police": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
     "politics": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
     "finance": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
     "gold": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
     "tech": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80",
     "infrastructure": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
-    "police": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
     "cricket": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
     "sports": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
     "diplomacy": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -42,20 +42,20 @@ TOPIC_PHOTOS = {
     "temple": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
     "cinema": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80",
     "weather": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1000&q=80",
-    "city": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1000&q=80"
+    "studio": "assets/onair-banner.jpg"
 }
 
 TOPIC_KEYWORDS = [
-    ("court", ["court", "judge", "fir", "bail", "supreme", "high court", "legal", "కోర్టు", "న్యాయస్థానం", "బెయిల్", "कोर्ट", "जमानत", "अदालत"]),
+    ("police", ["police", "constable", "acp", "dgp", "arrest", "fir", "scam", "fraud", "crime", "murder", "suicide", "remand", "raid", "explosion", "case", "కానిస్టేబుల్", "ఏసీపీ", "పోలీస్", "పోలీసు", "అరెస్ట్", "కేసు", "ఆత్మహత్య", "రిమాండ్", "హత్య", "నేరం", "దాడి", "విచారణ", "దర్యాప్తు", "అట్రాసిటీ", "पुलिस", "गिरफ्तार", "केस", "हत्या", "जांच", "हमला", "धमाका"]),
+    ("court", ["court", "judge", "bail", "supreme", "high court", "legal", "verdict", "కోర్టు", "న్యాయస్థానం", "బెయిల్", "తీర్పు", "कोर्ट", "जमानत", "अदालत", "सुप्रीम"]),
     ("gold", ["gold", "silver", "bullion", "బంగారం", "వెండి", "सोना", "चांदी"]),
     ("finance", ["stock", "sensex", "nifty", "budget", "tax", "bank", "rbi", "rupee", "economy", "crore", "బడ్జెట్", "బ్యాంక్", "రూపాయి", "స్టాక్", "बजट", "बैंक", "शेयर", "रुपया"]),
     ("cricket", ["cricket", "ipl", "bcci", "wicket", "odi", "t20", "test match", "క్రికెట్", "ఐపీఎల్", "మ్యాచ్", "क्रिकेट", "मैच", "विकेट"]),
-    ("police", ["police", "arrest", "scam", "fraud", "crime", "murder", "explosion", "raid", "అరెస్ట్", "పోలీస్", "దాడి", "నేరం", "पुलिस", "गिरफ्तार", "हमला", "धमाका"]),
     ("tech", ["ai ", "tech", "data", "cyber", "semiconductor", "startup", "isro", "space", "digital", "ఏఐ", "టెక్", "డిజిటల్", "సైబర్", "एआई", "टेक", "डिजिटल", "इसरो"]),
-    ("infrastructure", ["highway", "metro", "rail", "train", "airport", "project", "bridge", "port", "రైలు", "మెట్రో", "హైవే", "ప్రాజెక్ట్", "రోడ్డు", "रेल", "मेट्रो", "हाईवे", "एयरपोर्ट"]),
+    ("infrastructure", ["highway", "metro", "rail", "train", "airport", "bridge", "port", "రైలు", "మెట్రో", "హైవే", "రోడ్డు", "रेल", "मेट्रो", "हाईवे", "एयरपोर्ट"]),
     ("education", ["exam", "school", "college", "student", "university", "ssc", "upsc", "విద్యార్థి", "పరీక్ష", "స్కూల్", "కాలేజీ", "छात्र", "परीक्षा", "स्कूल"]),
-    ("health", ["hospital", "doctor", "health", "vaccine", "medical", "ఆసుపత్రి", "వైద్య", "ఆరోగ్య", "అనారోగ్యం", "अस्पताल", "डॉक्टर", "स्वास्थ्य"]),
-    ("agriculture", ["farmer", "crop", "irrigation", "polavaram", "dam", "రైతు", "పంట", "పోలవరం", "ప్రాజెక్టు", "किसान", "फसल", "सिंचाई"]),
+    ("health", ["hospital", "doctor", "health", "vaccine", "medical", "ఆసుపత్రి", "వైద్య", "ఆరోగ్య", "अस्पताल", "डॉक्टर", "स्वास्थ्य"]),
+    ("agriculture", ["farmer", "crop", "irrigation", "polavaram", "dam", "రైతు", "పంట", "పోలవరం", "किसान", "फसल", "सिंचाई"]),
     ("energy", ["solar", "power", "electricity", "oil", "petrol", "diesel", "విద్యుత్", "సోలార్", "పెట్రోల్", "बिजली", "सोलर", "पेट्रोल"]),
     ("temple", ["temple", "tirumala", "tirupati", "ayodhya", "festival", "తిరుమల", "ఆలయం", "ఉత్సవం", "मंदिर", "अयोध्या", "तिरुपति"]),
     ("defense", ["army", "navy", "air force", "border", "missile", "defense", "సైన్యం", "రక్షణ", "సరిహద్దు", "सेना", "रक्षा", "सीमा"]),
@@ -65,9 +65,9 @@ TOPIC_KEYWORDS = [
 ]
 
 ROYALTY_FREE_PHOTOS = {
-    "politics": [TOPIC_PHOTOS["parliament"], TOPIC_PHOTOS["politics"]],
-    "andhra": [TOPIC_PHOTOS["city"], TOPIC_PHOTOS["infrastructure"]],
-    "telangana": [TOPIC_PHOTOS["city"], TOPIC_PHOTOS["tech"]],
+    "politics": [TOPIC_PHOTOS["studio"]],
+    "andhra": [TOPIC_PHOTOS["studio"]],
+    "telangana": [TOPIC_PHOTOS["studio"]],
     "world": [TOPIC_PHOTOS["diplomacy"]],
     "business": [TOPIC_PHOTOS["finance"]],
     "sports": [TOPIC_PHOTOS["cricket"], TOPIC_PHOTOS["sports"]]
@@ -268,9 +268,11 @@ def fetch_rss_for_lang(lang: str, cache: dict):
                     continue
                 seen.add(orig_key)
 
-                # Reuse cached AI-tuned story if already processed
+                # Reuse cached AI-tuned story if already processed, always refresh photo match
                 if (lang, orig_key) in cache:
-                    results.append(cache[(lang, orig_key)])
+                    cached_art = cache[(lang, orig_key)]
+                    cached_art["image"] = pick_safe_photo(src["category"], len(results), cached_art["title"].get(lang, title))
+                    results.append(cached_art)
                     continue
 
                 source_label = pub_source or src["name"]
