@@ -434,13 +434,15 @@ body.dark .brand-name .blue { color: #60a5fa; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 6px;
 }
 .nav-links {
   display: flex;
   align-items: center;
   overflow-x: auto;
   scrollbar-width: none;
+  flex: 1;
+  min-width: 0;
 }
 .nav-links::-webkit-scrollbar { display: none; }
 .nav-item {
@@ -448,9 +450,9 @@ body.dark .brand-name .blue { color: #60a5fa; }
   background: transparent;
   color: #e2e8f0;
   font-family: inherit;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  padding: 11px 13px;
+  padding: 11px 10px;
   cursor: pointer;
   white-space: nowrap;
   border-bottom: 3px solid transparent;
@@ -547,8 +549,8 @@ body.lang-te .more-item {
   border: none;
   background: transparent;
   color: #fff;
-  font-size: 0.82rem;
-  width: 170px;
+  font-size: 0.8rem;
+  width: 140px;
   outline: none;
 }
 .nav-search input::placeholder { color: #cbd5e1; }
