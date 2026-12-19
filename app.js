@@ -411,10 +411,21 @@
     document.getElementById("modal-hero").style.background = `linear-gradient(135deg, ${art.accent} 0%, #0f172a 100%)`;
     document.getElementById("modal-tag").textContent = art.tag[state.lang];
     document.getElementById("modal-title").textContent = art.title[state.lang];
-    const metaParts = [`🕒 ${art.time}`, "ONENEX POWER MEDIA DESK"];
+    const metaParts = [`🕒 ${art.time}`, art.source ? `Source: ${art.source}` : "ONENEX POWER MEDIA DESK"];
     if (art.district) metaParts.push(`📍 ${art.district}${art.region ? " (" + art.region + ")" : ""}`);
     document.getElementById("modal-meta").textContent = metaParts.join("  •  ");
-    document.getElementById("modal-body").textContent = art.body[state.lang];
+    const bodyEl = document.getElementById("modal-body");
+    bodyEl.textContent = art.body[state.lang];
+    if (art.sourceUrl) {
+      const refLink = document.createElement("a");
+      refLink.href = art.sourceUrl;
+      refLink.target = "_blank";
+      refLink.rel = "noopener";
+      refLink.textContent = "  Read original source ↗";
+      refLink.style.cssText = "display:inline-block; margin-top:8px; color:var(--primary); font-weight:700; text-decoration:underline;";
+      bodyEl.appendChild(document.createElement("br"));
+      bodyEl.appendChild(refLink);
+    }
     modal.classList.add("open");
   }
 
@@ -562,5 +573,30 @@
     if (e.target.id === "article-modal") document.getElementById("article-modal").classList.remove("open");
   });
 
+  // Load auto-updated live RSS/AI news feed if available
+  async function loadLiveNewsFeed() {
+    try {
+      const resp = await fetch(`./news-live.json?t=${Date.now()}`);
+      if (!resp.ok) return;
+      const live = await resp.json();
+      if (Array.isArray(live.articles) && live.articles.length > 0) {
+        DATA.articles = [...live.articles, ...DATA.articles];
+        if (live.tickers && live.tickers.en && live.tickers.en.length > 0) {
+          DATA.tickers.en = [...live.tickers.en, ...DATA.tickers.en];
+          DATA.tickers.te = [...(live.tickers.te || live.tickers.en), ...DATA.tickers.te];
+          DATA.tickers.hi = [...(live.tickers.hi || live.tickers.en), ...DATA.tickers.hi];
+        }
+        if (live.updatedAt) {
+          const dateEl = document.getElementById("live-date");
+          if (dateEl) dateEl.textContent = `🟢 Auto-Updated: ${live.updatedAt}`;
+        }
+        renderAll();
+      }
+    } catch (e) {
+      // Gracefully keep built-in curated stories when opened offline via file://
+    }
+  }
+
   renderAll();
+  loadLiveNewsFeed();
 })();
