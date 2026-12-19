@@ -506,6 +506,23 @@
   heroCarouselBox.addEventListener("mouseenter", () => { state.heroPaused = true; });
   heroCarouselBox.addEventListener("mouseleave", () => { state.heroPaused = false; });
 
+  // Touch swipe support on mobile for 10-slide hero carousel
+  let touchStartX = 0;
+  heroCarouselBox.addEventListener("touchstart", (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+    state.heroPaused = true;
+  }, { passive: true });
+  heroCarouselBox.addEventListener("touchend", (e) => {
+    const diff = e.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(diff) > 40) {
+      state.heroIdx = diff < 0
+        ? (state.heroIdx + 1) % HERO_COUNT
+        : (state.heroIdx - 1 + HERO_COUNT) % HERO_COUNT;
+      updateHeroActive();
+    }
+    setTimeout(() => { state.heroPaused = false; }, 2500);
+  }, { passive: true });
+
   // Mini carousel controls
   document.getElementById("mini-prev").addEventListener("click", () => {
     state.miniIdx = (state.miniIdx - 1 + MINI_COUNT) % MINI_COUNT;
