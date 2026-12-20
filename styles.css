@@ -297,7 +297,7 @@ body.dark .sidebar-ad-box {
   color: #f1f5f9;
   font-weight: 600;
   padding-left: 100%;
-  animation: tickerScroll 42s linear infinite;
+  animation: tickerScroll 95s linear infinite;
 }
 .ticker-viewport:hover .ticker-text {
   animation-play-state: paused;
