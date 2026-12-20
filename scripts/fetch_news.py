@@ -99,8 +99,8 @@ RSS_BY_LANG = {
         {"name": "खेल", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=hi&gl=IN&ceid=IN:hi", "category": "sports", "scope": "india", "accent": "#7c3aed", "limit": 2}
     ],
     "or": [
-        {"name": "News18 Odia", "url": "https://odia.news18.com/commonfeeds/v1/odi/rss/odisha.xml", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#0f766e", "limit": 10},
-        {"name": "OdishaTV Khabar", "url": "https://otvkhabar.in/feed", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#ea580c", "limit": 10}
+        {"name": "News18 Odia", "url": "https://odia.news18.com/commonfeeds/v1/odi/rss/odisha.xml", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#0f766e", "limit": 12},
+        {"name": "OdishaTV Khabar", "url": "https://otvkhabar.in/feed", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#ea580c", "limit": 15}
     ]
 }
 
@@ -262,7 +262,7 @@ def fetch_rss_for_lang(lang: str, cache: dict):
         try:
             req = urllib.request.Request(
                 src["url"],
-                headers={"User-Agent": "OnenexPowerMediaBot/1.0 (+https://onenexpowermedia.com)"}
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
             )
             with urllib.request.urlopen(req, timeout=12) as resp:
                 xml_data = resp.read()
