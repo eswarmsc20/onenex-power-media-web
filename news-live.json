@@ -1,23 +1,23 @@
 {
-  "updatedAt": "20 Dec 2026, 10:44 PM IST",
+  "updatedAt": "20 Dec 2026, 10:52 PM IST",
   "copyrightSafe": true,
-  "aiEnabled": true,
+  "aiEnabled": false,
   "tickers": {
     "en": [
-      "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet",
       "Families prepare for worst as India coal mine rescue enters final phase",
       "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
-      "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
       "2 Nihang Sikhs Injured In Bloody Clash In Punjab's Sangrur, Politics Erupts Over 'Drug Link'",
+      "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families",
+      "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session",
       "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26"
     ],
     "te": [
       "తిరుమలలో వైభవంగా..వైకుంఠ ఏకాదశి స్వర్ణరథోత్సవం",
-      "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
+      "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!",
       "అహోబిలంలో వైకుంఠ ద్వార దర్శనం.. పోటెత్తిన భక్తులు",
       "ఫెర్టిలిటీ సెంటర్ల మోసాలకు చెక్.. ప్రత్యేక కంట్రోల్ రూమ్ ఏర్పాటు",
       "Sabarimala Rush : శబరిమలలో భక్తుల రద్దీ.. దర్శనానికి 10 గంటల నిరీక్షణ!",
-      "అమెరికా, యూరప్‌కు అమరావతి నుంచి క్వాంటం ఎగుమతులు.. ఇక ఐటీ రంగంలో ఏపీకి తిరుగులేదు."
+      "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు"
     ],
     "hi": [
       "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी",
@@ -28,61 +28,22 @@
       "आंध्र प्रदेश के मुख्यमंत्री और जगन ने वैकुंठ एकादशी पर तेलुगु लोगों को शुभकामनाएं दीं"
     ],
     "or": [
-      "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali",
-      "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी",
-      "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट",
-      "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय",
-      "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ",
-      "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग..."
+      "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି",
+      "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ",
+      "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି",
+      "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର",
+      "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍",
+      "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV"
     ]
   },
   "articlesByLang": {
     "en": [
       {
-        "id": "live-en-politics-0-46778",
-        "origKey": "new trade markets, women's quota, 25-year roadmap:",
-        "category": "politics",
-        "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "source": "The Times of India",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYUNUZnU1VUlEamFERTZHX3doc2dqTXowWUlXUjZPQURSRTJPT2RXdXVuSUlpek9KVm1VTldZbXh4MHBfUkptRWJ6WFd1TndEZmdzRXd5S2ZLQUJXUmJLaUM0dnhfZ1NPcmh5MjJ1WXc5YjVIUjg5TjZXWjAycGNoWi13ZFFQSzRtT2NKaExzUUdLeUJ5c3NkcF9nOHdYUEVEaW9MRmUzbXJtdmZ6dEdtSEpuenhLMVZPXzl4NTZSekhZY21XNG1ubWtrc2hhZWttTjI2dDdCYzgyS2Z1VGNDY0VsV2l4ZTh2?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय",
-          "or": "ଜାତୀୟ"
-        },
-        "title": {
-          "en": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet",
-          "te": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet",
-          "hi": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet",
-          "or": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet"
-        },
-        "summary": {
-          "en": "News brief • Reported by The Times of India.",
-          "te": "News brief • Reported by The Times of India.",
-          "hi": "News brief • Reported by The Times of India.",
-          "or": "News brief • Reported by The Times of India."
-        },
-        "body": {
-          "en": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "or": "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-en-politics-1-52658",
+        "id": "live-en-politics-0-15175",
         "origKey": "families prepare for worst as india coal mine resc",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
@@ -117,11 +78,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-en-politics-2-46470",
+        "id": "live-en-politics-1-9334",
         "origKey": "mea summons pakistan diplomat over infiltration in",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
@@ -154,42 +115,6 @@
         "state": "DL",
         "district": "New Delhi",
         "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-en-politics-1-78075",
-        "origKey": "'not me, people & party workers deserve credit: pm",
-        "category": "politics",
-        "scope": "india",
-        "time": "21:31",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: The Times of India)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय"
-        },
-        "title": {
-          "en": "PM Modi Attributes BJP Success to Grassroots Cadre and Public Trust",
-          "te": "'Not me, people & party workers deserve credit: PM Modi at BJP's national executive meeting",
-          "hi": "'Not me, people & party workers deserve credit: PM Modi at BJP's national executive meeting"
-        },
-        "summary": {
-          "en": "A Delhi court has mandated the registration of an FIR against Sonia Gandhi concerning claims about her voter registration status prior to acquiring citizenship. The judicial order follows a petition challenging the legality of her electoral enrollment.",
-          "te": "News brief • Reported by Live Law.",
-          "hi": "News brief • Reported by Live Law."
-        },
-        "body": {
-          "en": "A local court in Delhi has issued a formal directive to law enforcement authorities to register an FIR against senior Congress leader Sonia Gandhi. The legal action stems from allegations regarding her voter registration status during a period preceding her formal acquisition of Indian citizenship.\n\nThe petitioner in the case has argued that the inclusion of her name in the electoral rolls during the period in question violated established legal protocols. The court’s intervention marks a significant development in a long-standing controversy surrounding the political figure's documentation and eligibility.\n\nAuthorities are now expected to initiate a preliminary investigation into the claims presented before the court. The legal proceedings are being closely monitored as they touch upon sensitive questions regarding constitutional requirements for electoral participation in India.",
-          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship\n\nReported via Live Law. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi",
-        "aiTuned": true
       },
       {
         "id": "live-en-politics-4-47489",
@@ -232,11 +157,89 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-andhra-0-38021",
+        "id": "live-en-politics-3-96438",
+        "origKey": "'aadhaar does not establish authority to occupy la",
+        "category": "politics",
+        "scope": "india",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "assets/onair-banner.jpg",
+        "source": "The Times of India",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa0ZJR3BsdFMyTjFXTHg1d0syeE5oTWZIWUlxa3VzOXRJb3hzWGhuRmRRdDZLU090Qi1WUjVqbl9zSFJob29SS3lOeEtUZUJpSThOWmJRU2w1ajVPM1dsS0R2aWhJcnFZaDBvRElvbXFfSGgtNWdFbVEtRTNhV1oySXNwM2EzM0RYM1Y1dmlQUHBPWHBHTmM4RG96UXJtQVdmWUlaTzhBc0duVjNxbEZQSk9mSDd2X1BpalpCVi04RFVQbVhBQ1Y4Y2NTVHd0aWh5VDFTRGVRaXN4bGFwbnF1X3ZfeEhzMlhDSUJqM3kxRWY?oc=5",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय",
+          "or": "ଜାତୀୟ"
+        },
+        "title": {
+          "en": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families",
+          "te": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families",
+          "hi": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families",
+          "or": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families"
+        },
+        "summary": {
+          "en": "News brief • Reported by The Times of India.",
+          "te": "News brief • Reported by The Times of India.",
+          "hi": "News brief • Reported by The Times of India.",
+          "or": "News brief • Reported by The Times of India."
+        },
+        "body": {
+          "en": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "or": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families\n\nReported via The Times of India. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi"
+      },
+      {
+        "id": "live-en-politics-4-40424",
+        "origKey": "all-party meet: opposition pushes for debate on si",
+        "category": "politics",
+        "scope": "india",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "assets/onair-banner.jpg",
+        "source": "The New Indian Express",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb05DUlhtakEwQkVGbXFONUtLbGVWMU5kNDA1WTZ4T21iQlJ0Q2N5bmFzaDkydHdLREFqTWFfTUlad3ZTNWZXclp0a0NUUG05ZV9fQkIxUzhBS1Jnd0d2RHRELTNtcVlRMGVtTjRzNjlqbXF2eVA2c3lpcjZmbDZGS1NBQm1sdUUwSUhRRmttelozRVFaTF92dno3NVZhN01JOGVKY1dzcW1rV3hIaWN6RFhRbXRHbXIwb18zZUV1bVQ1X2xDMGdlY3F1Um1vWjZoRTU5eGsxNDh3aGphejBUTUhuNNIB8AFBVV95cUxNZDZNblF6ZWxlX3dYVlVzU05oWGVRc3VkMk1obDNHTEh4RU9iZzYyc0JKYlpWWWRqeWNQZ3RyLUlydWpUUEVXQW52TFQzZ3pPaVd6aDdTeVVnRXJXUm8zS3NtdVk5Zm9fNzUtdkI5Um5GcnZxdHF0d1pKd3lEVm9SV19NY2l1cnJXZnRBWUJOMW8wQkxhTGhJQXl0RmRSa1g0a2dxTmJPSUFJYjJVMUhDTWVBWHVrbGphUmczeFJNbzVOZHQ0YmEyU185dEF5MEJOX0ZxMVZ6aGkzV2QzeXhHaThvOW84aHA2Sk1kZGNfQWE?oc=5",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय",
+          "or": "ଜାତୀୟ"
+        },
+        "title": {
+          "en": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session",
+          "te": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session",
+          "hi": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session",
+          "or": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session"
+        },
+        "summary": {
+          "en": "News brief • Reported by The New Indian Express.",
+          "te": "News brief • Reported by The New Indian Express.",
+          "hi": "News brief • Reported by The New Indian Express.",
+          "or": "News brief • Reported by The New Indian Express."
+        },
+        "body": {
+          "en": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session\n\nReported via The New Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session\n\nReported via The New Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session\n\nReported via The New Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "or": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session\n\nReported via The New Indian Express. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi"
+      },
+      {
+        "id": "live-en-andhra-0-58985",
         "origKey": "sc directs andhra pradesh state ec to withhold fin",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -271,11 +274,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-en-andhra-1-69931",
+        "id": "live-en-andhra-1-94620",
         "origKey": "andhra pradesh to build india's largest electronic",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -310,11 +313,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-en-andhra-2-72779",
+        "id": "live-en-andhra-2-95194",
         "origKey": "silver rate today in andhra pradesh (20 dec 2026)",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
@@ -349,11 +352,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-en-andhra-3-21080",
+        "id": "live-en-andhra-3-9479",
         "origKey": "scientific payloads to land in 13 districts of and",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -428,11 +431,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-telangana-1-75601",
+        "id": "live-en-telangana-1-75074",
         "origKey": "invest telangana global summit in hyderabad: inves",
         "category": "telangana",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
@@ -467,11 +470,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-2-55691",
+        "id": "live-en-telangana-2-91388",
         "origKey": "telangana's manjeera reservoir runs dry, winter we",
         "category": "telangana",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#15803d",
         "image": "assets/onair-banner.jpg",
@@ -506,11 +509,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-telangana-3-59637",
+        "id": "live-en-telangana-3-69307",
         "origKey": "from toys to couriers: drug rings in telangana go ",
         "category": "telangana",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#15803d",
         "image": "assets/onair-banner.jpg",
@@ -545,11 +548,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-en-world-0-49769",
+        "id": "live-en-world-0-79693",
         "origKey": "twenty-nine police injured as protests against new",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
@@ -582,11 +585,48 @@
         "country": "israel"
       },
       {
-        "id": "live-en-world-1-70802",
+        "id": "live-en-world-1-1908",
+        "origKey": "hezbollah rallies near government hq as lebanon po",
+        "category": "world",
+        "scope": "world",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
+        "source": "Al Jazeera",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया",
+          "or": "ବିଶ୍ୱ ଖବର"
+        },
+        "title": {
+          "en": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+          "te": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+          "hi": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+          "or": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies"
+        },
+        "summary": {
+          "en": "News brief • Reported by Al Jazeera.",
+          "te": "News brief • Reported by Al Jazeera.",
+          "hi": "News brief • Reported by Al Jazeera.",
+          "or": "News brief • Reported by Al Jazeera."
+        },
+        "body": {
+          "en": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "or": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "country": "usa"
+      },
+      {
+        "id": "live-en-world-2-61383",
         "origKey": "two killed in vehicle explosion near iran's capita",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
@@ -619,53 +659,16 @@
         "country": "usa"
       },
       {
-        "id": "live-en-world-2-77901",
-        "origKey": "houthis claim strikes on saudi power stations, urg",
+        "id": "live-en-world-3-38146",
+        "origKey": "saudi-led coalition says houthi drone struck gas c",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Al Jazeera",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया",
-          "or": "ବିଶ୍ୱ ଖବର"
-        },
-        "title": {
-          "en": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "te": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "hi": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "or": "Houthis claim strikes on Saudi power stations, urge port evacuations"
-        },
-        "summary": {
-          "en": "News brief • Reported by Al Jazeera.",
-          "te": "News brief • Reported by Al Jazeera.",
-          "hi": "News brief • Reported by Al Jazeera.",
-          "or": "News brief • Reported by Al Jazeera."
-        },
-        "body": {
-          "en": "Houthis claim strikes on Saudi power stations, urge port evacuations\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Houthis claim strikes on Saudi power stations, urge port evacuations\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Houthis claim strikes on Saudi power stations, urge port evacuations\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "or": "Houthis claim strikes on Saudi power stations, urge port evacuations\n\nReported via Al Jazeera. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-en-world-3-61044",
-        "origKey": "made to dig own graves at gun-point: horrifying de",
-        "category": "world",
-        "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "India Today",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTGhwRjQ2VS1SdUNZdXZWN1JsMlZ0MlJ6YnZqamVkdFFyNGpIRGZWRElxOE1ad3plcElIdGc1bjJXTjJ5VGZVNzBVa3hRNWYweFIwVWFlZm44eE0wQlRhRW5RM1ZkcUZ4YjFORWJWSWpwTnR0UWdYcmJ4b2VlZkNLdGJjVWdyRDBpOGxKZThxclpPQnE4cjJtZWxncm83SnF1Unk3SnQyZktkbUF4cmhXd0x3NWgyWl9MRmw2MnZZTlR0TUlJcjdJa1dTbVBRNmEzWjNySUVqWWROSUFQM1U0U2R3QVFqaUtSV3RZTW1vVEliUS1xNEY5SVFJLVRtZmZXMG1RVGxZenlmZmZKand2R0tQSWlCUQ?oc=5",
+        "source": "Reuters",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
         "tag": {
           "en": "World Desk",
           "te": "ప్రపంచ వార్తలు",
@@ -673,24 +676,24 @@
           "or": "ବିଶ୍ୱ ଖବର"
         },
         "title": {
-          "en": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe",
-          "te": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe",
-          "hi": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe",
-          "or": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe"
+          "en": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+          "te": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+          "hi": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+          "or": "Saudi-led coalition says Houthi drone struck gas company in Jeddah"
         },
         "summary": {
-          "en": "News brief • Reported by India Today.",
-          "te": "News brief • Reported by India Today.",
-          "hi": "News brief • Reported by India Today.",
-          "or": "News brief • Reported by India Today."
+          "en": "News brief • Reported by Reuters.",
+          "te": "News brief • Reported by Reuters.",
+          "hi": "News brief • Reported by Reuters.",
+          "or": "News brief • Reported by Reuters."
         },
         "body": {
-          "en": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "or": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "Saudi-led coalition says Houthi drone struck gas company in Jeddah\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "Saudi-led coalition says Houthi drone struck gas company in Jeddah\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Saudi-led coalition says Houthi drone struck gas company in Jeddah\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "or": "Saudi-led coalition says Houthi drone struck gas company in Jeddah\n\nReported via Reuters. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
-        "country": "uk"
+        "country": "usa"
       },
       {
         "id": "live-en-business-0-40932",
@@ -769,11 +772,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-en-sports-0-55137",
+        "id": "live-en-sports-0-88577",
         "origKey": "india u19 women refuse trophy from naqvi after win",
         "category": "sports",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
@@ -808,16 +811,16 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-en-sports-1-53359",
-        "origKey": "live cricket score, schedule, latest news, stats &",
+        "id": "live-en-sports-1-75506",
+        "origKey": "'didn't want them to even have a sniff at the win'",
         "category": "sports",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "source": "Cricbuzz",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGZPTzg4UjVJUjlhSzVtSmJ3MmltWUtQcFk3NEFfRWJXRGZ2dzRZbnhSR2xqdGZLdGhNQ3c0Vi1rdEg3Y3lJblFUT0N0M1lHamVIYzFOaTQ0Z2taR3o1YU0yU29WWWFHMGJ6Z1VoQjJiNkFmZHMyRkxSZ0NHYkxwb1NXLWgyMGxFZVZ6UFZhdFRyY2JxX0E4?oc=5",
+        "source": "Cricinfo",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjhVczRObUlDeHlSYVFQdkwzVWJrMWxVZzZtVFhCXy1XLTFwb2JEc1lsNjVWaG9GQWU1RVVrY3kwblpuNzRwSlVZWFN6X1BUd19hazE5cGVpbF93ZTZNMWtrR25fWGhPeHJSWm1lTE9Ic3l3ZVZ1WXVVUk1oRlI4czlROWZfem5oVEpjTTliMFpxSHA4ZzBHZnhIdElVdVFTMXFr0gG0AUFVX3lxTE1QakxjdEdHMkVLd0dPcjl0V01NRDB4LXVLaldnQlN2b0YyUkhfN0lab0VlUHV2Z0twanpaWW5UdU9rS3JrcmdMREU3cWREd2tWMWYwRnFVeWVfVFV4T3FwQWxlTndHSWd4ZUpOMmxyVndreldOSERHRElVYU81QzdjbHRGcGpwbklhYjRhb2N5NHRsbzFoZm5BMnZiQW1sSlNmclJhMFdpUERSQ3FsYV9iNF9RWA?oc=5",
         "tag": {
           "en": "Sports",
           "te": "క్రీడలు",
@@ -825,68 +828,35 @@
           "or": "କ୍ରୀଡ଼ା"
         },
         "title": {
-          "en": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "or": "Live Cricket Score, Schedule, Latest News, Stats & Videos"
+          "en": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
+          "te": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
+          "hi": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
+          "or": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli"
         },
         "summary": {
-          "en": "News brief • Reported by Cricbuzz.",
-          "te": "News brief • Reported by Cricbuzz.",
-          "hi": "News brief • Reported by Cricbuzz.",
-          "or": "News brief • Reported by Cricbuzz."
+          "en": "News brief • Reported by Cricinfo.",
+          "te": "News brief • Reported by Cricinfo.",
+          "hi": "News brief • Reported by Cricinfo.",
+          "or": "News brief • Reported by Cricinfo."
         },
         "body": {
-          "en": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "te": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "or": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story."
+          "en": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "te": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "or": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli\n\nReported via Cricinfo. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
-        "country": "usa",
-        "aiTuned": true
-      },
-      {
-        "id": "live-en-world-3-23305",
-        "origKey": "made to dig own graves at gun-point: horrifying de",
-        "category": "world",
-        "scope": "world",
-        "time": "21:31",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: India Today)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "en": "Chilling Revelations Emerge in UK Grooming Gang Investigation",
-          "te": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe",
-          "hi": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe"
-        },
-        "summary": {
-          "en": "A major investigation into grooming gangs in the UK has uncovered horrific details of abuse, including victims being forced to dig their own graves. Authorities are working to bring the perpetrators to justice as the scale of the exploitation becomes clear.",
-          "te": "News brief • Reported by India Today.",
-          "hi": "News brief • Reported by India Today."
-        },
-        "body": {
-          "en": "The ongoing investigation into organized grooming gangs in the United Kingdom has revealed a level of brutality that has horrified the nation. Evidence presented in the probe details how victims were subjected to extreme psychological and physical coercion to ensure their compliance.\n\nThese criminal networks have operated in the shadows for years, exploiting vulnerable individuals through systematic abuse and intimidation. The revelation regarding victims being forced to dig their own graves highlights the extreme measures taken by these gangs to maintain control and silence their victims.\n\nFor the British public, these findings have sparked an urgent conversation about the failures of social services and law enforcement to protect the vulnerable. There is growing demand for a comprehensive review of how such criminal networks were allowed to operate undetected for so long.\n\nAs the investigation continues, the focus will shift to the prosecution of the gang members involved. The case is expected to lead to significant policy changes regarding child protection and the monitoring of organized crime groups across the country.",
-          "te": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
-          "hi": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story."
-        },
-        "country": "uk",
-        "aiTuned": true
+        "state": "DL",
+        "district": "New Delhi",
+        "region": "Lutyens Delhi"
       }
     ],
     "te": [
       {
-        "id": "live-te-politics-0-20907",
+        "id": "live-te-politics-0-38742",
         "origKey": "తిరుమలలో వైభవంగా..వైకుంఠ ఏకాదశి స్వర్ణరథోత్సవం",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
@@ -921,16 +891,16 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-politics-1-32250",
-        "origKey": "kcr: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్",
+        "id": "live-te-politics-1-25881",
+        "origKey": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
-        "source": "Eenadu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONF9oRGZ5VVowZ3BlMXpDczI1T0Z4enVKdWllMjcybWp4MGh3MnFPUG90akNMZV9Way02REtiTUNQUmZtLU0xeEJxdUJoc050ZklYdlMtZjlGei15alFpaGMzZjQxNmtQaHY5VDFZMTg0SE82bTNfd3pfamJCWldxMldERVlfMVZaaDdoTzdTRdIBjwFBVV95cUxONF9oRGZ5VVowZ3BlMXpDczI1T0Z4enVKdWllMjcybWp4MGh3MnFPUG90akNMZV9Way02REtiTUNQUmZtLU0xeEJxdUJoc050ZklYdlMtZjlGei15alFpaGMzZjQxNmtQaHY5VDFZMTg0SE82bTNfd3pfamJCWldxMldERVlfMVZaaDdoTzdTRQ?oc=5",
+        "source": "TV9 Telugu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQczNUMnhTcEZaYWZCU2d4RlNPRTFyR0VoZGtLWnZveDhYNGlNaDFQbFRqM1Y5MmlSU1Y1dlU4cEtEZ0FWY295RFpwSjdxbVNDMmNuZS0zOThQOTBIS3FpRkhRaWJNd2hNSnBSNFY0X3VkdjJwWE1OVUpydEppZjUwdVBXZ3RROXo2UXR0TTZ3YmYwQlJvY0VndmM1VnNnY25zT2Jna0ktQ2FuMjgwdVhYaVRDUTFZd090eE5RN05Ya1RUNWdwOHJmMkdxUFZPNHVUSmZnQ9IB2gFBVV95cUxQRW9GUGxkX3lqNE43Z2Z5ZDZUakdrWGs2UTB3ejdZM2N6Tkpsbm1ldFpZUlFuSXNHTVVhaS1CenY4NnFsYUdFU2ZPdk9Ub19Penl4d2h1LUt4Y3FDdDEwTFdya1lxZTBKc3BaU192ZjVJNjVzWjlLaTBqNmpYRjVVRjFrTk14OWR4Y3RGRzhFTVBsV0hyUUFiMnhLTlRRYUMwS1RhU1FOTXNUR0dDWWVQRnR4Vmw4WlQ2ckdWZzRkV3FsZ2RYSFN0YTVuelJCblZtQ0ZuQU5rVjh5dw?oc=5",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
@@ -938,33 +908,33 @@
           "or": "ଜାତୀୟ"
         },
         "title": {
-          "te": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
-          "en": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
-          "hi": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
-          "or": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌"
+          "te": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!",
+          "en": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!",
+          "hi": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!",
+          "or": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "or": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+          "te": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu.",
+          "or": "తాజా వార్తా సారాంశం • మూలం: TV9 Telugu."
         },
         "body": {
-          "te": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "or": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "or": "రేవంత్ సర్కార్ వైఫల్యాలను నిలదీయాలి.. బీఆర్ఎస్ ఎమ్మెల్సీ, ఎమ్మెల్యేలకు కేసీఆర్ దిశానిర్దేశం!\n\nఈ అంశాన్ని TV9 Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "DL",
         "district": "New Delhi",
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-politics-2-73292",
+        "id": "live-te-politics-2-32209",
         "origKey": "అహోబిలంలో వైకుంఠ ద్వార దర్శనం.. పోటెత్తిన భక్తులు",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
@@ -999,11 +969,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-politics-3-41927",
+        "id": "live-te-politics-3-93861",
         "origKey": "ఫెర్టిలిటీ సెంటర్ల మోసాలకు చెక్.. ప్రత్యేక కంట్రోల",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
@@ -1038,11 +1008,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-politics-4-83303",
+        "id": "live-te-politics-4-25246",
         "origKey": "sabarimala rush : శబరిమలలో భక్తుల రద్దీ.. దర్శనాని",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
@@ -1077,11 +1047,50 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-andhra-0-84494",
+        "id": "live-te-andhra-0-81962",
+        "origKey": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు",
+        "category": "andhra",
+        "scope": "india",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#0b3d91",
+        "image": "assets/onair-banner.jpg",
+        "source": "Andhrajyothy",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdG9acXZxbUxqVFo2TUMtLThDWldMNVYzNm8wY3poVW5IWE91dDZ2dDZEWmpTakxJSF9hMU42aHF6aFhTSGFKUm8xT2RhZGtnT0tsN1JWWTN1Q1N0RkFuVDNJZnNhTk56NWQtbTUwNjRsVWFXQzVGQm00UFA0VDAwcU9jZTJrcmV5dXY0cUl1Z3ROc0JBNXBQR201cmVLQ2lQakpmUTF1VXlfS2x4UVFMVm5XcklvQQ?oc=5",
+        "tag": {
+          "en": "Andhra Pradesh",
+          "te": "ఆంధ్రప్రదేశ్",
+          "hi": "आंध्र प्रदेश",
+          "or": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ"
+        },
+        "title": {
+          "te": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు",
+          "en": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు",
+          "hi": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు",
+          "or": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "or": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
+        },
+        "body": {
+          "te": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "or": "మెగా పీటీఎంకు పకడ్బందీ ఏర్పాట్లు\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "AP",
+        "district": "NTR (Vijayawada)",
+        "region": "Coastal Andhra"
+      },
+      {
+        "id": "live-te-andhra-1-46378",
         "origKey": "అమెరికా, యూరప్‌కు అమరావతి నుంచి క్వాంటం ఎగుమతులు..",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -1116,91 +1125,16 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-te-andhra-1-26995",
-        "origKey": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు ",
+        "id": "live-te-andhra-2-19696",
+        "origKey": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- ehs సమస్యల",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#0b3d91",
-        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80",
-        "source": "Andhrajyothy",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVUlTc0NMRnNKYjE2X1MxclY4Rl8yVUJrbDhXSHJhQ0l1MHVpV2VFaU1LdkRaNzc5bENxRU5kNWlDTVJsYzV3NjNkRUxVSmViVzJORFRBVngxZ25JQ3Qxa2ZmVVczZjl3WDdJdlZ5RTF6V1dvWFp3WkxDcnNKTGRONnhxMlBqRjZRb1pFT2c0RkY4dlotbHNBZU9ZNW40aXBNRXZCa3VOUUhMRThwSTJRSDB1S05HRW1fVGR2eFRBMzJ4Q25HVHRGXzVfWngxQ3pzN21GZlhKYTl2TjBobGg4M1BRNA?oc=5",
-        "tag": {
-          "en": "Andhra Pradesh",
-          "te": "ఆంధ్రప్రదేశ్",
-          "hi": "आंध्र प्रदेश",
-          "or": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ"
-        },
-        "title": {
-          "te": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్",
-          "en": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్",
-          "hi": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్",
-          "or": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్"
-        },
-        "summary": {
-          "te": "స్థానిక క్రీడా పోటీల్లో సిద్ధిపేట జట్టు రంగారెడ్డి జట్టుపై విజయం సాధించింది. చివరి వరకు ఉత్కంఠగా సాగిన ఈ మ్యాచ్‌లో సిద్ధిపేట ఆటగాళ్లు రాణించారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Sakshi.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Sakshi."
-        },
-        "body": {
-          "te": "సిద్ధిపేట మరియు రంగారెడ్డి జట్ల మధ్య జరిగిన క్రీడా పోటీలు ప్రేక్షకులను అలరించాయి. హోరాహోరీగా సాగిన ఈ మ్యాచ్‌లో చివరి నిమిషం వరకు గెలుపుపై ఉత్కంఠ నెలకొంది.\n\nసిద్ధిపేట జట్టు ఆటగాళ్లు వ్యూహాత్మకంగా ఆడుతూ రంగారెడ్డి జట్టుపై పైచేయి సాధించారు. క్రీడా స్ఫూర్తితో సాగిన ఈ పోటీలో ఇరు జట్లు తమ ప్రతిభను చాటుకున్నాయి.\n\nఈ విజయం సిద్ధిపేట క్రీడాకారుల్లో నూతన ఉత్సాహాన్ని నింపింది. స్థానిక క్రీడాభిమానులు తమ జట్టు గెలుపును ఘనంగా వేడుక చేసుకున్నారు.\n\nరాబోయే రోజుల్లో మరిన్ని క్రీడా పోటీలు నిర్వహించేందుకు నిర్వాహకులు ప్రణాళికలు సిద్ధం చేస్తున్నారు. క్రీడల ప్రోత్సాహానికి ఇటువంటి పోటీలు ఎంతో దోహదపడతాయని క్రీడా నిపుణులు పేర్కొన్నారు.",
-          "en": "ఉత్కంఠ పోరులో రంగారెడ్డిపై సిద్ధిపేట విజయం\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ఉత్కంఠ పోరులో రంగారెడ్డిపై సిద్ధిపేట విజయం\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad",
-        "aiTuned": true
-      },
-      {
-        "id": "live-te-telangana-2-37705",
-        "origKey": "ధ్రువ చిత్రంలోని విలన్‌తో కేటీఆర్‌ని పోల్చిన బల్మూ",
-        "category": "telangana",
-        "scope": "india",
-        "time": "21:31",
-        "isVideo": false,
-        "accent": "#15803d",
-        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "Telangana",
-          "te": "తెలంగాణ",
-          "hi": "तेलंगाना"
-        },
-        "title": {
-          "te": "కేటీఆర్‌ను 'ధ్రువ' విలన్‌తో పోల్చిన బల్మూరి వెంకట్",
-          "en": "ధ్రువ చిత్రంలోని విలన్‌తో కేటీఆర్‌ని పోల్చిన బల్మూరి వెంకట్",
-          "hi": "ధ్రువ చిత్రంలోని విలన్‌తో కేటీఆర్‌ని పోల్చిన బల్మూరి వెంకట్"
-        },
-        "summary": {
-          "te": "కాంగ్రెస్ నేత బల్మూరి వెంకట్, బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్‌పై తీవ్ర విమర్శలు చేశారు. ఆయనను 'ధ్రువ' సినిమాలోని విలన్‌తో పోల్చడం రాజకీయంగా చర్చకు దారితీసింది.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
-          "or": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
-        },
-        "body": {
-          "te": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "or": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్\n\nఈ అంశాన్ని Andhrajyothy నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "AP",
-        "district": "NTR (Vijayawada)",
-        "region": "Coastal Andhra"
-      },
-      {
-        "id": "live-te-andhra-2-25362",
-        "origKey": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌త",
-        "category": "andhra",
-        "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
         "source": "Oneindia Telugu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaklEcnNnWFFzUzBOZG56UlZFdldha0JsZzJvZ01JQTZFc1k3TDdYNUZOMGZhSXhscXVuLUs2V2kzZEFhdm56UjRTOHFXV05VRW5tWGZUYzN5Sng5NkdiQ0FVdDVSSk5zbG9hcW5TemxVRTByUTdWSks0Z0U1NHFCTjdYMzBaVUtQM0pubEtqRnh4R190ejZJcWlaOWdTbFkyVzBudVB2XzZIU2pPTGdEOWdqSVhudGVSTVlXUFhnOFV3UmdPQXEyUWpjNmdyS1BwekVHNWMyclB3UVNNTnM3clZLVUxtbmpLVE15ZGxR?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRnZJazRkdzRCMkZ6ekY0MlcwQ3EtcFk0OHBnSEU1dm5iM05tbkd5TUlVYjgzckZ2R09NZUVOUmFaeVZ5WVBNR05VR2hWc2dIcjNQWm54cFFVZXh4dnNrdDhNYUF1cUR3OEdyN1VyVjdzZURDTXRSWU1vNVRUMmhJakJfTGxhczJ0eTJ3TXJmN1NDNUZuNkFQWHhsaHNiVmt6blJxaUZiQmhHR0Q3eEtlRGNyUVlxYXY4TTZUN3BwN0pFaDcwcjcxLTJvLXFyMHZYTE1yXzBJbTBmdUxiN2tDRGdlVXdqTnV4QnNlWkRuMnE?oc=5",
         "tag": {
           "en": "Andhra Pradesh",
           "te": "ఆంధ్రప్రదేశ్",
@@ -1208,10 +1142,10 @@
           "or": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ"
         },
         "title": {
-          "te": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!",
-          "en": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!",
-          "hi": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!",
-          "or": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!"
+          "te": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!",
+          "en": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!",
+          "hi": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!",
+          "or": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!"
         },
         "summary": {
           "te": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu.",
@@ -1220,21 +1154,21 @@
           "or": "తాజా వార్తా సారాంశం • మూలం: Oneindia Telugu."
         },
         "body": {
-          "te": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "or": "ఏపీలో 25 ప్రభుత్వ ఆస్పత్రుల్లో 50 శాతం డిస్కౌంట్‌తో మెడిసిన్స్!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+          "te": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "or": "ఏపీ ఉద్యోగులు, పెన్షనర్లకు గుడ్ న్యూస్- EHS సమస్యల కోసం హెల్ప్ లైన్..!\n\nఈ అంశాన్ని Oneindia Telugu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
         },
         "state": "AP",
         "district": "NTR (Vijayawada)",
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-te-andhra-3-81542",
+        "id": "live-te-andhra-3-18486",
         "origKey": "\"నాయుడు జీ వాట్ ఏన్ ఐడియా\" అంటూ జాతీయ మీడియాలో ప్ర",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -1267,6 +1201,45 @@
         "state": "AP",
         "district": "NTR (Vijayawada)",
         "region": "Coastal Andhra"
+      },
+      {
+        "id": "live-te-telangana-0-5786",
+        "origKey": "kcr: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్",
+        "category": "telangana",
+        "scope": "india",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "assets/onair-banner.jpg",
+        "source": "Eenadu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONF9oRGZ5VVowZ3BlMXpDczI1T0Z4enVKdWllMjcybWp4MGh3MnFPUG90akNMZV9Way02REtiTUNQUmZtLU0xeEJxdUJoc050ZklYdlMtZjlGei15alFpaGMzZjQxNmtQaHY5VDFZMTg0SE82bTNfd3pfamJCWldxMldERVlfMVZaaDdoTzdTRdIBjwFBVV95cUxONF9oRGZ5VVowZ3BlMXpDczI1T0Z4enVKdWllMjcybWp4MGh3MnFPUG90akNMZV9Way02REtiTUNQUmZtLU0xeEJxdUJoc050ZklYdlMtZjlGei15alFpaGMzZjQxNmtQaHY5VDFZMTg0SE82bTNfd3pfamJCWldxMldERVlfMVZaaDdoTzdTRQ?oc=5",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना",
+          "or": "ତେଲେଙ୍ଗାନା"
+        },
+        "title": {
+          "te": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
+          "en": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
+          "hi": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌",
+          "or": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "or": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "or": "KCR: ఇంత కక్ష సాధింపులకు పాల్పడే ప్రభుత్వాన్ని ఎన్నడూ చూడలేదు: కేసీఆర్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad"
       },
       {
         "id": "live-te-telangana-1-1358",
@@ -1345,48 +1318,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-te-world-1-82179",
-        "origKey": "sheikh hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. త",
-        "category": "world",
-        "scope": "world",
-        "time": "21:31",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Namasthe Telangana)",
-        "sourceUrl": "",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया"
-        },
-        "title": {
-          "te": "బంగ్లాదేశ్‌లో మళ్లీ అల్లర్లు: తీవ్రంగా ఖండించిన షేక్ హసీనా",
-          "en": "Sheikh Hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. తీవ్రంగా ఖండించిన హ‌సీనా..!",
-          "hi": "Sheikh Hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. తీవ్రంగా ఖండించిన హ‌సీనా..!"
-        },
-        "summary": {
-          "te": "బంగ్లాదేశ్‌లో చెలరేగిన అల్లర్లను మాజీ ప్రధాని షేక్ హసీనా తీవ్రంగా ఖండించారు. శాంతిని నెలకొల్పాలని ఆమె పిలుపునిచ్చారు.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
-          "or": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana."
-        },
-        "body": {
-          "te": "KCR | ఆంధ్రాలో ఆకర్షిస్తున్న కేసీఆర్‌, కేటీఆర్‌ ఫ్లెక్సీలు,కటౌట్లు\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "KCR | ఆంధ్రాలో ఆకర్షిస్తున్న కేసీఆర్‌, కేటీఆర్‌ ఫ్లెక్సీలు,కటౌట్లు\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "KCR | ఆంధ్రాలో ఆకర్షిస్తున్న కేసీఆర్‌, కేటీఆర్‌ ఫ్లెక్సీలు,కటౌట్లు\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "or": "KCR | ఆంధ్రాలో ఆకర్షిస్తున్న కేసీఆర్‌, కేటీఆర్‌ ఫ్లెక్సీలు,కటౌట్లు\n\nఈ అంశాన్ని Namasthe Telangana నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "state": "TG",
-        "district": "Hyderabad",
-        "region": "Greater Hyderabad"
-      },
-      {
-        "id": "live-te-telangana-3-18298",
+        "id": "live-te-telangana-3-60556",
         "origKey": "కలరిపయట్టులో మనోళ్లు కేక",
         "category": "telangana",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#15803d",
         "image": "assets/onair-banner.jpg",
@@ -1421,48 +1357,11 @@
         "region": "Greater Hyderabad"
       },
       {
-        "id": "live-te-world-0-71911",
-        "origKey": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరి",
-        "category": "world",
-        "scope": "world",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Eenadu",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSW9iTVM0Q0I1T3N6NnZYTmJha19lOVpwcEhuOEF6Mlk2ME5IcVREcGhkT0U2NHJRcnVLQTA2c2l1bVl3OVJHa0ZuTXNDZTB6MDQ1UXJZQWxEYUV2UVQ5YzZiVjJISzQ1S3JXel93NXFRRWhRMzVpSWVZN2dkTVRXUFhvSnQ5SFhITUl4WDc0RnZDTkZkXzlwSG54YnNhNDNUUzd5QXdSb0F3ck1OaUdYV3JkRGtrTUJDa2fSAboBQVVfeXFMTklvYk1TNENCNU9zejZ2WE5iYWtfZTlacHBIbjhBejJZNjBOSHFURHBoZE9FNjRyUXJ1S0EwNnNpdW1ZdzlSR2tGbk1zQ2UwejA0NVFyWUFsRGFFdlFUOWM2YlYySEs0NUtyV3pfdzVxUUVoUTM1aUllWTdnZE1UV1BYb0p0OUhYSE1JeFg3NEZ2Q05GZF85cEhueGJzYTQzVFM3eUF3Um9Bd3JNTmlHWFdyZERra01CQ2tn?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया",
-          "or": "ବିଶ୍ୱ ଖବର"
-        },
-        "title": {
-          "te": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌",
-          "en": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌",
-          "hi": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌",
-          "or": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌"
-        },
-        "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
-          "or": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
-        },
-        "body": {
-          "te": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "en": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "hi": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
-          "or": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-te-world-1-5539",
+        "id": "live-te-world-0-57484",
         "origKey": "sheikh hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. త",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -1495,11 +1394,11 @@
         "country": "usa"
       },
       {
-        "id": "live-te-world-2-71043",
+        "id": "live-te-world-1-34995",
         "origKey": "israel-netanyahu-supporters-protests : అధికోర జ్వా",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
@@ -1532,11 +1431,48 @@
         "country": "israel"
       },
       {
-        "id": "live-te-world-3-37046",
+        "id": "live-te-world-2-81962",
+        "origKey": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరి",
+        "category": "world",
+        "scope": "world",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Eenadu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSW9iTVM0Q0I1T3N6NnZYTmJha19lOVpwcEhuOEF6Mlk2ME5IcVREcGhkT0U2NHJRcnVLQTA2c2l1bVl3OVJHa0ZuTXNDZTB6MDQ1UXJZQWxEYUV2UVQ5YzZiVjJISzQ1S3JXel93NXFRRWhRMzVpSWVZN2dkTVRXUFhvSnQ5SFhITUl4WDc0RnZDTkZkXzlwSG54YnNhNDNUUzd5QXdSb0F3ck1OaUdYV3JkRGtrTUJDa2fSAboBQVVfeXFMTklvYk1TNENCNU9zejZ2WE5iYWtfZTlacHBIbjhBejJZNjBOSHFURHBoZE9FNjRyUXJ1S0EwNnNpdW1ZdzlSR2tGbk1zQ2UwejA0NVFyWUFsRGFFdlFUOWM2YlYySEs0NUtyV3pfdzVxUUVoUTM1aUllWTdnZE1UV1BYb0p0OUhYSE1JeFg3NEZ2Q05GZF85cEhueGJzYTQzVFM3eUF3Um9Bd3JNTmlHWFdyZERra01CQ2tn?oc=5",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया",
+          "or": "ବିଶ୍ୱ ଖବର"
+        },
+        "title": {
+          "te": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌",
+          "en": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌",
+          "hi": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌",
+          "or": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌"
+        },
+        "summary": {
+          "te": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "or": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "en": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "or": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "country": "usa"
+      },
+      {
+        "id": "live-te-world-3-31766",
         "origKey": "అమెరికాలో ఫ్లూ కలకలం.. కాలిఫోర్నియాలో 485 మంది మృత",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -1569,11 +1505,11 @@
         "country": "usa"
       },
       {
-        "id": "live-te-business-0-84336",
+        "id": "live-te-business-0-57931",
         "origKey": "reliance jio data packs: జియో యూజర్లకు అలర్ట్‌.. 1",
         "category": "business",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80",
@@ -1608,11 +1544,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-te-business-1-85881",
+        "id": "live-te-business-1-85052",
         "origKey": "డిసెంబర్‌ 20: నేటి బంగారం ధరలు ఇలా..",
         "category": "business",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
@@ -1647,14 +1583,14 @@
         "region": "Konkan"
       },
       {
-        "id": "live-te-sports-0-31379",
+        "id": "live-te-sports-0-25283",
         "origKey": "గిల్ 172 నాటవుట్, కోహ్లి 107 నాటవుట్, శ్రీలంకను అల",
         "category": "sports",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
         "source": "Webdunia Telugu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUUdtWFpicmtfN2tKc0ZhV245OHhEdjZSMkdRQWpVTzZaUGpuZlVlb1ZGelYxTHpzY2NDTVlRLVhZd1RFbklNbWp6c2RFbnV2LXQxbmRVb2VXMkt0WG9CRFpESl9LYnMySmlyRl9TSjZZZ2hJT0VobERmVnY2OHdldnRYNHNyajQyNnFPaHZRS1RQZ3VyT08xVGE4Y2plSVpObVRWeVFxTGREbzlSUlZKYmc1WDFRZUNqNzB4M2VGbFZyeXdZQVZRXzBmMTNGQnVRS3lPOVJ6OTZXOUhydi03SzZIaXZMVm5HcmlGallfa19FZHU4VnNhLXhTNU9HMkd3bWlR0gGAAkFVX3lxTFBMUzQyUVRYVmI3b1RiakFqcFFESHkxY1dkTjFrcEdkMXZCT0FpYnFrV1hTTWpRdk1wZHFoYXlWdjJRTC1ULUNvUUQ3cFlPblc0d0JmS2VzZWd4eGJ0RUNGWWdIQlBhbXVscko1Zy15d1Y5VnpBYzNSUG1rVDExT3pKdVBscnVRdjhrQkI4Y2Z3aVZ5TUsyWV9uQ1JCcGFwLW9uYUtyOUh0aXdhZ1N3by1LcHdnd2pfT0w1MEhHQlYyRDQ1eWpuQkdaZ1IxNktmLTZUeTVIekpvM0FKVFZCbDBJc0N0QjhsZzdPc0ZvY0l4ZkNuMS0tTHp3UUZPQ0tYOEs?oc=5",
         "tag": {
@@ -1686,14 +1622,14 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-te-sports-1-2407",
+        "id": "live-te-sports-1-95693",
         "origKey": "womens u19 asia cup: శ్రీలంక చిత్తు.. అండర్‌-19 ఆస",
         "category": "sports",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
         "source": "Eenadu",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0QwZHJNVGxQNXkxVnQ0V1pGblNWbS1feVVNbkF4LWI1aDlpSEw0X0xsb2xHVGVRQUVRWE1ac1JDdnpGb2lZeUcta0kwYk1HeFl0Y3hGMThlakpMY21xRzRMa2dERDFlTDhQYlBTc1J3Y3FvYW1zWTVvOEVLN2lTWVNRT05UclFsX0YtdjVrQ0VBZU5kXzZDOEFQb0QzZnNEUXJzQ2lpdUVVbEXSAasBQVVfeXFMUHdEMGRyTVRsUDV5MVZ0NFdaRm5TVm0tX3lVTW5BeC1iNWg5aUhMNF9MbG9sR1RlUUFFUVhNWnNSQ3Z6Rm9pWXlHLWtJMGJNR3hZdGN4RjE4ZWpKTGNtcUc0TGtnREQxZUw4UGJQU3NSd2Nxb2Ftc1k1bzhFSzdpU1lTUU9OVHJRbF9GLXY1a0NFQWVOZF82QzhBUG9EM2ZzRFFyc0NpaXVFVWxF?oc=5",
         "tag": {
@@ -1767,11 +1703,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-politics-1-13016",
+        "id": "live-hi-politics-1-70131",
         "origKey": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, म",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
@@ -1806,11 +1742,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-politics-2-354",
+        "id": "live-hi-politics-2-76631",
         "origKey": "सोनिया गांधी पर fir के बाद दिल्ली पुलिस क्यों रुकी",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
@@ -1845,11 +1781,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-politics-3-38842",
+        "id": "live-hi-politics-3-89045",
         "origKey": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करो",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
@@ -1884,11 +1820,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-politics-4-97958",
+        "id": "live-hi-politics-4-87713",
         "origKey": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80",
@@ -1923,11 +1859,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-andhra-0-44618",
+        "id": "live-hi-andhra-0-80821",
         "origKey": "आंध्र प्रदेश के मुख्यमंत्री और जगन ने वैकुंठ एकादश",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -1962,11 +1898,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-hi-andhra-1-36414",
+        "id": "live-hi-andhra-1-53986",
         "origKey": "आंध्र प्रदेश में पेश होगा भारत का पहला स्वदेशी क्व",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "assets/onair-banner.jpg",
@@ -2001,11 +1937,11 @@
         "region": "Coastal Andhra"
       },
       {
-        "id": "live-hi-andhra-2-20420",
+        "id": "live-hi-andhra-2-78243",
         "origKey": "आंध्र प्रदेश के विजयवाड़ा में समस्तीपुर के युवक की",
         "category": "andhra",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0b3d91",
         "image": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80",
@@ -2120,11 +2056,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-telangana-2-29475",
+        "id": "live-hi-telangana-2-11783",
         "origKey": "तेलंगाना में पूर्व मंत्री और कांग्रेस नेता के भाई ",
         "category": "telangana",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
@@ -2197,11 +2133,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-world-1-67842",
+        "id": "live-hi-world-1-52888",
         "origKey": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
@@ -2234,11 +2170,11 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-world-2-59532",
+        "id": "live-hi-world-2-43160",
         "origKey": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -2271,11 +2207,11 @@
         "country": "usa"
       },
       {
-        "id": "live-hi-world-3-68431",
+        "id": "live-hi-world-3-80719",
         "origKey": "trump minister on hormuz: ट्रंप के मंत्री बोले- हो",
         "category": "world",
         "scope": "world",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#1e3a8a",
         "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
@@ -2348,11 +2284,11 @@
         "aiTuned": true
       },
       {
-        "id": "live-hi-business-1-35992",
+        "id": "live-hi-business-1-39467",
         "origKey": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों प",
         "category": "business",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#0369a1",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
@@ -2387,11 +2323,11 @@
         "region": "Konkan"
       },
       {
-        "id": "live-hi-sports-0-8026",
+        "id": "live-hi-sports-0-80124",
         "origKey": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्",
         "category": "sports",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80",
@@ -2426,11 +2362,11 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-hi-sports-1-2175",
+        "id": "live-hi-sports-1-84799",
         "origKey": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, ",
         "category": "sports",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#7c3aed",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
@@ -2467,16 +2403,16 @@
     ],
     "or": [
       {
-        "id": "live-or-politics-0-30243",
-        "origKey": "‘this is why men die early’: hostel boys launch sk",
+        "id": "live-or-politics-0-50819",
+        "origKey": "bjp national executive meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
-        "accent": "#0f766e",
+        "accent": "#ea580c",
         "image": "assets/onair-banner.jpg",
-        "source": "Odisha TV",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSlZ1cTZTNUdsdklJdnNkMlFlUWVnUEl3bGtXZDdDN1lDOUlZRmJyVkpubkJRS0MxOVIyN1VieG1QaTU5RWk4aFZ1NzgtTmRpU04wMjB6bmtaU0tSamZXY2piYy00U2t5aEQ4NGgyUTF5bTFOZXFZcTFYZDVXOHh4WDBSUmMybE0wUk9mdkxlaWJfX3BGN2ktN2NJQ0otRHdLaVVWQlFENWE3WkE1VGdUeUdqNURBaWtw0gG-AUFVX3lxTE85ODhrUVE5c2dyeURqSW5aTEF6cnRfNE9YVlc1cDhXc09vMjV3YUU1aHgtWHY2Ty1HLTBuaTEyWWJhcm1qa2lyWUtGcXJERGFwS25pWjFWUGFUNnVqd0ZtR0VmODRuMEdKU2VlSDBkdE92bFNxR0dUZDFpcWktY0NadkQtSG4zdlhYN1pCRE04NjBwSnBwRkZBcmNQMVdTZ2NwWWVkX3d6TmtEV0ZFOG9XMzRuTGlOdEpUSWVWTVE?oc=5",
+        "source": "OdishaTV Khabar",
+        "sourceUrl": "https://otvkhabar.in/national/devendra-fadnavis-criticises-congress-over-womens-reservation-during-the-second-day-of-bjps-national-executive-12930853",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
@@ -2484,116 +2420,38 @@
           "or": "ଜାତୀୟ"
         },
         "title": {
-          "or": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali",
-          "en": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali",
-          "te": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali",
-          "hi": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali"
+          "or": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି",
+          "en": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି",
+          "te": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି",
+          "hi": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି"
         },
         "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Odisha TV।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Odisha TV।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Odisha TV।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Odisha TV।"
+          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।"
         },
         "body": {
-          "or": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali\n\nଏହି ଖବର Odisha TV ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali\n\nଏହି ଖବର Odisha TV ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali\n\nଏହି ଖବର Odisha TV ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "‘This is why men die early’: Hostel boys launch skyrockets at each other on Diwali\n\nଏହି ଖବର Odisha TV ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
+          "or": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "en": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "te": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "hi": "BJP National Executive Meeting: ଦିଲ୍ଲୀ ମୁଖ୍ୟାଳୟରେ ସରିଲା ବିଜେପି ଜାତୀୟ କାର୍ଯ୍ୟକାରିଣୀ; ମହିଳାଙ୍କୁ ନେତୃତ୍ୱ, ବିକାଶରେ ଭାଗିଦାରୀ ବଢାଇବାକୁ ନିଷ୍ପତ୍ତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
         },
         "state": "OD",
         "district": "Bhubaneswar",
         "region": "Coastal Odisha"
       },
       {
-        "id": "live-or-politics-0-91663",
-        "origKey": "bjp के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की ब",
+        "id": "live-or-politics-2-35305",
+        "origKey": "bank cyber fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖ",
         "category": "politics",
         "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "assets/onair-banner.jpg",
-        "source": "India TV Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbFFMMXhmTGhyaktoVzN2YVhwWkhYMHhEcmUwM3kwUzQ3d083NW43NklBRzBQOTJKLVBpblVrcjBxdl8yYTVKQjJySkJ3dW5TOWpsTVVOQWlRZFNzNFo4YWV2aDJackJ5dkJtNl83RXpSYzhKMWxfVmQzMDZrMXZKd2w3R0VSRk5GN2o3SXVSSnZabUNxaTZ3ZFNibDd3Mjdwamw4WXlKVWNRVXJDYy1nRjgwTXQ3YTVUS015RW5WdlBMaG0zU05pMVZ0TEpQeEJZVmxQaGtkQlYwMnFMZnkyVnBUWFRqUQ?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय",
-          "or": "ଜାତୀୟ"
-        },
-        "title": {
-          "or": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी",
-          "en": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी",
-          "te": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी",
-          "hi": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।"
-        },
-        "body": {
-          "or": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "BJP के कार्यकर्ता तारीफ के हकदार, कार्यकारिणी की बैठक बेहद सफल रही- PM मोदी\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-or-politics-1-13016",
-        "origKey": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, म",
-        "category": "politics",
-        "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "assets/onair-banner.jpg",
-        "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnJaUHNlUjA1WVVSQzVsaHhzZlN1ZkJzRGxCaGNlUk5yLTZSOU9ZQjFSTlFTcTUtSFpOSmhGYmgzM1phZlZVSHlRaXZHTTFHelRNaGhFN0VfdHFkZEs2MnRHR2Vmb3VjOHBralZ6OUdqNEVYWWdLNlpWLVFYLXpZbGpNbExfaE1zLXFBa05tS01LaWIyZHE3a0dTeWZZcmhTaGJpUTNBVFlFbEFZY00yUXBKbmhDZjJUeno4aHBPdnlFZDI1aGF3Wm8wYVpWWUNUZ1FpanNULW04UdIB3wFBVV95cUxPbTNQbTdEeV95X0IxclBweGl0OXdEX1lvd1ZDMXZ0TGRwRUM0OFZKaVBtVXNPektZUUNtcWREd0ViUnB4djZOLTcyODY0cmh4YWxJanBkcTZqbHdhMmgwaHhjY1hrUnVsbUU0a0MwaFdMVmdMYzVlRU1wdURTbVNOaU9Bd2JVaHdTV1I2Z2pIZjFUZWRQRjl3anpYaEs4eEsxUXNkSlBZbHUtTEZZcDJNRUpYcU9TamRsOXY1TTgtSXFrczA3R3FsX0VsRlQ5NlJJYTRlMzBtWFFqNnFJUXVn?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय",
-          "or": "ଜାତୀୟ"
-        },
-        "title": {
-          "or": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट",
-          "en": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट",
-          "te": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट",
-          "hi": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।"
-        },
-        "body": {
-          "or": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "आसनसोल खदान हादसा: आखिरी दो पिलरों में भरा पानी, मजदूरों की तलाश में उतारे गए डॉग स्क्वायड और अंडरवॉटर रोबोट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-or-politics-2-354",
-        "origKey": "सोनिया गांधी पर fir के बाद दिल्ली पुलिस क्यों रुकी",
-        "category": "politics",
-        "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
         "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRERjbUY3ZWFZN0JRV0pTNnZPRnB5dWx2TmxpRzJVOEx4WlBwdVVTZDZFcmJrWHdvVTNTSEhUVlEtVnlXVk5uQXRwS2Ffc0FSYXVIZGdDTkpTWE40anRqcjFCR3dkYjZlVERlTV9MWkRmWkhKa1ZhTS1EenlERmdrY0Y5Y09SUjFwekZ1NnpDYUIyOTZCSUQtX0pFaW9ZZWtmLW1hS3RoUTRWaFRwZUtibHBmUjdEeTA3Qk1vTWVyTTl6YzEtUXVVLXctT3drRDZLa2tqMkdDaGhPbjJ30gHiAUFVX3lxTE9seVd6d3hpWm5QN3lPWG9JRzZOcEktRzhjbU5iQThGMGxJOFR2MWZ5R2lNelozbWFoTy1YcHQzU3BwelNObGxyZUN4V0NyZjZraDk5dkd0SUxXUmVDMFZPNHRKOGFyVlBxVy1TcVN2bDZfT1dYMHlRNWFLdmlNZzJCd0tYU29QUkdiN3Y0anZyaFc5WmxEZWpYTjVBNzJld3dBTmgySE02N2FWcEdvdWxwMmxEOW5jc1lnQnloVHdtdEdXaXcwOXlIT2p2c3U4NEFMMmpkQm1nT1dzbjJ3QUVwLXc?oc=5",
+        "source": "OdishaTV Khabar",
+        "sourceUrl": "https://otvkhabar.in/crime/massive-cyber-fraud-at-bank-of-maharashtra-raises-serious-concerns-over-indias-digital-banking-security-12930846",
         "tag": {
           "en": "National",
           "te": "జాతీయం",
@@ -2601,408 +2459,182 @@
           "or": "ଜାତୀୟ"
         },
         "title": {
-          "or": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय",
-          "en": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय",
-          "te": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय",
-          "hi": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय"
+          "or": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ",
+          "en": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ",
+          "te": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ",
+          "hi": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ"
         },
         "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।"
+          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।"
         },
         "body": {
-          "or": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "सोनिया गांधी पर FIR के बाद दिल्ली पुलिस क्यों रुकी? न पूछताछ, न नोटिस... अब ले रही कानूनी राय\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-or-politics-3-38842",
-        "origKey": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करो",
-        "category": "politics",
-        "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "assets/onair-banner.jpg",
-        "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQThnaU42M1o0NWNCSU9jTXhOejBBeDFJZkZ6UTF4cVVTcHNXS1h0OWc2ZTZHbEhiU3dqSi1Xd0x1Ync3dkdvT0tQNjlpLXNFNTQ4UkhvMW5xMy1SaVJPRERKRGh3Xy1lQnlpV0hUZkdiVVZES3JRbWh3MkZ2UUVXYldWNU1PREMxaDJtX0FIV0MxYlJhaDZCZXczUkl5amRZYm9DQWEwa0syU0V4UjZseDNoV0t5MzdOVzRha2tQMjA0Um5Lc1F6am1pSkl3RUd1UUFDbFRGQTI1Uk96T1l5UQ?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय",
-          "or": "ଜାତୀୟ"
-        },
-        "title": {
-          "or": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ",
-          "en": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ",
-          "te": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ",
-          "hi": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।"
-        },
-        "body": {
-          "or": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "यूपी में 'सीएम कमल योजना' का जबरदस्त क्रेज...1 करोड़ पार पहुंचा रजिस्ट्रेशन, महिलाएं कर रहीं जमकर तारीफ\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-or-politics-4-97958",
-        "origKey": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया",
-        "category": "politics",
-        "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80",
-        "source": "Dainik Bhaskar",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmZPWDhyMUNnNnp0ZFotQ210anZNV1NXWF9VRE1HSTk2amdYZjg1V1Y1aDBKTF96S0Z0SXBoYU5sbkNNYWxGaURtb1FwQmVxQS1oWEtmcVBCTFdnbTQzWUJWUGpGbjhNYy14a2RWV2VBTTBjMFJ6Z0VydGhtSDlLQTR2LTN1NkdOV3RiTHNfQk4yYTJMUVJhQlJtRGlGYWp4NzB3ZDZ4dnNDQnFMQzUwSW5jeWVQeUJtaWfSAb8BQVVfeXFMTUlsbkpRdGxvUGV1aG0wTVNjT0JfZlh6MkNsWU01SnhWQlFvN0JhVXAzbklsQ3dGdC1jdmpyeG1kNTFyemlyaE1NVzc5aEhiMElpTVk0VllkUFA4NUhwbk5mWXpjdUVjYnFHS0Q2QXhidVF6YzhDOVZiNHBZdDIxWlVlYWt4UDJYY0NUUlRWRlA4WDJBTllKUDdjOWU0NFpiY0VGYV9CSWdPOV9PN3g5NXpQdnNLaVpoTWZQUC0xUWc?oc=5",
-        "tag": {
-          "en": "National",
-          "te": "జాతీయం",
-          "hi": "राष्ट्रीय",
-          "or": "ଜାତୀୟ"
-        },
-        "title": {
-          "or": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...",
-          "en": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...",
-          "te": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...",
-          "hi": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग..."
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Dainik Bhaskar।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Dainik Bhaskar।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Dainik Bhaskar।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Dainik Bhaskar।"
-        },
-        "body": {
-          "or": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...\n\nଏହି ଖବର Dainik Bhaskar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...\n\nଏହି ଖବର Dainik Bhaskar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...\n\nଏହି ଖବର Dainik Bhaskar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "प्रियंका बोलीं-स्कूल में लगा था मां का निधन हो गया: घर आकर पता चला दादी नहीं रहीं; इसके बाद हुए 1984 के दंग...\n\nଏହି ଖବର Dainik Bhaskar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
-      },
-      {
-        "id": "live-or-world-0-49506",
-        "origKey": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का",
-        "category": "world",
-        "scope": "world",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XV2RVNUNOMWdLNnkwVkN2YWsweHc4SDMyN2xOdGctWWdEZU04eUJWaUpLZ21CZE11ZGFLS21FTUZVb19GSHY5bEpsX215b1NJNEVXeFpqSENNTzJ10gFiQVVfeXFMTUVCNUgtLWNQZ0xBemZWSUJTOHJmNzdXdnMySkQ2LUVtUFB3M21oc1BaNG1hU29UMTVCck1kZmQyQlRfRkh4dlhlSnMzUnh1UGtHdnBEQTREZHZCendyR1dBeHc?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया",
-          "or": "ବିଶ୍ୱ ଖବର"
-        },
-        "title": {
-          "or": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती",
-          "en": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती",
-          "te": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती",
-          "hi": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।"
-        },
-        "body": {
-          "or": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-or-world-1-67842",
-        "origKey": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ",
-        "category": "world",
-        "scope": "world",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZR1NGeTU1SU15cmtEZ2tWWnJBNmxDWl9JQW9QSFdrYmc5UHpZaHBiR2hVV1B2bG1TVU12enFmOG9YUU90enRzZTdJc0cwTFRaTnN0Z3kydWx6THJq0gFiQVVfeXFMTjFOOVF5XzYxdl9vOGJQVl9QWjVZN04yWWZaVFRWQ29jQVJ6azRmQ1BnUTZKTFNYZ3ItcXRiejd4UlZsUFlVWHBTZ3hzMnFoNXd5NFRJUFVqQzlDRWRpOUVKd0E?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया",
-          "or": "ବିଶ୍ୱ ଖବର"
-        },
-        "title": {
-          "or": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
-          "en": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
-          "te": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
-          "hi": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।"
-        },
-        "body": {
-          "or": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-or-world-2-59532",
-        "origKey": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,",
-        "category": "world",
-        "scope": "world",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZaDB1M3pmbmgtREtjMU9XSFc0bDF2enpnWjhBVGY1M3ZyUHd0cnZjTUdzR0NMc2xybW95OWZnZnJYaXlEcGpDOWp6akRmamZGUEk2Z0JMdEUyQ0Qz0gFiQVVfeXFMUGVnSkUwSFc1MWcyNW9XbVBLRXdUcVhnNlJQMHlwWnUyZzZnRmlUcmo4SktrVGFXVFpaczk5MW5aeXh2RklXXzJ0MTJPclhGNDdaWmhvRnFQWnNNdG9rRXpZbXc?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया",
-          "or": "ବିଶ୍ୱ ଖବର"
-        },
-        "title": {
-          "or": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत",
-          "en": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत",
-          "te": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत",
-          "hi": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: BBC।"
-        },
-        "body": {
-          "or": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक, कैसे गूंज रहा है भारत-पाकिस्तान का साझा संगीत\n\nଏହି ଖବର BBC ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-or-world-3-68431",
-        "origKey": "trump minister on hormuz: ट्रंप के मंत्री बोले- हो",
-        "category": "world",
-        "scope": "world",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#1e3a8a",
-        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
-        "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSkc1MDdsLVBYdU1tbTM1X2hjQ1VleE9uYkl6cy1ua2ZPd1Y2ejN6aGZyZ2lhNXlfVHJ1LUs4WGVGdkpXMTYzQi02WkV6MFEtbTRWeXJVYXdHT0d1WV9hd3phb3ZfM25JYnh6REVSSHp0X3NBWmljZjRUeXNOX1JlanRTcHU5X2REUDBaa1dYRkUzeDJEXzRlYW9zaXhvQ0RTU0RQTkl1VlF2T1ZKTnZiWFY2SHZKMkZHaUcxbmMzQ19UZjNXeUlZY1REMThXN2hxaEdUTzRvWDBJb3RJTDFrMm50bGlyaXI1dWc4bkFXRdIB9AFBVV95cUxNS3dVTVg0YTlud0tqYlV2anFNcVVXZkFaTlBpTVRyYmVoSGNSRVplb3ZpaldzeFo1MHBvZy1jSmtPVl8tb1lYV3FVV0prUks3aHRGeUFheldtdGJRRkQ0QmtOSWo0dnVPR1o2T3UxaGRVR3dROUNWUVVfQzhieVpiWlphVXE5cnI4Qmc0eV84Y0ZKbUtVRmJJQ0V2Y19ZSkw4VUtMZHZDSEtkVkNpcHp3MTlxS0NaRXRTZVVYTllPSGlJaGxQWWtrOTgxQ2Z5OC1IblRjNk5fdl9HeldRZ29hZ0VpWkpUd0g4QkRlN3J0VTljZF9T?oc=5",
-        "tag": {
-          "en": "World Desk",
-          "te": "ప్రపంచ వార్తలు",
-          "hi": "दुनिया",
-          "or": "ବିଶ୍ୱ ଖବର"
-        },
-        "title": {
-          "or": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B",
-          "en": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B",
-          "te": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B",
-          "hi": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।"
-        },
-        "body": {
-          "or": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "Trump Minister On Hormuz: ट्रंप के मंत्री बोले- होर्मुज से 80% तेल सप्लाई वापस, सिर्फ ईरानी क्रूड पर ब्रेक, ईरान ने बताया अपना प्लान-B\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "country": "usa"
-      },
-      {
-        "id": "live-or-business-0-704",
-        "origKey": "gold-silver price: सोने-चांदी की कीमतों में गिरावट",
-        "category": "business",
-        "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1000&q=80",
-        "source": "Navbharat Live",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUJRVnJYeG5DMDJYZEtxR1I2ZlM3VjFYMWdzZ2plLTZLY2c0ZUdTeXA1VDZ3TFhVZDVTUW45cklvMHFoUFdFMG80X1pjLUxGbGdJWDREcTN3V3NvRC1oZVliWGVjR1JBNUVXZU5Kdy1jQ2JENEJUVnlScVlRY2ZNd3pHT0QzZ0lJWWpBUmNvOHRLSEtINGZiaHZBRnVidi1tU003WDA5YktaUXhKYWVSRVBR0gG_AUFVX3lxTE9ZLU9PdDh1cmM5UTFzeXl3eXRoN2dHaDc4TElrM0Z6NXV4UFJrWGExOGYtb3BNT1NJZ0ZLQ1pxUlpaZTVna2VDSmI2VFpBOVRlLVQ2UWllb1l3RnloRXVUdkNEdUNLYmEwSXpqN2hLYV9qaU9MNzJrT3RGejZNM1dTLWtYV0VHU0p2S092U3k3Wjg3cFRaZTUzUjd2VTVVR1FTNmo0ckdUMGZmOVU5aVB3S1g3TThJUHo0MXR3TTYw?oc=5",
-        "tag": {
-          "en": "Business",
-          "te": "బిజినెస్",
-          "hi": "बिज़नेस",
-          "or": "ବ୍ୟବସାୟ"
-        },
-        "title": {
-          "or": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव",
-          "en": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव",
-          "te": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव",
-          "hi": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Navbharat Live।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Navbharat Live।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Navbharat Live।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: Navbharat Live।"
-        },
-        "body": {
-          "or": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव\n\nଏହି ଖବର Navbharat Live ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव\n\nଏହି ଖବର Navbharat Live ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव\n\nଏହି ଖବର Navbharat Live ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव\n\nଏହି ଖବର Navbharat Live ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
+          "or": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "en": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "te": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "hi": "Bank Cyber Fraud: ବ୍ୟାଙ୍କ ଅଫ୍ ମହାରାଷ୍ଟ୍ର ମୁଖ୍ୟ ଶାଖାରୁ ସାଇବର ଠକେଇ଼; ଓଟିପି ସିଷ୍ଟମ୍ ହ୍ୟାକରୁ ୯୨ କୋଟି ଗାୟବ\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
         },
         "state": "OD",
         "district": "Bhubaneswar",
         "region": "Coastal Odisha"
       },
       {
-        "id": "live-or-business-1-35992",
-        "origKey": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों प",
-        "category": "business",
+        "id": "live-or-politics-5-70818",
+        "origKey": "odisha weather update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା",
+        "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
-        "accent": "#0369a1",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-        "source": "AajTak",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2x2cVp5bG5LSWpuU05hZGoyS0VUS2FxUGh6V2hQcHhjQzZMbklMT1JUV2xZeC1sWDc5NlgtTnNzQjFMbFdBWUxIamZyajhMdmVqTkJJZXZ2Q2tpVzFkNlhtTXBlN2w3M3NQUVBneU9rMlB5bkkxUjNrQ2xXUzQ5VUYzLWtTTlpUbkNqX0RUREdDZmtydFdNdXpvUnlvVF9XeXNjV1NDdzNXNFUzc0hBWXE2RS02U05h0gG4AUFVX3lxTE9XbHZxWnlsbktJam5TTmFkajJLRVRLYXFQaHpXaFBweGNDNkxuSUxPUlRXbFl4LWxYNzk2WC1Oc3NCMUxsV0FZTEhqZnJqOEx2ZWpOQklldnZDa2lXMWQ2WG1NcGU3bDczc1BRUGd5T2syUHluSTFSM2tDbFdTNDlVRjMta1NOWlRuQ2pfRFRER0Nma3J0V011em9SeW9UX1d5c2NXU0N3M1c0VTNzSEFZcTZFLTZTTmE?oc=5",
-        "tag": {
-          "en": "Business",
-          "te": "బిజినెస్",
-          "hi": "बिज़नेस",
-          "or": "ବ୍ୟବସାୟ"
-        },
-        "title": {
-          "or": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट",
-          "en": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट",
-          "te": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट",
-          "hi": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट"
-        },
-        "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: AajTak।"
-        },
-        "body": {
-          "or": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट\n\nଏହି ଖବର AajTak ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
-        },
-        "state": "OD",
-        "district": "Bhubaneswar",
-        "region": "Coastal Odisha"
-      },
-      {
-        "id": "live-or-sports-0-8026",
-        "origKey": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्",
-        "category": "sports",
-        "scope": "india",
-        "time": "22:43",
-        "isVideo": false,
-        "accent": "#7c3aed",
+        "accent": "#ea580c",
         "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
-        "source": "India TV Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNXBWSDZXdGZQZ0N5V0Q3MXhCS1ppd2V2ZkhZZnJHdGZad3RzdGVhNlpWSjR1aHowRDRHb05wMW1lMTZoSlEtdEQwTXNPb0NjR0wzMzJadnJnaDRzUHpVcE5DUlJSdTdhNE9FSWcyUEpwQVBMTU5KQlN2TENHaF9UODI5SjZYU1ZuWDVsQmxsUG9VbVFEXzFjWGRJRi12alluNjJjLUQ4czFnMTVlZkw4WnhmSDJhNzVadl9xaEE0Q2lIYkxZcWdsWUc1cXN6N3VwTHRqNUx0WVBydlBqcThhazRxd3ZPTFVJd0Q4cUVJRWthamQ5Y0pYbUhJVGZuOG1TbGoxQ2JMZFFOaWVMNzBGRTRuWG42aFU3Vm1Z?oc=5",
+        "source": "OdishaTV Khabar",
+        "sourceUrl": "https://otvkhabar.in/weather/dense-fog-related-road-accidents-claim-five-lives-across-odisha-as-severe-winter-conditions-disrupt-normalcy-12930837",
         "tag": {
-          "en": "Sports",
-          "te": "క్రీడలు",
-          "hi": "खेल",
-          "or": "କ୍ରୀଡ଼ା"
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय",
+          "or": "ଜାତୀୟ"
         },
         "title": {
-          "or": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे",
-          "en": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे",
-          "te": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे",
-          "hi": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे"
+          "or": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି",
+          "en": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି",
+          "te": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି",
+          "hi": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି"
         },
         "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।"
+          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।"
         },
         "body": {
-          "or": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "सिर्फ 74 पारियों में 12 वनडे शतक! शुभमन गिल ने वर्ल्ड रिकॉर्ड की बराबरी, बाबर, अमला और कोहली छूटे पीछे\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
+          "or": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "en": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "te": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "hi": "Odisha Weather Update: ହାଡ଼ଭଙ୍ଗା ଶୀତରେ ଥରୁଛି ଓଡ଼ିଶା; ଜି. ଉଦୟଗିରିରେ ୭ ଡିଗ୍ରୀ ତଳକୁ ଖସିଲା ପାରଦ, ଟ୍ୱିନ୍ ସିଟିରେ ବି ଜାଡ଼ର ରାଜୁତି\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
         },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "state": "OD",
+        "district": "Bhubaneswar",
+        "region": "Coastal Odisha"
       },
       {
-        "id": "live-or-sports-1-2175",
-        "origKey": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, ",
-        "category": "sports",
+        "id": "live-or-politics-6-66020",
+        "origKey": "simulia liquor tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ",
+        "category": "politics",
         "scope": "india",
-        "time": "22:43",
+        "time": "22:52",
         "isVideo": false,
-        "accent": "#7c3aed",
-        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "India TV Hindi",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON1VWdG91aUIxam5md29NekhHb3F6OWpWbVZWRDlHU09ack80TlRLMS13MlJFN2lmaUUyR0k3czFURHFTYjZVR1lfY0JqeDNYcDJRakJYMFR0Rm1reWJtMEtMaXRpenlLM3BxSFg5Ym03REdNUktkSDR4WGc5aWhXWXdvVEktMWFVMm9jYUp0NVRYWGFuTVpLclNKdnZTVm93TUlndjJlV2RVcEc5bl9IbEhINlZSN0UzSVpiUjhSUUZtcXZYTW5VMWw2eWl6NTl3NEZsbldHSXZoMlMzZFR1SkRn?oc=5",
+        "accent": "#ea580c",
+        "image": "assets/onair-banner.jpg",
+        "source": "OdishaTV Khabar",
+        "sourceUrl": "https://otvkhabar.in/odisha/simulia-liquor-tragedy-investigation-intensifies-as-indrajit-gupta-comes-under-scrutiny-and-two-more-arrested-12930830",
         "tag": {
-          "en": "Sports",
-          "te": "క్రీడలు",
-          "hi": "खेल",
-          "or": "କ୍ରୀଡ଼ା"
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय",
+          "or": "ଜାତୀୟ"
         },
         "title": {
-          "or": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका",
-          "en": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका",
-          "te": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका",
-          "hi": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका"
+          "or": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର",
+          "en": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର",
+          "te": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର",
+          "hi": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର"
         },
         "summary": {
-          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।",
-          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: India TV Hindi।"
+          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।"
         },
         "body": {
-          "or": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "en": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "te": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
-          "hi": "पोंटिंग पीछे छूटे, सचिन के और करीब पहुंचे जो रूट, साउथ अफ्रीका की धरती पर अंग्रेज बल्लेबाज का धमाका\n\nଏହି ଖବର India TV Hindi ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
+          "or": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "en": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "te": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "hi": "Simulia Liquor Tragedy: ଚର୍ଚ୍ଚାରେ ବାଲେଶ୍ୱରର ଚତୁର୍ଥ ଗୁପ୍ତା; ପତ୍ନୀ ଓ ନିଜ ନାଁରେ ଅଛି ଦେଶୀ ମଦ କାଉଣ୍ଟର\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
         },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "state": "OD",
+        "district": "Bhubaneswar",
+        "region": "Coastal Odisha"
+      },
+      {
+        "id": "live-or-politics-7-76311",
+        "origKey": "barabati t20 ticket booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାର",
+        "category": "politics",
+        "scope": "india",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80",
+        "source": "OdishaTV Khabar",
+        "sourceUrl": "https://otvkhabar.in/sports/over-11000-barabati-t20-tickets-will-be-available-at-counters-amid-tight-police-security-arrangements-12930822",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय",
+          "or": "ଜାତୀୟ"
+        },
+        "title": {
+          "or": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍",
+          "en": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍",
+          "te": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍",
+          "hi": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍"
+        },
+        "summary": {
+          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।"
+        },
+        "body": {
+          "or": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "en": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "te": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "hi": "Barabati T20 Ticket Booking: ଗୁରୁବାର ବାରବାଟୀରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା ଟି ଟ୍ୱେଣ୍ଟି; ସାଇଟ୍ ଖୋଲୁ ଖୋଲୁ ଚୁଟକିରେ ସରିଗଲା ୨ ହଜାର ଟିକଟ୍\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
+        },
+        "state": "OD",
+        "district": "Bhubaneswar",
+        "region": "Coastal Odisha"
+      },
+      {
+        "id": "live-or-politics-9-57586",
+        "origKey": "🔴live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! heavy rain",
+        "category": "politics",
+        "scope": "india",
+        "time": "22:52",
+        "isVideo": false,
+        "accent": "#ea580c",
+        "image": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1000&q=80",
+        "source": "OdishaTV Khabar",
+        "sourceUrl": "https://otvkhabar.in/videosodisha/society/live-%E0%AD%A8%E0%AD%AB%E0%AC%B0-%E0%AC%AA%E0%AC%B0%E0%AC%AC%E0%AC%B3-%E0%AC%AC%E0%AC%B0%E0%AC%B7-%E0%AC%9A%E0%AC%A8%E0%AC%A4%E0%AC%B0-%E0%AC%9A%E0%AC%B7-heavy-rain-forecast-from-december-25-otv-12931098",
+        "tag": {
+          "en": "National",
+          "te": "జాతీయం",
+          "hi": "राष्ट्रीय",
+          "or": "ଜାତୀୟ"
+        },
+        "title": {
+          "or": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV",
+          "en": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV",
+          "te": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV",
+          "hi": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV"
+        },
+        "summary": {
+          "or": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "en": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "te": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।",
+          "hi": "ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: OdishaTV Khabar।"
+        },
+        "body": {
+          "or": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "en": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "te": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।",
+          "hi": "🔴Live | ୨୫ରୁ ପ୍ରବଳ ବର୍ଷା ଚିନ୍ତାରେ ଚାଷୀ! Heavy Rain Forecast from December 25 | OTV\n\nଏହି ଖବର OdishaTV Khabar ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
+        },
+        "state": "OD",
+        "district": "Bhubaneswar",
+        "region": "Coastal Odisha"
       }
     ]
   }

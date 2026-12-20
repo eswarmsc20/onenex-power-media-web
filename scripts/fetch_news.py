@@ -99,11 +99,8 @@ RSS_BY_LANG = {
         {"name": "खेल", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=hi&gl=IN&ceid=IN:hi", "category": "sports", "scope": "india", "accent": "#7c3aed", "limit": 2}
     ],
     "or": [
-        {"name": "ଓଡ଼ିଶା ଖବର", "url": "https://news.google.com/rss/search?q=%E0%AC%93%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%B6%E0%AC%BE&hl=or&gl=IN&ceid=IN:or", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#0f766e", "limit": 6},
-        {"name": "ଜାତୀୟ ଖବର", "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=or&gl=IN&ceid=IN:or", "category": "politics", "scope": "india", "default_state": "DL", "accent": "#ea580c", "limit": 5},
-        {"name": "ବିଶ୍ୱ ଖବର", "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=or&gl=IN&ceid=IN:or", "category": "world", "scope": "world", "accent": "#1e3a8a", "limit": 4},
-        {"name": "ବ୍ୟବସାୟ", "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=or&gl=IN&ceid=IN:or", "category": "business", "scope": "india", "default_state": "OD", "accent": "#0369a1", "limit": 2},
-        {"name": "କ୍ରୀଡ଼ା", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=or&gl=IN&ceid=IN:or", "category": "sports", "scope": "india", "accent": "#7c3aed", "limit": 2}
+        {"name": "News18 Odia", "url": "https://odia.news18.com/commonfeeds/v1/odi/rss/odisha.xml", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#0f766e", "limit": 10},
+        {"name": "OdishaTV Khabar", "url": "https://otvkhabar.in/feed", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#ea580c", "limit": 10}
     ]
 }
 
@@ -273,6 +270,8 @@ def fetch_rss_for_lang(lang: str, cache: dict):
             for idx, item in enumerate(root.findall(".//item")[: src["limit"]]):
                 raw_title = clean_text(item.findtext("title", ""))
                 if not raw_title:
+                    continue
+                if lang == "or" and not re.search(r"[\u0B00-\u0B7F]", raw_title):
                     continue
                 title, pub_source = strip_source_suffix(raw_title)
                 orig_key = title.lower()[:50]
