@@ -104,6 +104,23 @@ body.lang-hi {
   line-height: 1.65;
 }
 
+body.lang-or {
+  font-family: 'Noto Sans Oriya', 'Nirmala UI', 'Segoe UI', sans-serif;
+  line-height: 1.68;
+}
+body.lang-or .slide-headline {
+  font-size: 1.12rem;
+  line-height: 1.38;
+}
+body.lang-or .news-body h3 {
+  font-size: 0.94rem;
+  line-height: 1.44;
+}
+body.lang-or .modal-paragraphs p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
 a {
   color: inherit;
   text-decoration: none;

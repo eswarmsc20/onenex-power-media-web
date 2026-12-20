@@ -97,6 +97,13 @@ RSS_BY_LANG = {
         {"name": "दुनिया", "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=hi&gl=IN&ceid=IN:hi", "category": "world", "scope": "world", "accent": "#1e3a8a", "limit": 4},
         {"name": "बिज़नेस", "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi", "category": "business", "scope": "india", "default_state": "MH", "accent": "#0369a1", "limit": 2},
         {"name": "खेल", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=hi&gl=IN&ceid=IN:hi", "category": "sports", "scope": "india", "accent": "#7c3aed", "limit": 2}
+    ],
+    "or": [
+        {"name": "ଓଡ଼ିଶା ଖବର", "url": "https://news.google.com/rss/search?q=%E0%AC%93%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%B6%E0%AC%BE&hl=or&gl=IN&ceid=IN:or", "category": "politics", "scope": "india", "default_state": "OD", "accent": "#0f766e", "limit": 6},
+        {"name": "ଜାତୀୟ ଖବର", "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=or&gl=IN&ceid=IN:or", "category": "politics", "scope": "india", "default_state": "DL", "accent": "#ea580c", "limit": 5},
+        {"name": "ବିଶ୍ୱ ଖବର", "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=or&gl=IN&ceid=IN:or", "category": "world", "scope": "world", "accent": "#1e3a8a", "limit": 4},
+        {"name": "ବ୍ୟବସାୟ", "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=or&gl=IN&ceid=IN:or", "category": "business", "scope": "india", "default_state": "OD", "accent": "#0369a1", "limit": 2},
+        {"name": "କ୍ରୀଡ଼ା", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=or&gl=IN&ceid=IN:or", "category": "sports", "scope": "india", "accent": "#7c3aed", "limit": 2}
     ]
 }
 
@@ -114,12 +121,12 @@ COUNTRY_KEYWORDS = {
 }
 
 TAG_MAP = {
-    "andhra": {"en": "Andhra Pradesh", "te": "ఆంధ్రప్రదేశ్", "hi": "आंध्र प्रदेश"},
-    "telangana": {"en": "Telangana", "te": "తెలంగాణ", "hi": "तेलंगाना"},
-    "world": {"en": "World Desk", "te": "ప్రపంచ వార్తలు", "hi": "दुनिया"},
-    "business": {"en": "Business", "te": "బిజినెస్", "hi": "बिज़नेस"},
-    "sports": {"en": "Sports", "te": "క్రీడలు", "hi": "खेल"},
-    "politics": {"en": "National", "te": "జాతీయం", "hi": "राष्ट्रीय"}
+    "andhra": {"en": "Andhra Pradesh", "te": "ఆంధ్రప్రదేశ్", "hi": "आंध्र प्रदेश", "or": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ"},
+    "telangana": {"en": "Telangana", "te": "తెలంగాణ", "hi": "तेलंगाना", "or": "ତେଲେଙ୍ଗାନା"},
+    "world": {"en": "World Desk", "te": "ప్రపంచ వార్తలు", "hi": "दुनिया", "or": "ବିଶ୍ୱ ଖବର"},
+    "business": {"en": "Business", "te": "బిజినెస్", "hi": "बिज़नेस", "or": "ବ୍ୟବସାୟ"},
+    "sports": {"en": "Sports", "te": "క్రీడలు", "hi": "खेल", "or": "କ୍ରୀଡ଼ା"},
+    "politics": {"en": "National", "te": "జాతీయం", "hi": "राष्ट्रीय", "or": "ଜାତୀୟ"}
 }
 
 
@@ -182,7 +189,12 @@ def tune_lang_batch_with_gemini(lang: str, articles: list, api_key: str):
     if not fresh:
         return
 
-    lang_name = {"en": "English", "te": "natural newspaper Telugu (తెలుగు)", "hi": "natural newspaper Hindi (हिन्दी)"}[lang]
+    lang_name = {
+        "en": "English",
+        "te": "natural newspaper Telugu (తెలుగు)",
+        "hi": "natural newspaper Hindi (हिन्दी)",
+        "or": "natural newspaper Odia (ଓଡ଼ିଆ)"
+    }[lang]
     batch = [{"id": a["id"], "headline": a["title"][lang], "source": a["source"]} for a in fresh]
     allowed_topics = ", ".join(TOPIC_PHOTOS.keys())
 
@@ -285,6 +297,9 @@ def fetch_rss_for_lang(lang: str, cache: dict):
                 elif lang == "hi":
                     summary = f"ताज़ा समाचार संक्षेप • स्रोत: {source_label}।"
                     body = f"{title}\n\nइस खबर की रिपोर्ट {source_label} द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
+                elif lang == "or":
+                    summary = f"ତାଜା ଖବର ସଂକ୍ଷେପ • ଉତ୍ସ: {source_label}।"
+                    body = f"{title}\n\nଏହି ଖବର {source_label} ଦ୍ୱାରା ପ୍ରକାଶିତ ହୋଇଛି। ୱନନେକ୍ସ ପାୱାର ମିଡିଆ ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ତାଜା ଅପଡେଟ୍ ପ୍ରଦାନ କରୁଛି।"
                 else:
                     summary = f"News brief • Reported by {source_label}."
                     body = f"{title}\n\nReported via {source_label}. Onenex Power Media Digital Desk is tracking further developments on this story."
@@ -301,9 +316,9 @@ def fetch_rss_for_lang(lang: str, cache: dict):
                     "source": source_label,
                     "sourceUrl": link,
                     "tag": TAG_MAP.get(src["category"], TAG_MAP["politics"]),
-                    "title": {lang: title, "en": title, "te": title, "hi": title},
-                    "summary": {lang: summary, "en": summary, "te": summary, "hi": summary},
-                    "body": {lang: body, "en": body, "te": body, "hi": body}
+                    "title": {lang: title, "en": title, "te": title, "hi": title, "or": title},
+                    "summary": {lang: summary, "en": summary, "te": summary, "hi": summary, "or": summary},
+                    "body": {lang: body, "en": body, "te": body, "hi": body, "or": body}
                 }
 
                 if src["scope"] == "world":
@@ -317,6 +332,9 @@ def fetch_rss_for_lang(lang: str, cache: dict):
                     elif st == "TG":
                         art["district"] = "Hyderabad"
                         art["region"] = "Greater Hyderabad"
+                    elif st == "OD":
+                        art["district"] = "Bhubaneswar"
+                        art["region"] = "Coastal Odisha"
                     elif st == "MH":
                         art["district"] = "Mumbai"
                         art["region"] = "Konkan"
@@ -336,7 +354,7 @@ def main():
     cache = load_existing_cache()
     by_lang = {}
 
-    for lang in ("en", "te", "hi"):
+    for lang in ("en", "te", "hi", "or"):
         arts = fetch_rss_for_lang(lang, cache)
         if api_key:
             tune_lang_batch_with_gemini(lang, arts, api_key)
@@ -351,7 +369,7 @@ def main():
         "aiEnabled": bool(api_key),
         "tickers": {
             lang: [a["title"][lang] for a in by_lang[lang][:6]]
-            for lang in ("en", "te", "hi")
+            for lang in ("en", "te", "hi", "or")
         },
         "articlesByLang": by_lang
     }

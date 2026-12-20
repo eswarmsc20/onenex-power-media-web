@@ -3,7 +3,12 @@
 (function () {
   const DATA = window.ONENEX_DATA;
   const BASE_ARTICLES = DATA.articles.slice();
-  const LIVE_BY_LANG = { en: [], te: [], hi: [] };
+  const LIVE_BY_LANG = { en: [], te: [], hi: [], or: [] };
+
+  function L(obj, fallback = "") {
+    if (!obj) return fallback;
+    return obj[state.lang] || obj.en || fallback;
+  }
 
   const FALLBACK_PHOTOS = {
     politics: "assets/onair-banner.jpg",
@@ -70,12 +75,13 @@
   const MINI_COUNT = 5;
 
   function t() {
-    return DATA.i18n[state.lang];
+    return DATA.i18n[state.lang] || DATA.i18n.en;
   }
 
   function updateTranslations() {
     document.body.classList.toggle("lang-te", state.lang === "te");
     document.body.classList.toggle("lang-hi", state.lang === "hi");
+    document.body.classList.toggle("lang-or", state.lang === "or");
     document.documentElement.lang = state.lang;
     const tr = t();
     document.getElementById("t-trending").textContent = tr.trending;
@@ -95,22 +101,30 @@
     document.getElementById("t-follow-widget").textContent = tr.followTitle;
     document.getElementById("t-share").textContent = tr.shareText;
     document.getElementById("t-dont-miss").textContent =
-      state.lang === "te" ? "ఇవి చదివారా" : state.lang === "hi" ? "इन्हें भी पढ़ें" : "Don't Miss";
+      state.lang === "te" ? "ఇవి చదివారా" : state.lang === "hi" ? "इन्हें भी पढ़ें" : state.lang === "or" ? "ଏହା ପଢ଼ିଛନ୍ତି କି" : "Don't Miss";
 
     const dates = {
-      en: "Saturday, December 19, 2026",
-      te: "శనివారం, డిసెంబర్ 19, 2026",
-      hi: "शनिवार, 19 दिसंबर 2026"
+      en: "Sunday, December 20, 2026",
+      te: "ఆదివారం, డిసెంబర్ 20, 2026",
+      hi: "रविवार, 20 दिसंबर 2026",
+      or: "ରବିବାର, ଡିସେମ୍ବର ୨୦, ୨୦୨୬"
     };
-    document.getElementById("live-date").textContent = dates[state.lang];
+    const dateEl = document.getElementById("live-date");
+    if (dateEl && !dateEl.textContent.includes("Auto-Updated")) {
+      dateEl.textContent = dates[state.lang] || dates.en;
+    }
 
     document.querySelectorAll("[data-nav]").forEach((el) => {
       const key = el.getAttribute("data-nav");
       if (key === "india") {
-        el.textContent = state.lang === "te" ? "జాతీయం (రాష్ట్రాలు)" : state.lang === "hi" ? "भारत (राज्य)" : "India (States)";
+        el.textContent = state.lang === "te" ? "జాతీయం (రాష్ట్రాలు)" : state.lang === "hi" ? "भारत (राज्य)" : state.lang === "or" ? "ଭାରତ (ରାଜ୍ୟ)" : "India (States)";
       } else if (tr.nav[key]) {
         el.textContent = tr.nav[key];
       }
+    });
+
+    document.querySelectorAll(".lang-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-lang") === state.lang);
     });
 
     updateTicker();
@@ -143,17 +157,17 @@
       slide.onclick = () => openModal(art);
 
       const loc = art.scope === "world"
-        ? (DATA.worldCountries.find((c) => c.id === art.country)?.name[state.lang] || "World")
+        ? (L(DATA.worldCountries.find((c) => c.id === art.country)?.name, "World"))
         : [art.district, art.region].filter(Boolean).join(" • ");
 
       slide.innerHTML = `
         <div class="slide-top">
-          <span class="slide-badge">${art.tag[state.lang]}${loc ? " • " + loc : ""}</span>
+          <span class="slide-badge">${L(art.tag)}${loc ? " • " + loc : ""}</span>
           <span class="slide-counter">${idx + 1}/${items.length}</span>
         </div>
         <div class="slide-bottom">
-          <div class="slide-headline">${art.title[state.lang]}</div>
-          <div class="slide-summary">${art.summary[state.lang]}</div>
+          <div class="slide-headline">${L(art.title)}</div>
+          <div class="slide-summary">${L(art.summary)}</div>
         </div>
       `;
       carouselSlidesEl.appendChild(slide);
@@ -169,7 +183,7 @@
       carouselDotsEl.appendChild(dot);
     });
 
-    carouselCaptionEl.textContent = items[state.heroIdx].title[state.lang];
+    carouselCaptionEl.textContent = L(items[state.heroIdx]?.title);
   }
 
   function updateHeroActive() {
@@ -179,7 +193,7 @@
     slides.forEach((s, i) => s.classList.toggle("active", i === state.heroIdx));
     dots.forEach((d, i) => d.classList.toggle("active", i === state.heroIdx));
     if (items[state.heroIdx]) {
-      carouselCaptionEl.textContent = items[state.heroIdx].title[state.lang];
+      carouselCaptionEl.textContent = L(items[state.heroIdx].title);
     }
   }
 
@@ -211,7 +225,7 @@
       DATA.indiaStates.forEach((st) => {
         const opt = document.createElement("option");
         opt.value = st.id;
-        opt.textContent = st.name[state.lang];
+        opt.textContent = L(st.name);
         if (state.selectedState === st.id) opt.selected = true;
         selectState.appendChild(opt);
       });
@@ -246,7 +260,7 @@
       }
 
       const parts = [tr.allIndia];
-      if (activeStObj) parts.push(activeStObj.name[state.lang]);
+      if (activeStObj) parts.push(L(activeStObj.name));
       if (state.selectedDistrict !== "all") parts.push(state.selectedDistrict);
       if (state.selectedRegion !== "all") parts.push(state.selectedRegion);
       indiaBreadcrumb.textContent = parts.join(" → ");
@@ -261,7 +275,7 @@
       DATA.indiaStates.forEach((st) => {
         const btn = document.createElement("button");
         btn.className = `geo-pill ${state.selectedState === st.id ? "active" : ""}`;
-        btn.textContent = st.name[state.lang];
+        btn.textContent = L(st.name);
         btn.onclick = () => selectIndiaState(st.id);
         stateQuickPills.appendChild(btn);
       });
@@ -278,7 +292,7 @@
       DATA.worldCountries.forEach((c) => {
         const btn = document.createElement("button");
         btn.className = `geo-pill ${state.selectedCountry === c.id ? "active" : ""}`;
-        btn.textContent = `${c.flag} ${c.name[state.lang]}`;
+        btn.textContent = `${c.flag} ${L(c.name)}`;
         btn.onclick = () => selectWorldCountry(c.id);
         countryQuickPills.appendChild(btn);
       });
@@ -369,18 +383,18 @@
       card.onclick = () => openModal(art);
 
       const locText = art.scope === "world"
-        ? (DATA.worldCountries.find((c) => c.id === art.country)?.name[state.lang] || "World")
-        : (art.district || art.tag[state.lang]);
+        ? L(DATA.worldCountries.find((c) => c.id === art.country)?.name, "World")
+        : (art.district || L(art.tag));
 
       card.innerHTML = `
         <div class="news-thumb" style="background-image: url('${getArticlePhoto(art)}'); background-color: ${art.accent || '#0f172a'};">
-          <span class="thumb-badge">${art.tag[state.lang]}</span>
+          <span class="thumb-badge">${L(art.tag)}</span>
           <span class="thumb-loc">${locText}</span>
           ${art.isVideo ? '<span class="video-play">▶</span>' : ''}
         </div>
         <div class="news-body">
-          <h3>${art.title[state.lang]} <span class="news-time">[${art.time}]</span></h3>
-          <p class="news-summary">${art.summary[state.lang]}</p>
+          <h3>${L(art.title)} <span class="news-time">[${art.time}]</span></h3>
+          <p class="news-summary">${L(art.summary)}</p>
         </div>
       `;
       newsGrid.appendChild(card);
@@ -396,7 +410,7 @@
       const isLive = idx === 0 || idx === 4;
       li.innerHTML = `
         <span class="sq-bullet"></span>
-        <h4>${isLive ? '<span class="live-tag">● LIVE:</span>' : ""}${art.title[state.lang]}</h4>
+        <h4>${isLive ? '<span class="live-tag">● LIVE:</span>' : ""}${L(art.title)}</h4>
       `;
       middleUpdatesList.appendChild(li);
     });
@@ -404,14 +418,17 @@
 
   function renderSidebarNews() {
     sidebarNewsList.innerHTML = "";
-    getActivePool().filter((a) => a.state === "AP" || a.state === "TG").slice(0, 5).forEach((art) => {
+    const regionalPool = state.lang === "or"
+      ? getActivePool().filter((a) => a.state === "OD" || a.state === "AP")
+      : getActivePool().filter((a) => a.state === "AP" || a.state === "TG" || a.state === "OD");
+    regionalPool.slice(0, 5).forEach((art) => {
       const row = document.createElement("div");
       row.className = "mini-item";
       row.onclick = () => openModal(art);
       row.innerHTML = `
         <div>
-          <h4>${art.title[state.lang]}</h4>
-          <div class="mini-sub">${art.district || art.tag[state.lang]} &bull; ${art.time}</div>
+          <h4>${L(art.title)}</h4>
+          <div class="mini-sub">${art.district || L(art.tag)} &bull; ${art.time}</div>
         </div>
       `;
       sidebarNewsList.appendChild(row);
@@ -426,10 +443,10 @@
     miniCarouselBody.onclick = () => openModal(art);
     miniCarouselBody.innerHTML = `
       <div class="mini-card-visual" style="background-image: linear-gradient(180deg, rgba(15,23,42,0.3) 0%, rgba(15,23,42,0.85) 100%), url('${getArticlePhoto(art)}'); background-size:cover; background-position:center;">
-        <span class="thumb-badge">${art.tag[state.lang]}</span>
+        <span class="thumb-badge">${L(art.tag)}</span>
         <div style="font-size:0.78rem; font-weight:700;">🕒 ${art.time}</div>
       </div>
-      <div style="font-size:0.86rem; font-weight:800; color:var(--primary); line-height:1.34;">${art.title[state.lang]}</div>
+      <div style="font-size:0.86rem; font-weight:800; color:var(--primary); line-height:1.34;">${L(art.title)}</div>
     `;
   }
 
@@ -440,24 +457,25 @@
     photoEl.src = getArticlePhoto(art);
     photoEl.onerror = () => { photoEl.src = FALLBACK_PHOTOS[art.category] || FALLBACK_PHOTOS.politics; };
 
-    document.getElementById("modal-tag").textContent = art.tag[state.lang];
-    document.getElementById("modal-title").textContent = art.title[state.lang];
+    document.getElementById("modal-tag").textContent = L(art.tag);
+    document.getElementById("modal-title").textContent = L(art.title);
     const metaParts = [`🕒 ${art.time}`, art.source ? `Source: ${art.source}` : "ONENEX POWER MEDIA DESK"];
     if (art.district) metaParts.push(`📍 ${art.district}${art.region ? " (" + art.region + ")" : ""}`);
     document.getElementById("modal-meta").textContent = metaParts.join("  •  ");
 
     const bodyEl = document.getElementById("modal-body");
     bodyEl.innerHTML = "";
-    const rawBody = art.body[state.lang] || art.summary[state.lang] || "";
+    const rawBody = L(art.body) || L(art.summary) || "";
     const paras = rawBody.split(/\n\n+/).filter(Boolean);
     if (paras.length === 1) {
-      // Expand short curated stories with structured context paragraph
       if (state.lang === "te") {
         paras.push("ఈ వార్తకు సంబంధించిన మరిన్ని వివరాలు, అధికారుల స్పందన మరియు తాజా అప్‌డేట్స్ కోసం వనెక్స్ పవర్ మీడియా (Onenex Power Media) న్యూస్ డెస్క్ నిరంతరం పర్యవేక్షిస్తోంది.");
       } else if (state.lang === "hi") {
         paras.push("इस खबर से जुड़े ताज़ा अपडेट्स और विस्तृत विश्लेषण के लिए वननेक्स पावर मीडिया (Onenex Power Media) न्यूज़ डेस्क लगातार नज़र बनाए हुए है।");
+      } else if (state.lang === "or") {
+        paras.push("ଏହି ଖବର ସମ୍ପର୍କିତ ଅଧିକ ବିବରଣୀ ଏବଂ ତାଜା ଅପଡେଟ୍ ପାଇଁ ୱନନେକ୍ସ ପାୱାର ମିଡିଆ (Onenex Power Media) ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ନଜର ରଖିଛି।");
       } else {
-        paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, and Hindi.");
+        paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, Hindi, and Odia.");
       }
     }
     paras.forEach((pText) => {
@@ -468,8 +486,8 @@
 
     const sourceBar = document.getElementById("modal-source-bar");
     const srcLabel = art.source || "Onenex Power Media News Desk";
-    sourceBar.innerHTML = `<span><strong>${state.lang === "te" ? "మూలం (Source):" : state.lang === "hi" ? "स्रोत (Source):" : "Source:"}</strong> ${srcLabel}</span>` +
-      (art.sourceUrl ? `<a href="${art.sourceUrl}" target="_blank" rel="noopener" style="color:var(--primary); font-weight:800; text-decoration:underline;">${state.lang === "te" ? "పూర్తి సోర్స్ వార్త చూడండి ↗" : state.lang === "hi" ? "मूल खबर पढ़ें ↗" : "Read Original Source ↗"}</a>` : "");
+    sourceBar.innerHTML = `<span><strong>${state.lang === "te" ? "మూలం (Source):" : state.lang === "hi" ? "स्रोत (Source):" : state.lang === "or" ? "ଉତ୍ସ (Source):" : "Source:"}</strong> ${srcLabel}</span>` +
+      (art.sourceUrl ? `<a href="${art.sourceUrl}" target="_blank" rel="noopener" style="color:var(--primary); font-weight:800; text-decoration:underline;">${state.lang === "te" ? "పూర్తి సోర్స్ వార్త చూడండి ↗" : state.lang === "hi" ? "मूल खबर पढ़ें ↗" : state.lang === "or" ? "ସମ୍ପୂର୍ଣ୍ଣ ଖବର ପଢ଼ନ୍ତୁ ↗" : "Read Original Source ↗"}</a>` : "");
 
     modal.classList.add("open");
   }
@@ -486,13 +504,15 @@
       ? "👉 పూర్తి వార్త చదవండి:"
       : state.lang === "hi"
       ? "👉 पूरी खबर पढ़ें:"
+      : state.lang === "or"
+      ? "👉 ସମ୍ପୂର୍ଣ୍ଣ ଖବର ପଢ଼ନ୍ତୁ:"
       : "👉 Read Full Story:";
     const shareUrl = getStoryShareUrl(art);
     return (
       `🔴 *ONENEX POWER MEDIA WORKS*\n` +
       `━━━━━━━━━━━━━━━\n` +
-      `📰 *${art.title[state.lang]}*\n\n` +
-      `${art.summary[state.lang]}\n\n` +
+      `📰 *${L(art.title)}*\n\n` +
+      `${L(art.summary)}\n\n` +
       `${readMoreLabel}\n${shareUrl}\n\n` +
       `📺 YouTube: @OnenexPowerMedia\n` +
       `🌐 Web: onenexpowermedia.com`
@@ -571,17 +591,21 @@
         ? "'Noto Sans Telugu', 'Nirmala UI', sans-serif"
         : state.lang === "hi"
         ? "'Noto Sans Devanagari', 'Nirmala UI', sans-serif"
+        : state.lang === "or"
+        ? "'Noto Sans Oriya', 'Nirmala UI', sans-serif"
         : "'Segoe UI', system-ui, sans-serif";
 
-      const rawBody = art.body[state.lang] || art.summary[state.lang] || "";
+      const rawBody = L(art.body) || L(art.summary) || "";
       const paras = rawBody.split(/\n\n+/).filter(Boolean);
       if (paras.length === 1) {
         if (state.lang === "te") {
           paras.push("ఈ వార్తకు సంబంధించిన మరిన్ని వివరాలు, అధికారుల స్పందన మరియు తాజా అప్‌డేట్స్ కోసం వనెక్స్ పవర్ మీడియా (Onenex Power Media) న్యూస్ డెస్క్ నిరంతరం పర్యవేక్షిస్తోంది.");
         } else if (state.lang === "hi") {
           paras.push("इस खबर से जुड़े ताज़ा अपडेट्स और विस्तृत विश्लेषण के लिए वननेक्स पावर मीडिया (Onenex Power Media) न्यूज़ डेस्क लगातार नज़र बनाए हुए है।");
+        } else if (state.lang === "or") {
+          paras.push("ଏହି ଖବର ସମ୍ପର୍କିତ ଅଧିକ ବିବରଣୀ ଏବଂ ତାଜା ଅପଡେଟ୍ ପାଇଁ ୱନନେକ୍ସ ପାୱାର ମିଡିଆ (Onenex Power Media) ନ୍ୟୁଜ୍ ଡେସ୍କ ନିରନ୍ତର ନଜର ରଖିଛି।");
         } else {
-          paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, and Hindi.");
+          paras.push("The Onenex Power Media News Desk is tracking further developments, official statements, and regional impact on this story across English, Telugu, Hindi, and Odia.");
         }
       }
 
@@ -593,7 +617,7 @@
       const mCanvas = document.createElement("canvas");
       const mCtx = mCanvas.getContext("2d");
       mCtx.font = `800 46px ${fontFamily}`;
-      const titleLines = wrapCanvasText(mCtx, art.title[state.lang], CONTENT_W);
+      const titleLines = wrapCanvasText(mCtx, L(art.title), CONTENT_W);
       mCtx.font = `500 32px ${fontFamily}`;
       const paraBlocks = paras.map((p) => wrapCanvasText(mCtx, p, CONTENT_W));
 
@@ -661,7 +685,7 @@
         ctx.restore();
       }
 
-      const tagTxt = (art.tag[state.lang] || "BREAKING NEWS").toUpperCase();
+      const tagTxt = (L(art.tag) || "BREAKING NEWS").toUpperCase();
       ctx.font = `800 24px ${fontFamily}`;
       const tagW = Math.min(480, ctx.measureText(tagTxt).width + 64);
       ctx.fillStyle = "#16a34a";
@@ -763,6 +787,7 @@
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.lang = btn.getAttribute("data-lang");
+      try { localStorage.setItem("onenex_user_lang", state.lang); } catch (e) {}
       document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
       renderAll();
     });
@@ -883,6 +908,8 @@
   // Quick sidebar buttons
   document.getElementById("btn-quick-ap").addEventListener("click", () => selectIndiaState("AP"));
   document.getElementById("btn-quick-tg").addEventListener("click", () => selectIndiaState("TG"));
+  const quickOd = document.getElementById("btn-quick-od");
+  if (quickOd) quickOd.addEventListener("click", () => selectIndiaState("OD"));
   document.getElementById("btn-quick-world").addEventListener("click", () => selectWorldCountry("all"));
 
   selectState.addEventListener("change", (e) => selectIndiaState(e.target.value));
@@ -928,6 +955,7 @@
         LIVE_BY_LANG.en = live.articlesByLang.en || [];
         LIVE_BY_LANG.te = live.articlesByLang.te || [];
         LIVE_BY_LANG.hi = live.articlesByLang.hi || [];
+        LIVE_BY_LANG.or = live.articlesByLang.or || [];
       } else if (Array.isArray(live.articles)) {
         LIVE_BY_LANG.en = live.articles;
       }
@@ -935,6 +963,7 @@
         if (live.tickers.en && live.tickers.en.length) DATA.tickers.en = [...live.tickers.en, ...DATA.tickers.en];
         if (live.tickers.te && live.tickers.te.length) DATA.tickers.te = [...live.tickers.te, ...DATA.tickers.te];
         if (live.tickers.hi && live.tickers.hi.length) DATA.tickers.hi = [...live.tickers.hi, ...DATA.tickers.hi];
+        if (live.tickers.or && live.tickers.or.length) DATA.tickers.or = [...live.tickers.or, ...DATA.tickers.or];
       }
       if (live.updatedAt) {
         const dateEl = document.getElementById("live-date");
@@ -947,13 +976,60 @@
     }
   }
 
+  // Automatic Location-Based Language Detection (AP/TS -> Telugu, Odisha -> Odia, Hindi Belt -> Hindi, Others -> English)
+  async function autoDetectLanguageByLocation() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("lang")) return; // URL param takes top priority
+
+    try {
+      const saved = localStorage.getItem("onenex_user_lang");
+      if (saved && ["en", "te", "hi", "or"].includes(saved)) {
+        state.lang = saved;
+        renderAll();
+        return;
+      }
+    } catch (e) {}
+
+    const mapRegionToLang = (regionStr, countryCode) => {
+      const r = (regionStr || "").toLowerCase();
+      if (r.includes("andhra") || r.includes("telangana")) return "te";
+      if (r.includes("odisha") || r.includes("orissa")) return "or";
+      const hindiStates = ["uttar pradesh", "bihar", "madhya pradesh", "rajasthan", "delhi", "haryana", "jharkhand", "chhattisgarh", "uttarakhand", "himachal", "chandigarh"];
+      if (hindiStates.some((hs) => r.includes(hs))) return "hi";
+      return "en";
+    };
+
+    const endpoints = ["https://ipwho.is/", "https://ipapi.co/json/"];
+    for (const url of endpoints) {
+      try {
+        const resp = await fetch(url);
+        if (!resp.ok) continue;
+        const geo = await resp.json();
+        const region = geo.region || geo.region_name || "";
+        const country = geo.country_code || "";
+        if (!region && !country) continue;
+
+        const detected = mapRegionToLang(region, country);
+        state.lang = detected;
+        const badge = document.getElementById("geo-lang-badge");
+        if (badge && region) {
+          badge.textContent = `📍 ${region}`;
+          badge.style.display = "inline";
+        }
+        renderAll();
+        return;
+      } catch (e) {
+        // Try next geolocation endpoint
+      }
+    }
+  }
+
   function checkDeepLinkStory() {
     const params = new URLSearchParams(window.location.search);
     const storyId = params.get("story");
     const langParam = params.get("lang");
-    if (langParam && ["en", "te", "hi"].includes(langParam) && state.lang !== langParam) {
+    if (langParam && ["en", "te", "hi", "or"].includes(langParam) && state.lang !== langParam) {
       state.lang = langParam;
-      document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-lang") === state.lang));
       renderAll();
     }
     if (storyId) {
@@ -963,5 +1039,6 @@
   }
 
   renderAll();
+  autoDetectLanguageByLocation();
   loadLiveNewsFeed();
 })();
