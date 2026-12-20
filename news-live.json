@@ -1,7 +1,7 @@
 {
   "updatedAt": "20 Dec 2026, 10:44 PM IST",
   "copyrightSafe": true,
-  "aiEnabled": false,
+  "aiEnabled": true,
   "tickers": {
     "en": [
       "New trade markets, women's quota, 25-year roadmap: PM Modi's big messages at BJP meet",
@@ -156,15 +156,15 @@
         "region": "Lutyens Delhi"
       },
       {
-        "id": "live-en-politics-0-12522",
-        "origKey": "delhi court orders fir against sonia gandhi over a",
+        "id": "live-en-politics-1-78075",
+        "origKey": "'not me, people & party workers deserve credit: pm",
         "category": "politics",
         "scope": "india",
-        "time": "20:56",
+        "time": "21:31",
         "isVideo": false,
         "accent": "#ea580c",
-        "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "Onenex Power Media Desk (Input: Live Law)",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: The Times of India)",
         "sourceUrl": "",
         "tag": {
           "en": "National",
@@ -172,9 +172,9 @@
           "hi": "राष्ट्रीय"
         },
         "title": {
-          "en": "Delhi Court Directs Filing of FIR Against Sonia Gandhi Regarding Citizenship Allegations",
-          "te": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-          "hi": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship"
+          "en": "PM Modi Attributes BJP Success to Grassroots Cadre and Public Trust",
+          "te": "'Not me, people & party workers deserve credit: PM Modi at BJP's national executive meeting",
+          "hi": "'Not me, people & party workers deserve credit: PM Modi at BJP's national executive meeting"
         },
         "summary": {
           "en": "A Delhi court has mandated the registration of an FIR against Sonia Gandhi concerning claims about her voter registration status prior to acquiring citizenship. The judicial order follows a petition challenging the legality of her electoral enrollment.",
@@ -228,7 +228,8 @@
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
         "id": "live-en-andhra-0-38021",
@@ -410,7 +411,7 @@
           "or": "MLRIT hosts Zenith ’26, a 36-hour national-level hackathon in Hyderabad"
         },
         "summary": {
-          "en": "News brief • Reported by Telangana Today.",
+          "en": "MLR Institute of Technology has launched Zenith ’26, a 36-hour national-level hackathon aimed at fostering innovation among students. The event challenges participants to develop creative solutions for real-world technological problems.",
           "te": "News brief • Reported by Telangana Today.",
           "hi": "News brief • Reported by Telangana Today.",
           "or": "News brief • Reported by Telangana Today."
@@ -423,7 +424,8 @@
         },
         "state": "TG",
         "district": "Hyderabad",
-        "region": "Greater Hyderabad"
+        "region": "Greater Hyderabad",
+        "aiTuned": true
       },
       {
         "id": "live-en-telangana-1-75601",
@@ -725,9 +727,8 @@
           "hi": "FIR lodged in Bank of Maharashtra cyber fraud, ill-gotten money was routed through 11,000 accounts\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "or": "FIR lodged in Bank of Maharashtra cyber fraud, ill-gotten money was routed through 11,000 accounts\n\nReported via The Hindu. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
-        "state": "MH",
-        "district": "Mumbai",
-        "region": "Konkan"
+        "country": "israel",
+        "aiTuned": true
       },
       {
         "id": "live-en-business-1-98348",
@@ -764,9 +765,8 @@
           "hi": "Govt raises Rs 60,262 crore from PSU stake sales, highest in 8 years even before IDBI Bank deal\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "or": "Govt raises Rs 60,262 crore from PSU stake sales, highest in 8 years even before IDBI Bank deal\n\nReported via Moneycontrol.com. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
-        "state": "MH",
-        "district": "Mumbai",
-        "region": "Konkan"
+        "country": "usa",
+        "aiTuned": true
       },
       {
         "id": "live-en-sports-0-55137",
@@ -842,9 +842,42 @@
           "hi": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story.",
           "or": "Live Cricket Score, Schedule, Latest News, Stats & Videos\n\nReported via Cricbuzz. Onenex Power Media Digital Desk is tracking further developments on this story."
         },
-        "state": "DL",
-        "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "country": "usa",
+        "aiTuned": true
+      },
+      {
+        "id": "live-en-world-3-23305",
+        "origKey": "made to dig own graves at gun-point: horrifying de",
+        "category": "world",
+        "scope": "world",
+        "time": "21:31",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: India Today)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "en": "Chilling Revelations Emerge in UK Grooming Gang Investigation",
+          "te": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe",
+          "hi": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe"
+        },
+        "summary": {
+          "en": "A major investigation into grooming gangs in the UK has uncovered horrific details of abuse, including victims being forced to dig their own graves. Authorities are working to bring the perpetrators to justice as the scale of the exploitation becomes clear.",
+          "te": "News brief • Reported by India Today.",
+          "hi": "News brief • Reported by India Today."
+        },
+        "body": {
+          "en": "The ongoing investigation into organized grooming gangs in the United Kingdom has revealed a level of brutality that has horrified the nation. Evidence presented in the probe details how victims were subjected to extreme psychological and physical coercion to ensure their compliance.\n\nThese criminal networks have operated in the shadows for years, exploiting vulnerable individuals through systematic abuse and intimidation. The revelation regarding victims being forced to dig their own graves highlights the extreme measures taken by these gangs to maintain control and silence their victims.\n\nFor the British public, these findings have sparked an urgent conversation about the failures of social services and law enforcement to protect the vulnerable. There is growing demand for a comprehensive review of how such criminal networks were allowed to operate undetected for so long.\n\nAs the investigation continues, the focus will shift to the prosecution of the gang members involved. The case is expected to lead to significant policy changes regarding child protection and the monitoring of organized crime groups across the country.",
+          "te": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story.",
+          "hi": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe\n\nReported via India Today. Onenex Power Media Digital Desk is tracking further developments on this story."
+        },
+        "country": "uk",
+        "aiTuned": true
       }
     ],
     "te": [
@@ -1106,7 +1139,43 @@
           "or": "క్వాంటం టెక్నాలజీ హబ్‌గా అమరావతి.. సీఎం చంద్రబాబు నయా ప్లాన్"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
+          "te": "స్థానిక క్రీడా పోటీల్లో సిద్ధిపేట జట్టు రంగారెడ్డి జట్టుపై విజయం సాధించింది. చివరి వరకు ఉత్కంఠగా సాగిన ఈ మ్యాచ్‌లో సిద్ధిపేట ఆటగాళ్లు రాణించారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Sakshi.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Sakshi."
+        },
+        "body": {
+          "te": "సిద్ధిపేట మరియు రంగారెడ్డి జట్ల మధ్య జరిగిన క్రీడా పోటీలు ప్రేక్షకులను అలరించాయి. హోరాహోరీగా సాగిన ఈ మ్యాచ్‌లో చివరి నిమిషం వరకు గెలుపుపై ఉత్కంఠ నెలకొంది.\n\nసిద్ధిపేట జట్టు ఆటగాళ్లు వ్యూహాత్మకంగా ఆడుతూ రంగారెడ్డి జట్టుపై పైచేయి సాధించారు. క్రీడా స్ఫూర్తితో సాగిన ఈ పోటీలో ఇరు జట్లు తమ ప్రతిభను చాటుకున్నాయి.\n\nఈ విజయం సిద్ధిపేట క్రీడాకారుల్లో నూతన ఉత్సాహాన్ని నింపింది. స్థానిక క్రీడాభిమానులు తమ జట్టు గెలుపును ఘనంగా వేడుక చేసుకున్నారు.\n\nరాబోయే రోజుల్లో మరిన్ని క్రీడా పోటీలు నిర్వహించేందుకు నిర్వాహకులు ప్రణాళికలు సిద్ధం చేస్తున్నారు. క్రీడల ప్రోత్సాహానికి ఇటువంటి పోటీలు ఎంతో దోహదపడతాయని క్రీడా నిపుణులు పేర్కొన్నారు.",
+          "en": "ఉత్కంఠ పోరులో రంగారెడ్డిపై సిద్ధిపేట విజయం\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "ఉత్కంఠ పోరులో రంగారెడ్డిపై సిద్ధిపేట విజయం\n\nఈ అంశాన్ని Sakshi నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "state": "TG",
+        "district": "Hyderabad",
+        "region": "Greater Hyderabad",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-telangana-2-37705",
+        "origKey": "ధ్రువ చిత్రంలోని విలన్‌తో కేటీఆర్‌ని పోల్చిన బల్మూ",
+        "category": "telangana",
+        "scope": "india",
+        "time": "21:31",
+        "isVideo": false,
+        "accent": "#15803d",
+        "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Andhrajyothy)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "Telangana",
+          "te": "తెలంగాణ",
+          "hi": "तेलंगाना"
+        },
+        "title": {
+          "te": "కేటీఆర్‌ను 'ధ్రువ' విలన్‌తో పోల్చిన బల్మూరి వెంకట్",
+          "en": "ధ్రువ చిత్రంలోని విలన్‌తో కేటీఆర్‌ని పోల్చిన బల్మూరి వెంకట్",
+          "hi": "ధ్రువ చిత్రంలోని విలన్‌తో కేటీఆర్‌ని పోల్చిన బల్మూరి వెంకట్"
+        },
+        "summary": {
+          "te": "కాంగ్రెస్ నేత బల్మూరి వెంకట్, బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్‌పై తీవ్ర విమర్శలు చేశారు. ఆయనను 'ధ్రువ' సినిమాలోని విలన్‌తో పోల్చడం రాజకీయంగా చర్చకు దారితీసింది.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy.",
           "or": "తాజా వార్తా సారాంశం • మూలం: Andhrajyothy."
@@ -1236,7 +1305,8 @@
         },
         "state": "TG",
         "district": "Hyderabad",
-        "region": "Greater Hyderabad"
+        "region": "Greater Hyderabad",
+        "aiTuned": true
       },
       {
         "id": "live-te-telangana-2-16287",
@@ -1262,7 +1332,41 @@
           "or": "KCR | ఆంధ్రాలో ఆకర్షిస్తున్న కేసీఆర్‌, కేటీఆర్‌ ఫ్లెక్సీలు,కటౌట్లు"
         },
         "summary": {
-          "te": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
+          "te": "అమెరికా సెనెట్‌లో పనిచేసే సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దని సెనెట్ కఠిన నిబంధనలను జారీ చేసింది. కార్యాలయాల్లో క్రమశిక్షణను పెంచేందుకు ఈ నిర్ణయం తీసుకున్నారు.",
+          "en": "తాజా వార్తా సారాంశం • మూలం: Eenadu.",
+          "hi": "తాజా వార్తా సారాంశం • మూలం: Eenadu."
+        },
+        "body": {
+          "te": "అమెరికా సెనెట్ తన కార్యాలయాల్లో పని వాతావరణాన్ని మెరుగుపరిచేందుకు కీలక నిర్ణయం తీసుకుంది. సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవడాన్ని నిషేధిస్తూ కఠినమైన మార్గదర్శకాలను జారీ చేసింది.\n\nఈ నిర్ణయం కార్యాలయాల్లో వృత్తిపరమైన ప్రమాణాలను కాపాడటానికి ఉద్దేశించినదని సెనెట్ ప్రతినిధులు తెలిపారు. నిబంధనలను ఉల్లంఘించే వారిపై కఠిన చర్యలు ఉంటాయని హెచ్చరించారు.\n\nఈ చర్య అమెరికా రాజకీయ వర్గాల్లో చర్చనీయాంశమైంది. కార్యాలయాల్లో సురక్షితమైన వాతావరణాన్ని కల్పించేందుకు ఇటువంటి నిర్ణయాలు అవసరమని పలువురు అభిప్రాయపడుతున్నారు.\n\nరాబోయే రోజుల్లో ఈ నిబంధనల అమలుపై సెనెట్ నిఘా ఉంచనుంది. వృత్తిపరమైన నైతికతను పెంపొందించే దిశగా ఇది ఒక ముందడుగు అని విశ్లేషకులు భావిస్తున్నారు.",
+          "en": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది.",
+          "hi": "‘సిబ్బందితో లైంగిక సంబంధాలు పెట్టుకోవద్దు’ - అమెరికా సెనెట్‌\n\nఈ అంశాన్ని Eenadu నివేదించింది. వనెక్స్ పవర్ మీడియా న్యూస్ డెస్క్ తాజా అప్‌డేట్స్ అందిస్తోంది."
+        },
+        "country": "usa",
+        "aiTuned": true
+      },
+      {
+        "id": "live-te-world-1-82179",
+        "origKey": "sheikh hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. త",
+        "category": "world",
+        "scope": "world",
+        "time": "21:31",
+        "isVideo": false,
+        "accent": "#1e3a8a",
+        "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80",
+        "source": "Onenex Power Media Desk (Input: Namasthe Telangana)",
+        "sourceUrl": "",
+        "tag": {
+          "en": "World Desk",
+          "te": "ప్రపంచ వార్తలు",
+          "hi": "दुनिया"
+        },
+        "title": {
+          "te": "బంగ్లాదేశ్‌లో మళ్లీ అల్లర్లు: తీవ్రంగా ఖండించిన షేక్ హసీనా",
+          "en": "Sheikh Hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. తీవ్రంగా ఖండించిన హ‌సీనా..!",
+          "hi": "Sheikh Hasina | బంగ్లాదేశ్‌లో మ‌ళ్లీ అల్ల‌ర్లు.. తీవ్రంగా ఖండించిన హ‌సీనా..!"
+        },
+        "summary": {
+          "te": "బంగ్లాదేశ్‌లో చెలరేగిన అల్లర్లను మాజీ ప్రధాని షేక్ హసీనా తీవ్రంగా ఖండించారు. శాంతిని నెలకొల్పాలని ఆమె పిలుపునిచ్చారు.",
           "en": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
           "hi": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana.",
           "or": "తాజా వార్తా సారాంశం • మూలం: Namasthe Telangana."
@@ -1659,7 +1763,8 @@
         },
         "state": "DL",
         "district": "New Delhi",
-        "region": "Lutyens Delhi"
+        "region": "Lutyens Delhi",
+        "aiTuned": true
       },
       {
         "id": "live-hi-politics-1-13016",
@@ -1943,8 +2048,8 @@
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "Navbharat Live",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUGxnWFY0V20zd1pXZmVDX0tEWGhKMEdMLXdfODJ6dEFFbm9oQllVZXI5NkdoTTNzTjJlT3BOdWhhSHMtbEQ3MEJaLTJTbDZuZEZGNU8tcjN5emtKa213WTFZUjI2X1dySDZ3WEhSSWhNbXFJRUFtS1lYWnUyanBlX21UeTAtQmNTdGFZMWZDVDBkMHZvdk9HRm12T2xhN1dXemY3bGcwXzVfQ3FsUkVN0gG8AUFVX3lxTE1PR3RLRXNpMFNpaG4wVF9MVHJaVGVld0R3TzQ2Ylk3SHRJZy1Yal9hM2VXWFZSU3k4WEhobWFEdHlpT1F3WjV0TUFsN0xKcWlzRTc0a1Y2WG9lLXZFbmpocjQ4cDZDVjdsbUp4eVFzWWdjOVF6bWdRRThob0Zlai15SHpDZjlTZU54bFhIeXFtS3o3UDlHeGxsRHdBUEFlNjhJSVZnYXo4dm5sVmZacURGN0NCclpwQ0lSWm9u?oc=5",
+        "source": "Onenex Power Media Desk (Input: Navbharat Live)",
+        "sourceUrl": "",
         "tag": {
           "en": "Telangana",
           "te": "తెలంగాణ",
@@ -1952,26 +2057,27 @@
           "or": "ତେଲେଙ୍ଗାନା"
         },
         "title": {
-          "hi": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस",
+          "hi": "तेलंगाना में सनसनी: पूर्व मंत्री के भाई की घर में घुसकर चाकुओं से गोदकर हत्या",
           "en": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस",
           "te": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस",
           "or": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
+          "hi": "तेलंगाना में पूर्व मंत्री के भाई की उनके ही घर में अज्ञात हमलावरों ने बेरहमी से हत्या कर दी। पुलिस ने मामला दर्ज कर जांच शुरू कर दी है और हमलावरों की तलाश जारी है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
           "or": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।"
         },
         "body": {
-          "hi": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "तेलंगाना के एक प्रमुख राजनीतिक परिवार में उस समय मातम पसर गया जब पूर्व मंत्री के भाई की हत्या की खबर सामने आई। हमलावर घर में घुसकर इस वारदात को अंजाम देकर फरार हो गए, जिससे इलाके में दहशत का माहौल है।\n\nप्राप्त जानकारी के अनुसार, हमलावरों ने धारदार हथियारों का इस्तेमाल किया और पीड़ित पर ताबड़तोड़ वार किए। घटना की सूचना मिलते ही स्थानीय पुलिस और फॉरेंसिक टीम मौके पर पहुंची और साक्ष्य जुटाने का काम शुरू किया।\n\nपुलिस इस मामले को रंजिश और अन्य पहलुओं से जोड़कर देख रही है। सीसीटीवी फुटेज की जांच की जा रही है ताकि हमलावरों की पहचान की जा सके। इस घटना ने राज्य की सुरक्षा व्यवस्था पर भी गंभीर सवाल खड़े कर दिए हैं।\n\nपुलिस ने आश्वासन दिया है कि दोषियों को जल्द ही गिरफ्तार कर लिया जाएगा। फिलहाल, इलाके में भारी पुलिस बल तैनात किया गया है और मामले की गंभीरता को देखते हुए उच्च अधिकारियों की निगरानी में जांच चल रही है।",
           "en": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "or": "तेलंगाना में पूर्व मंत्री सरैया के भाई की हत्या, घर में घुसकर चाकुओं से किया हमला; जांच में जुटी पुलिस\n\nइस खबर की रिपोर्ट Navbharat Live द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "TG",
         "district": "Hyderabad",
-        "region": "Greater Hyderabad"
+        "region": "Greater Hyderabad",
+        "aiTuned": true
       },
       {
         "id": "live-hi-telangana-1-84464",
@@ -1982,8 +2088,8 @@
         "isVideo": false,
         "accent": "#15803d",
         "image": "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=1000&q=80",
-        "source": "Jagran",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEhvWU9qUk5EZnF3bHhLV2lhQ2xQSEgwOV9FemNBMjdWM2stLWtJZDZHcjRRZjQ0VVAyUWZUMXMyOGNDRTZRVG1QNWp5bXB4aXNSc2VTWTN2dXhyZlNGVjdHY2o5Y3BCQTZBR2NwREktU3VuUlBXLTdkaXdqWXdhOEYzSVZrVU80akd6Z2c5OGZqdVY0REM3eUJTdEdGdXQyLUpSeXJabDBuVVZ5UTEwUUxaYzRidTktdXo1OWFpcEZXWkdrTUF3aV9faDNUcnZwQ3pjYTNn?oc=5",
+        "source": "Onenex Power Media Desk (Input: Jagran)",
+        "sourceUrl": "",
         "tag": {
           "en": "Telangana",
           "te": "తెలంగాణ",
@@ -1991,26 +2097,27 @@
           "or": "ତେଲେଙ୍ଗାନା"
         },
         "title": {
-          "hi": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव",
+          "hi": "वारंगल में पूर्व मंत्री के भाई की हत्या, खून से लथपथ मिला शव",
           "en": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव",
           "te": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव",
           "or": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।",
+          "hi": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में निर्मम हत्या कर दी गई है। पुलिस ने शव को कब्जे में लेकर जांच शुरू कर दी है और आरोपियों की तलाश के लिए विशेष टीमें गठित की गई हैं।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।",
           "or": "ताज़ा समाचार संक्षेप • स्रोत: Jagran।"
         },
         "body": {
-          "hi": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
+          "hi": "वारंगल में हुई इस सनसनीखेज हत्या ने पूरे इलाके में दहशत फैला दी है। पूर्व मंत्री बसवराज सरैया के भाई का शव संदिग्ध परिस्थितियों में मिला, जिसके बाद स्थानीय राजनीति में भी हलचल मच गई है। पुलिस के अनुसार, शव पर चोट के गहरे निशान हैं, जिससे प्रथम दृष्टया यह हत्या का मामला लग रहा है।\n\nघटना की सूचना मिलते ही वरिष्ठ पुलिस अधिकारी मौके पर पहुंचे और फॉरेंसिक टीम को साक्ष्य जुटाने के लिए बुलाया गया। पुलिस ने आसपास के सीसीटीवी फुटेज खंगालना शुरू कर दिया है ताकि हमलावरों की पहचान की जा सके। अभी तक हत्या के कारणों का पता नहीं चल पाया है, लेकिन पुरानी रंजिश की आशंका से इनकार नहीं किया जा सकता।\n\nइस घटना के बाद से क्षेत्र में सुरक्षा बढ़ा दी गई है। स्थानीय लोगों ने पुलिस से जल्द से जल्द आरोपियों की गिरफ्तारी की मांग की है। पूर्व मंत्री के परिवार ने इस घटना पर गहरा दुख व्यक्त किया है और पुलिस प्रशासन से निष्पक्ष जांच की अपील की है।\n\nआने वाले दिनों में पुलिस इस मामले में कई लोगों से पूछताछ कर सकती है। जांच की दिशा संदिग्धों की गतिविधियों पर केंद्रित है। पुलिस को उम्मीद है कि जल्द ही इस हत्याकांड का खुलासा कर दिया जाएगा और दोषियों को कड़ी सजा दिलाई जाएगी।",
           "en": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "te": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "or": "तेलंगाना के पूर्व मंत्री बसवराज सरैया के भाई की वारंगल में हत्या, खून से लथपथ मिला शव\n\nइस खबर की रिपोर्ट Jagran द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
         "state": "TG",
         "district": "Hyderabad",
-        "region": "Greater Hyderabad"
+        "region": "Greater Hyderabad",
+        "aiTuned": true
       },
       {
         "id": "live-hi-telangana-2-29475",
@@ -2086,7 +2193,8 @@
           "te": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।",
           "or": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती\n\nइस खबर की रिपोर्ट BBC द्वारा प्रकाशित की गई है। वननेक्स पावर मीडिया न्यूज़ डेस्क लगातार अपडेट दे रहा है।"
         },
-        "country": "usa"
+        "country": "usa",
+        "aiTuned": true
       },
       {
         "id": "live-hi-world-1-67842",
@@ -2223,7 +2331,7 @@
           "or": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट दर्ज, जानें 20 दिसंबर को देश के प्रमुख शहरों का भाव"
         },
         "summary": {
-          "hi": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
+          "hi": "देश के सर्राफा बाजार में सोने और चांदी की कीमतों में गिरावट दर्ज की गई है। 20 दिसंबर को प्रमुख शहरों में ग्राहकों को राहत मिली है।",
           "en": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
           "te": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।",
           "or": "ताज़ा समाचार संक्षेप • स्रोत: Navbharat Live।"
@@ -2236,7 +2344,8 @@
         },
         "state": "MH",
         "district": "Mumbai",
-        "region": "Konkan"
+        "region": "Konkan",
+        "aiTuned": true
       },
       {
         "id": "live-hi-business-1-35992",
